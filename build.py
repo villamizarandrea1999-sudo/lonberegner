@@ -1,0 +1,612 @@
+#!/usr/bin/env python3
+"""Bygger lonberegner.dk: content/*.md + static/ -> dist/ (forside med lønberegner, blog, kategorier, artikler, RSS, sitemap)."""
+import hashlib
+import html, json, re, shutil
+from datetime import datetime, timezone
+from pathlib import Path
+import markdown
+
+SITE = {
+    "name": "Lønberegner",
+    "url": "https://lonberegner.dk",
+    "tagline": "Din guide til løn, skat og pension – med en gratis lønberegner opdateret med satserne for 2026.",
+    # Navngiven skribent: udfyld når der er en rigtig person, fx
+    # {"name": "Fornavn Efternavn", "bio": "Kort bio …", "url": "/om-os/"}. Indtil da bruges redaktionen.
+    "author": None,
+    "home_title": "Lønberegner 2026 – beregn din løn efter skat",
+    "home_description": "Gratis lønberegner 2026: se din løn efter skat i alle 98 kommuner – med AM-bidrag, bundskat, mellemskat, topskat, pension og fradrag.",
+    "lang": "da-DK",       # dansk, rettet mod Danmark
+    "country": "DK",
+    # Google Analytics 4: skift til jeres rigtige måle-ID. Så længe der står XXXXXXX, indlæses ingen sporing.
+    "ga_id": "G-XXXXXXX",
+    # Google Search Console: indsæt verifikationskoden (kun content-værdien). Tom = intet meta-tag.
+    "gsc": "",
+}
+ACTIVE_CATS = set()  # kategorier med mindst én publiceret artikel (sættes i build())
+# Rækkefølgen her styrer menuen
+CATEGORIES = {
+    "skat": "Skat",
+    "loen": "Løn",
+    "pension": "Pension",
+    "oekonomi": "Privatøkonomi",
+    "guider": "Guider",
+}
+# Standardfotos pr. kategori (Unsplash, fri licens), når en artikel ikke har sit eget `image:`
+UNSPLASH = "https://images.unsplash.com/photo-"
+CAT_IMAGES = {
+    "skat": "1611125832047-1d7ad1e8e48f",
+    "loen": "1606857521015-7f9fcf423740",
+    "pension": "1508963493744-76fce69379c0",
+    "oekonomi": "1768839724098-d2541fe1311d",
+    "guider": "1642043175009-5997b3a078d8",
+}
+CAT_SECTION_MIN = 4  # kategorisektion på forsiden, når kategorien har mindst så mange artikler
+ROOT = Path(__file__).parent
+DIST = ROOT / "dist"
+MONTHS = ["januar", "februar", "marts", "april", "maj", "juni", "juli",
+          "august", "september", "oktober", "november", "december"]
+WEEKDAYS = ["mandag", "tirsdag", "onsdag", "torsdag", "fredag", "lørdag", "søndag"]
+MAX_DESC = 155
+WARNINGS = []
+CALC_JS = ROOT / "static" / "tools" / "lonberegner.js"
+
+
+def da_date(d):
+    return f"{d.day}. {MONTHS[d.month - 1]} {d.year}"
+
+
+def esc(s):
+    return html.escape(s or "", quote=True)
+
+
+def da_num(x, decimals=2):
+    return f"{x:.{decimals}f}".replace(".", ",")
+
+
+# ---------- Kommuner: læses fra lønberegneren, så der kun er ét sted at opdatere ----------
+def load_kommuner():
+    src = CALC_JS.read_text(encoding="utf-8")
+    block = re.search(r"var KOMMUNER = \[(.*?)\];", src, re.S).group(1)
+    rows = [(n, float(k), float(c)) for n, k, c in re.findall(r'\["([^"]+)",\s*([\d.]+),\s*([\d.]+)\]', block)]
+    if len(rows) != 98:
+        WARNINGS.append(f"lonberegner.js: {len(rows)} kommuner (forventet 98)")
+    return rows
+
+
+KOMMUNER = load_kommuner()
+
+
+def kommuner_table():
+    lines = ["| Kommune | Kommuneskat | Kirkeskat | I alt med kirkeskat |", "|---|---|---|---|"]
+    lines += [f"| {n} | {da_num(k)} % | {da_num(c)} % | {da_num(k + c)} % |" for n, k, c in KOMMUNER]
+    return "\n".join(lines)
+
+
+# Pladsholdere i Markdown, der udfyldes ved bygning
+PLACEHOLDERS = {"{{kommuner_tabel}}": kommuner_table}
+
+
+# ---------- Indlæsning ----------
+def parse(path):
+    raw = path.read_text(encoding="utf-8")
+    m = re.match(r"^---\n(.*?)\n---\n(.*)$", raw, re.S)
+    meta, body = {}, raw
+    if m:
+        for line in m.group(1).splitlines():
+            if ":" in line:
+                k, v = line.split(":", 1)
+                meta[k.strip()] = v.split(" #")[0].strip().strip('"')
+        body = m.group(2)
+    meta["slug"] = meta.get("slug") or path.stem
+    meta["date"] = datetime.strptime(meta.get("date", "2026-01-01"), "%Y-%m-%d")
+    # Valgfrit: updated: YYYY-MM-DD når en artikel er skrevet om (vises i artiklen, sitemap og schema)
+    meta["updated"] = datetime.strptime(meta["updated"], "%Y-%m-%d") if meta.get("updated") else meta["date"]
+    meta["category"] = meta.get("category", "guider")
+    meta["sponsored"] = meta.get("sponsored", "false").lower() == "true"
+    meta["image"] = meta.get("image", "")
+    for key, fn in PLACEHOLDERS.items():
+        if key in body:
+            body = body.replace(key, fn())
+    md = markdown.Markdown(extensions=["extra", "toc"], extension_configs={"toc": {"slugify": slugify}})
+    body_html = md.convert(body)
+    # Tabeller kan rulle vandret på mobil
+    body_html = body_html.replace("<table>", '<div class="table-wrap"><table>').replace("</table>", "</table></div>")
+    # Sponsorerede indlæg: alle eksterne links får rel="sponsored noopener"
+    if meta["sponsored"]:
+        body_html = re.sub(r'<a href="(https?://(?!lonberegner\.dk)[^"]+)"(?! rel=)',
+                           r'<a href="\1" rel="sponsored noopener" target="_blank"', body_html)
+    meta["html"] = body_html
+    meta["toc"] = [t for t in md.toc_tokens if t["level"] == 2] or \
+                  [c for t in md.toc_tokens for c in t.get("children", []) if c["level"] == 2]
+    meta["words"] = len(re.sub("<[^>]+>", " ", body_html).split())
+    meta["reading"] = max(1, meta["words"] // 200)
+    desc = meta.get("description", "")
+    if len(desc) > MAX_DESC:
+        WARNINGS.append(f"{meta['slug']}: description er {len(desc)} tegn (max {MAX_DESC})")
+    if path.parent.name == "posts" and meta["category"] not in CATEGORIES:
+        WARNINGS.append(f"{meta['slug']}: ukendt kategori '{meta['category']}'")
+    return meta
+
+
+def slugify(value, separator="-"):
+    value = value.lower()
+    for a, b in (("æ", "ae"), ("ø", "oe"), ("å", "aa"), ("é", "e"), ("ü", "u"), ("ä", "ae"), ("ö", "oe")):
+        value = value.replace(a, b)
+    return re.sub(r"[^a-z0-9]+", separator, value).strip(separator)
+
+
+# ---------- Skabeloner ----------
+# Logo: lommeregner (sort krop, lyst display med "kr", grøn tast) – samme som favicon
+LOGO_ICON = """<svg class="logo-icon" viewBox="0 0 48 64" aria-hidden="true"><rect x="2" y="2" width="44" height="60" rx="5" fill="#111"/><rect x="8" y="8" width="32" height="15" rx="2" fill="#e9efe9"/><text x="36" y="20" text-anchor="end" font-family="Oswald,Arial,sans-serif" font-weight="700" font-size="11" fill="#111">kr</text><g fill="#fff"><rect x="8" y="29" width="8" height="7" rx="1"/><rect x="20" y="29" width="8" height="7" rx="1"/><rect x="8" y="40" width="8" height="7" rx="1"/><rect x="20" y="40" width="8" height="7" rx="1"/><rect x="8" y="51" width="8" height="6" rx="1"/><rect x="20" y="51" width="8" height="6" rx="1"/><rect x="32" y="29" width="8" height="7" rx="1"/></g><rect x="32" y="40" width="8" height="17" rx="1" fill="#0b6b43"/></svg>"""
+
+
+def ga_tag():
+    gid = SITE["ga_id"]
+    if "XXXX" in gid:
+        return "<!-- GA4: sæt SITE['ga_id'] i build.py til jeres måle-ID (G-...), så indsættes tagget her -->"
+    return f"""<script async src="https://www.googletagmanager.com/gtag/js?id={gid}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','{gid}');</script>"""
+
+
+def asset_ver(rel):
+    """Versionsnummer for en statisk fil: ændres når filen ændres, så browseren henter den nye version."""
+    return hashlib.md5((ROOT / "static" / rel).read_bytes()).hexdigest()[:8]
+
+
+FONTS = ("https://fonts.googleapis.com/css2?family=Oswald:wght@600;700"
+         "&family=Merriweather:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap")
+
+
+def page(title, description, path, content, extra_head="", og_image=None, body_class="", og_type="website"):
+    canonical = SITE["url"] + path
+    cur = ' aria-current="page"'
+    nav = (f'<a href="/"{cur if path == "/" else ""}>Lønberegner</a>'
+           f'<a href="/blog/"{cur if path == "/blog/" else ""}>Blog</a>' + "".join(
+               f'<a href="/kategori/{k}/"{cur if path == f"/kategori/{k}/" else ""}>{v}</a>'
+               for k, v in CATEGORIES.items() if k in ACTIVE_CATS))
+    now = datetime.now()
+    today = f"{WEEKDAYS[now.weekday()]} {da_date(now)}"
+    og = og_image or SITE["url"] + "/og.png"
+    gsc = f'<meta name="google-site-verification" content="{esc(SITE["gsc"])}">' if SITE["gsc"] else ""
+    return f"""<!doctype html>
+<html lang="{SITE['lang']}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(description)}">
+<link rel="canonical" href="{canonical}">
+<!-- Sprog og marked: dansk (da-DK), rettet mod Danmark -->
+<link rel="alternate" hreflang="da-DK" href="{canonical}">
+<link rel="alternate" hreflang="x-default" href="{canonical}">
+<meta http-equiv="content-language" content="da-DK">
+<meta name="geo.region" content="DK">
+<meta name="geo.placename" content="Danmark">
+{gsc}
+<meta property="og:type" content="{og_type}">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(description)}">
+<meta property="og:url" content="{canonical}">
+<meta property="og:image" content="{esc(og)}">
+<meta property="og:locale" content="da_DK">
+<meta property="og:site_name" content="{SITE['name']}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#111111">
+<link rel="alternate" type="application/rss+xml" title="{SITE['name']}" href="/rss.xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<!-- Skrifttyper indlæses uden at blokere visningen -->
+<link rel="preload" as="style" href="{FONTS}">
+<link rel="stylesheet" href="{FONTS}" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="{FONTS}"></noscript>
+<link rel="stylesheet" href="/style.css?v={asset_ver('style.css')}">
+{ga_tag()}
+{extra_head}
+</head>
+<body{f' class="{body_class}"' if body_class else ''}>
+<header class="masthead">
+  <div class="wrap mast-top">
+    <span class="mast-date">I dag: {today}</span>
+    <a class="btn-calc" href="/#lonberegner">Beregn din løn</a>
+  </div>
+  <div class="wrap mast-brand">
+    <a class="logo" href="/">{LOGO_ICON}<span>Lønberegner</span></a>
+    <p class="mast-tag">Din guide til løn, skat og pension · Opdateret med satserne for 2026</p>
+  </div>
+</header>
+<nav class="nav" aria-label="Menu"><div class="wrap nav-inner">{nav}</div></nav>
+<main class="wrap">
+{content}
+</main>
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <div><a class="logo small" href="/">{LOGO_ICON}<span>Lønberegner</span></a>
+    <p>{SITE['tagline']}</p></div>
+    <nav class="foot-links" aria-label="Sidefod">
+      <a href="/blog/">Blog</a><a href="/om-os/">Om os</a><a href="/kontakt/">Kontakt</a>
+      <a href="/privatlivspolitik/">Privatlivspolitik</a><a href="/rss.xml">RSS</a>
+    </nav>
+  </div>
+  <p class="wrap disclaimer">Beregningerne er vejledende. Din præcise skat finder du på <a href="https://skat.dk/" rel="noopener">skat.dk</a>.</p>
+  <p class="wrap copy">© {now.year} lonberegner.dk · Fotos: <a href="https://unsplash.com/" rel="noopener">Unsplash</a></p>
+</footer>
+</body>
+</html>"""
+
+
+def image_url(p, w=800, h=None):
+    img = p.get("image") or CAT_IMAGES.get(p["category"], "")
+    if not img:
+        return ""
+    if img.startswith("http"):
+        return img
+    if img.startswith("/"):
+        return SITE["url"] + img  # lokalt billede – absolut til og:image og schema
+    size = f"&w={w}" + (f"&h={h}" if h else "")
+    return f"{UNSPLASH}{img}?auto=format&fit=crop{size}&q=75"
+
+
+# Mislykkes et billede, vises en neutral pladsholder i stedet for et brudt billede
+ONERROR = "this.onerror=null;this.parentNode.classList.add('ph');this.remove()"
+
+
+def thumb(p, w=800, h=None, eager=False, cls="thumb"):
+    url = image_url(p, w, h)
+    if url.startswith(SITE["url"] + "/"):
+        url = url[len(SITE["url"]):]
+    cat = esc(CATEGORIES.get(p["category"], ""))
+    if not url:
+        return f'<div class="{cls} ph" data-cat="{cat}" aria-hidden="true"></div>'
+    lazy = "" if eager else ' loading="lazy"'
+    return f'<div class="{cls}" data-cat="{cat}"><img src="{esc(url)}" alt="{esc(p["title"])}"{lazy} onerror="{ONERROR}"></div>'
+
+
+def meta_line(p):
+    return (f'<p class="meta"><time datetime="{p["date"]:%Y-%m-%d}">{da_date(p["date"])}</time> · '
+            f'<span>{esc(CATEGORIES.get(p["category"], ""))}</span></p>')
+
+
+def card(p, kind="grid"):
+    """kind: grid (kort i blog-gitteret), big (stort kort, højre kolonne), small (lille kort, venstre kolonne)."""
+    href = f"/{p['slug']}/"
+    title, desc = esc(p.get("crumb") if kind == "small" and p.get("crumb") else p["title"]), esc(p.get("description", ""))
+    if kind == "small":
+        return f"""<article class="mini"><a href="{href}"><div class="mini-text"><h3>{title}</h3><p class="excerpt">{desc}</p></div>
+  {thumb(p, 160, 160, cls="thumb sq")}</a></article>"""
+    h = "h3"
+    return f"""<article class="card card-{kind}"><a href="{href}">
+  {thumb(p, 900 if kind == "big" else 600)}
+  <{h}>{esc(p["title"])}</{h}><p class="excerpt">{desc}</p>{meta_line(p)}</a></article>"""
+
+
+def section_head(title, href=None, tag="h2"):
+    more = f'<a class="more" href="{href}">Se alle »</a>' if href else ""
+    return f'<div class="sec-head"><{tag}>{esc(title)}</{tag}>{more}</div>'
+
+
+def calc_box():
+    return """<div class="widget calc-cta"><p class="cta-kicker">Lønberegner 2026</p><p class="cta-title">Beregn din løn</p>
+  <p>Se hvad du får udbetalt efter AM-bidrag, skat og pension – i din egen kommune.</p>
+  <a class="cta-btn" href="/#lonberegner">Til lønberegneren →</a></div>"""
+
+
+def sidebar(posts, current=None):
+    latest = [q for q in posts if q is not current][:5]
+    items = "".join(f"""<li><a href="/{q['slug']}/"><span class="pop-text"><strong>{esc(q['title'])}</strong>
+  <time datetime="{q['date']:%Y-%m-%d}">{da_date(q['date'])}</time></span>{thumb(q, 140, 140, cls="thumb sq")}</a></li>""" for q in latest)
+    counts = {k: sum(q["category"] == k for q in posts) for k in CATEGORIES}
+    cats = "".join(f'<li><a href="/kategori/{k}/">{v}<span class="count">{counts[k]}</span></a></li>'
+                   for k, v in CATEGORIES.items() if k in ACTIVE_CATS)
+    pop = f'<div class="widget"><h2 class="widget-title">Seneste artikler</h2><ul class="pop">{items}</ul></div>' if latest else ""
+    return f"""<aside class="sidebar">{calc_box()}{pop}
+  <div class="widget"><h2 class="widget-title">Kategorier</h2><ul class="cat-list">{cats}</ul></div>
+</aside>"""
+
+
+def author_name():
+    return SITE["author"]["name"] if SITE.get("author") else "Lønberegner-redaktionen"
+
+
+def author_schema():
+    a = SITE.get("author")
+    if a:
+        return {"@type": "Person", "name": a["name"], "url": SITE["url"] + a.get("url", "/om-os/")}
+    return {"@type": "Organization", "name": "Lønberegner-redaktionen", "url": SITE["url"] + "/om-os/"}
+
+
+def author_box():
+    a = SITE.get("author")
+    if a:
+        initials = "".join(w[0] for w in a["name"].split()[:2]).upper()
+        return f"""<aside class="author-box"><div class="author-avatar" aria-hidden="true">{esc(initials)}</div>
+  <div><p class="author-name">Skrevet af {esc(a['name'])}</p><p>{esc(a['bio'])} <a href="{esc(a.get('url', '/om-os/'))}">Læs mere om os</a>.</p></div></aside>"""
+    return f"""<aside class="author-box"><div class="author-avatar" aria-hidden="true">{LOGO_ICON}</div>
+  <div><p class="author-name">Skrevet af Lønberegner-redaktionen</p>
+  <p>Vi forklarer løn, skat og pension i et sprog, alle kan forstå, og bygger alle tal på de officielle satser fra skat.dk.
+  <a href="/om-os/">Læs mere om os</a>.</p></div></aside>"""
+
+
+def page_title(title):
+    """Tilføj sitenavnet kun hvis hele titlen holder sig inden for ~60 tegn (det Google viser)."""
+    full = f"{title} | {SITE['name']}"
+    return full if len(full) <= 60 else title
+
+
+def strip_tags(s):
+    return " ".join(html.unescape(re.sub("<[^>]+>", "", s)).split())
+
+
+def faq_items(body_html):
+    """FAQ fra afsnittet 'Ofte stillede spørgsmål …': hver H3 = spørgsmål, første afsnit efter = svar."""
+    m = re.search(r'<h2[^>]*>\s*Ofte stillede spørgsmål.*?</h2>(.*?)(?=<h2|\Z)', body_html, re.S)
+    if not m:
+        return []
+    items = []
+    for q, rest in re.findall(r'<h3[^>]*>(.*?)</h3>(.*?)(?=<h3|\Z)', m.group(1), re.S):
+        a = re.search(r'<p>(.*?)</p>', rest, re.S)
+        if a:
+            items.append({"@type": "Question", "name": strip_tags(q),
+                          "acceptedAnswer": {"@type": "Answer", "text": strip_tags(a.group(1))}})
+    return items
+
+
+def faq_schema(body_html):
+    items = faq_items(body_html)
+    if not items:
+        return ""
+    data = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": items}
+    return f'<script type="application/ld+json">{json.dumps(data, ensure_ascii=False)}</script>'
+
+
+def breadcrumb_schema(trail):
+    """trail: [(navn, sti), ...] – samme trin som den synlige brødkrumme."""
+    items = [{"@type": "ListItem", "position": i, "name": name, "item": f"{SITE['url']}{path}"}
+             for i, (name, path) in enumerate(trail, 1)]
+    data = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items}
+    return f'<script type="application/ld+json">{json.dumps(data, ensure_ascii=False)}</script>'
+
+
+def crumbs(trail):
+    parts = [f'<a href="{p}">{esc(n)}</a>' for n, p in trail[:-1]] + [f'<span>{esc(trail[-1][0])}</span>']
+    return f'<nav class="crumbs" aria-label="Brødkrummer">{" / ".join(parts)}</nav>'
+
+
+def toc_html(p):
+    if len(p["toc"]) < 4:  # indholdsfortegnelse kun i længere artikler
+        return ""
+    names = [re.sub(r"^\d+\.\s*", "", html.unescape(t["name"])) for t in p["toc"]]
+    items = "".join(f'<li><a href="#{t["id"]}">{esc(n)}</a></li>' for t, n in zip(p["toc"], names))
+    return f'<details class="toc" open><summary>Indhold</summary><ol>{items}</ol></details>'
+
+
+def calculator_html():
+    """Formular og resultatboks; static/tools/lonberegner.js regner og udfylder resultatet."""
+    opts = "".join(f'<option{" selected" if n == "København" else ""}>{esc(n)}</option>' for n, _, _ in KOMMUNER)
+    return f"""<section id="lonberegner" class="calc" aria-label="Lønberegner">
+<form id="lb-form" class="calc-form" novalidate>
+  <div class="f f-wide"><label for="lb-brutto">Bruttoløn (før skat)</label>
+    <div class="inp-row"><input id="lb-brutto" inputmode="decimal" value="40.000" autocomplete="off">
+    <select id="lb-periode" aria-label="Periode"><option value="md">pr. måned</option><option value="aar">pr. år</option></select></div></div>
+  <div class="f f-wide"><label for="lb-kommune">Kommune</label><select id="lb-kommune">{opts}</select></div>
+  <div class="f"><label for="lb-pension">Egen pension (%)</label><input id="lb-pension" inputmode="decimal" value="4" autocomplete="off"></div>
+  <div class="f"><label for="lb-fradrag">Andre fradrag (kr./år)</label><input id="lb-fradrag" inputmode="decimal" value="0" autocomplete="off">
+    <small>Kørsel, fagforening, a-kasse</small></div>
+  <label class="chk"><input type="checkbox" id="lb-kirke" checked> Medlem af folkekirken</label>
+  <label class="chk"><input type="checkbox" id="lb-fuldtid" checked> Fuldtid (ATP 99 kr./md.)</label>
+</form>
+<div class="calc-result" aria-live="polite">
+  <div class="res-head"><p class="res-label">Du får udbetalt ca.</p><p class="res-num" id="lb-netto">–</p>
+    <p class="res-per">pr. måned</p><p class="res-sub" id="lb-sub"></p></div>
+  <noscript><p class="res-note">Slå JavaScript til i din browser for at bruge lønberegneren.</p></noscript>
+  <div class="table-wrap"><table class="res-table"><thead><tr><th scope="col">2026</th><th scope="col">Pr. måned</th><th scope="col">Pr. år</th></tr></thead>
+    <tbody id="lb-rows"></tbody><tfoot id="lb-total"></tfoot></table></div>
+  <p class="res-note" id="lb-note">Beregningen er vejledende – din præcise skat står i din forskudsopgørelse på skat.dk.</p>
+</div>
+</section>"""
+
+
+def write(path, text):
+    out = DIST / path.strip("/") / "index.html" if not path.endswith((".xml", ".txt", ".html")) else DIST / path.strip("/")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(text, encoding="utf-8")
+
+
+def jsonld(data):
+    return f'<script type="application/ld+json">{json.dumps(data, ensure_ascii=False)}</script>'
+
+
+# ---------- Bygning ----------
+def build():
+    if DIST.exists():
+        shutil.rmtree(DIST)
+    DIST.mkdir()
+    for f in (ROOT / "static").iterdir():
+        if f.is_dir():
+            shutil.copytree(f, DIST / f.name)
+        else:
+            shutil.copy(f, DIST / f.name)
+
+    posts = sorted((parse(p) for p in (ROOT / "content/posts").glob("*.md")),
+                   key=lambda p: p["date"], reverse=True)
+    today = datetime.now()
+    posts = [p for p in posts if p["date"] <= today]  # fremtidige datoer publiceres automatisk senere
+    ACTIVE_CATS.clear()
+    ACTIVE_CATS.update(p["category"] for p in posts)  # tomme kategorier skjules i menu, sidebar og sitemap
+    slugs = {p["slug"] for p in posts}
+    known = slugs | {f.stem for f in (ROOT / "content/pages").glob("*.md")} | {"blog", ""} | \
+        {f"kategori/{k}" for k in ACTIVE_CATS}
+
+    # Artikler
+    for p in posts:
+        cat = CATEGORIES.get(p["category"], p["category"])
+        same = [q for q in posts if q["category"] == p["category"] and q is not p]
+        related = (same + [q for q in posts if q is not p and q not in same])[:4]
+        notice = '<p class="sponsored-note">Annonce: Dette indlæg er sponsoreret og indeholder sponsorerede links.</p>' if p["sponsored"] else ""
+        # Interne links skal pege på sider, der findes
+        for href in re.findall(r'href="/([^"#]*?)/?(?:#[^"]*)?"', p["html"]):
+            if href not in known:
+                WARNINGS.append(f"{p['slug']}: internt link til /{href}/ findes ikke")
+        crumb = p.get("crumb") or p["title"]
+        h1 = p.get("h1") or p["title"]
+        trail = [("Forside", "/"), (cat, f"/kategori/{p['category']}/"), (crumb, f"/{p['slug']}/")]
+        schema = jsonld({
+            "@context": "https://schema.org", "@type": "Article",
+            "headline": h1, "description": p.get("description", ""),
+            "image": image_url(p, 1200, 675), "datePublished": f"{p['date']:%Y-%m-%d}",
+            "dateModified": f"{p['updated']:%Y-%m-%d}", "inLanguage": SITE["lang"],
+            "author": author_schema(),
+            "publisher": {"@type": "Organization", "name": SITE["name"], "url": SITE["url"] + "/",
+                          "logo": {"@type": "ImageObject", "url": SITE["url"] + "/icon-192.png"}},
+            "mainEntityOfPage": f"{SITE['url']}/{p['slug']}/",
+        })
+        meta = (f'<p class="post-meta"><span>Af {esc(author_name())}</span>'
+                f'<time datetime="{p["date"]:%Y-%m-%d}">{da_date(p["date"])}</time>'
+                + (f'<span>Opdateret <time datetime="{p["updated"]:%Y-%m-%d}">{da_date(p["updated"])}</time></span>' if p["updated"] > p["date"] else "")
+                + f'<span>{p["reading"]} min. læsetid</span></p>')
+        rel_html = ('<section class="related">' + section_head("Læs også") + '<div class="grid4">'
+                    + "".join(card(q) for q in related) + '</div></section>') if related else ""
+        content = f"""{crumbs(trail)}
+<div class="post-layout">
+<article class="post">
+  <header class="post-head">
+    <a class="kicker" href="/kategori/{p['category']}/">{cat}</a>
+    <h1>{esc(h1)}</h1>
+    <p class="lead">{esc(p.get('description', ''))}</p>
+    {meta}
+  </header>
+  <figure class="post-hero">{thumb(p, 1400, 788, eager=True, cls="thumb wide")}</figure>
+  {notice}
+  {toc_html(p)}
+  <div class="prose">{p['html']}</div>
+  <p class="calc-inline"><a href="/#lonberegner">Beregn din egen løn efter skat i lønberegneren →</a></p>
+  <footer class="post-foot"><span>Kategori:</span> <a href="/kategori/{p['category']}/">{cat}</a></footer>
+  {author_box()}
+</article>
+{sidebar(posts, p)}
+</div>
+{rel_html}"""
+        if len(p["title"]) > 60:
+            WARNINGS.append(f"{p['slug']}: titlen er {len(p['title'])} tegn (Google viser ca. 60)")
+        write(f"/{p['slug']}/", page(page_title(p["title"]), p.get("description", ""), f"/{p['slug']}/", content,
+                                     schema + "\n" + faq_schema(p["html"]) + "\n" + breadcrumb_schema(trail),
+                                     og_image=image_url(p, 1200, 630), og_type="article"))
+
+    # ---------- Forside: avislayout med lønberegneren i midten ----------
+    left = "".join(card(p, "small") for p in posts[:4])
+    right = "".join(card(p, "big") for p in posts[:2])
+    sections = ""
+    for k, v in CATEGORIES.items():
+        items = [p for p in posts if p["category"] == k]
+        if len(items) >= CAT_SECTION_MIN:
+            sections += (f'<section class="paper-sec">{section_head(v, f"/kategori/{k}/")}'
+                         f'<div class="grid4">{"".join(card(p) for p in items[:4])}</div></section>')
+    how, how_faq = "", ""
+    home_md = ROOT / "content" / "home.md"
+    if home_md.exists():
+        h = parse(home_md)
+        how = f'<section class="paper-sec how">{section_head(h["title"])}<div class="prose how-body">{h["html"]}</div></section>'
+        how_faq = faq_schema(h["html"])
+    lead = "Se hvad du får udbetalt efter AM-bidrag, skat og pension – med satserne for 2026 i alle 98 kommuner."
+    home = f"""<section class="front">
+  <div class="front-main">
+    <p class="kicker">Gratis lønberegner 2026</p>
+    <h1 class="front-h1">Lønberegner</h1>
+    <p class="front-lead">{lead}</p>
+    {calculator_html()}
+  </div>
+  {'<div class="front-left">' + left + '</div>' if left else ''}
+  {'<div class="front-right">' + right + '</div>' if right else ''}
+</section>
+{'<section class="paper-sec">' + section_head("Blog", "/blog/") + '<div class="grid4">' + "".join(card(p) for p in posts[:8]) + '</div></section>' if posts else ''}
+{sections}
+{how}"""
+    base = SITE["url"]
+    site_schema = jsonld({
+        "@context": "https://schema.org",
+        "@graph": [
+            {"@type": "WebSite", "@id": f"{base}/#website", "url": f"{base}/", "name": SITE["name"],
+             "description": SITE["tagline"], "inLanguage": SITE["lang"], "publisher": {"@id": f"{base}/#organization"}},
+            {"@type": "Organization", "@id": f"{base}/#organization", "name": SITE["name"], "url": f"{base}/",
+             "logo": f"{base}/icon-192.png",
+             "areaServed": {"@type": "Country", "name": "Danmark", "identifier": SITE["country"]},
+             "knowsLanguage": SITE["lang"]},
+            {"@type": "WebApplication", "@id": f"{base}/#lonberegner", "name": "Lønberegner 2026",
+             "url": f"{base}/", "applicationCategory": "FinanceApplication", "operatingSystem": "Alle",
+             "browserRequirements": "Kræver JavaScript", "inLanguage": SITE["lang"],
+             "description": SITE["home_description"],
+             "offers": {"@type": "Offer", "price": "0", "priceCurrency": "DKK"},
+             "publisher": {"@id": f"{base}/#organization"}},
+        ],
+    })
+    calc_tag = f'<script src="/tools/lonberegner.js?v={asset_ver("tools/lonberegner.js")}" defer></script>'
+    write("/", page(SITE["home_title"], SITE["home_description"], "/", home,
+                    f"{site_schema}\n{how_faq}\n{calc_tag}", body_class="home"))
+
+    # Blog: alle artikler, nyeste først
+    blog_intro = "Artikler om løn, skat, pension og privatøkonomi – skrevet ud fra de officielle satser for 2026."
+    write("/blog/", page(page_title("Blog om løn, skat og pension"), "Alle artikler fra Lønberegner om løn efter skat, AM-bidrag, kommuneskat, mellemskat, topskat, ATP og pension.",
+                         "/blog/", f'{crumbs([("Forside", "/"), ("Blog", "/blog/")])}'
+                         f'<header class="page-head"><h1>Blog</h1><p class="front-lead">{blog_intro}</p></header>'
+                         f'<div class="grid4">{"".join(card(p) for p in posts) or "<p>Ingen artikler endnu.</p>"}</div>',
+                         breadcrumb_schema([("Forside", "/"), ("Blog", "/blog/")])))
+
+    # Kategorier
+    for k, v in CATEGORIES.items():
+        items = [p for p in posts if p["category"] == k]
+        body = "".join(card(p) for p in items) or '<p class="empty">Ingen artikler endnu – snart her!</p>'
+        noindex = "" if items else '<meta name="robots" content="noindex">'  # tom kategori: findes, men indekseres ikke
+        cat_md = ROOT / "content" / "categories" / f"{k}.md"
+        h1, desc, intro_html = v, f"Artikler om {v.lower()} – forklaret med satserne for 2026.", ""
+        if cat_md.exists():
+            c = parse(cat_md)
+            h1, desc = c.get("title", v), c.get("description", desc)
+            intro_html = f'<div class="cat-intro prose">{c["html"]}</div>'
+        trail = [("Forside", "/"), (v, f"/kategori/{k}/")]
+        write(f"/kategori/{k}/", page(page_title(h1), desc, f"/kategori/{k}/",
+                                      f'{crumbs(trail)}<header class="page-head"><h1>{esc(h1)}</h1></header>{intro_html}<div class="grid4">{body}</div>',
+                                      noindex + breadcrumb_schema(trail)))
+
+    # Faste sider
+    pages = [parse(f) for f in sorted((ROOT / "content/pages").glob("*.md"))]
+    for p in pages:
+        write(f"/{p['slug']}/", page(page_title(p["title"]), p.get("description", ""), f"/{p['slug']}/",
+                                     f'<article class="post page"><h1>{esc(p["title"])}</h1><div class="prose">{p["html"]}</div></article>'))
+
+    # 404
+    (DIST / "404.html").write_text(page("Siden findes ikke | " + SITE["name"], "Siden blev ikke fundet.", "/404.html",
+        '<div class="post page"><h1>Ups! Siden findes ikke.</h1><p>Siden er måske flyttet eller slettet.</p>'
+        '<p><a href="/">Gå til lønberegneren</a> eller <a href="/blog/">læs bloggen</a>.</p></div>',
+        '<meta name="robots" content="noindex">'), encoding="utf-8")
+
+    # RSS
+    items = "".join(f"""<item><title>{esc(p['title'])}</title><link>{SITE['url']}/{p['slug']}/</link>
+<guid>{SITE['url']}/{p['slug']}/</guid><pubDate>{p['date'].replace(tzinfo=timezone.utc):%a, %d %b %Y 08:00:00 +0000}</pubDate>
+<description>{esc(p.get('description', ''))}</description></item>""" for p in posts[:30])
+    write("/rss.xml", f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>{SITE['name']}</title><link>{SITE['url']}</link>
+<description>{esc(SITE['tagline'])}</description><language>da-DK</language>{items}</channel></rss>""")
+
+    # Sitemap med <lastmod> (uden tomme kategorier)
+    def newest(items):
+        return max(q["updated"] for q in items)
+    entries = [("/", newest(posts) if posts else today)]
+    if posts:
+        entries.append(("/blog/", newest(posts)))
+    entries += [(f"/kategori/{k}/", newest([p for p in posts if p["category"] == k])) for k in CATEGORIES if k in ACTIVE_CATS]
+    entries += [(f"/{p['slug']}/", p["updated"]) for p in posts]
+    entries += [(f"/{p['slug']}/", p["updated"]) for p in pages]
+    write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+          + "".join(f"<url><loc>{SITE['url']}{u}</loc><lastmod>{d:%Y-%m-%d}</lastmod></url>" for u, d in entries) + "</urlset>")
+    write("/robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE['url']}/sitemap.xml\n")
+
+    print(f"Bygget: {len(posts)} artikler, {len(pages)} sider, {len(KOMMUNER)} kommuner -> {DIST}")
+    for w in WARNINGS:
+        print("  ADVARSEL:", w)
+
+
+if __name__ == "__main__":
+    build()

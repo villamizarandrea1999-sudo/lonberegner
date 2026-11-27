@@ -1,0 +1,82 @@
+# lonberegner.dk – project brief
+
+## What this site is
+A Danish salary calculator (lønberegner) plus articles about tax, salary, pension and personal
+finance. Language: Danish (da-DK). Market: Denmark. All visible text in Danish.
+Business goal: rank in Google Denmark for "lønberegner", "løn efter skat", "hvad får jeg udbetalt"
+and long-tail searches; later earn from ads, affiliate links and sponsored posts.
+
+## Search intent
+The intent for "lønberegner" is the calculator itself, so the calculator is always the main
+element of the homepage (H1 "Lønberegner", calculator directly under it). Articles support it with
+long-tail searches and internal links back to `/`.
+
+## How the site works (do not break)
+- Static site on GitHub Pages, built by `build.py` (Python + markdown), same setup as spelfortva.com.
+  Custom domain lonberegner.dk (`static/CNAME`), HTTPS enforced.
+- `python build.py` → `dist/`. Pushing to main triggers GitHub Actions (build + deploy). A daily
+  rebuild (05:00 UTC) publishes future-dated articles and refreshes "I dag: {dato}" in the header.
+- Preview locally: `python -m http.server 8000 --directory dist` (root-relative links don't work from file://).
+- Calculator: `static/tools/lonberegner.js`, vanilla JS. `RATES` and `KOMMUNER` at the top of the file.
+  The engine `calc()` is DOM-free and exported with `module.exports` (testable in Node).
+  build.py reads `KOMMUNER` from that file for the dropdown and for `{{kommuner_tabel}}` in Markdown –
+  there is only one place to update the municipality rates.
+- Articles: `content/posts/*.md`, front matter: title, description (≤155 chars), date (YYYY-MM-DD),
+  category, sponsored (true/false), optional image (Unsplash id or URL), updated, h1, crumb.
+- Pages: `content/pages/*.md` (om-os, kontakt, privatlivspolitik). Homepage explanation + FAQ:
+  `content/home.md`. Category intros: `content/categories/<slug>.md`.
+- FAQ sections titled "Ofte stillede spørgsmål …" with H3 questions automatically get FAQPage
+  JSON-LD (first paragraph after each H3 = answer). Also on the homepage (home.md).
+- Articles with 4+ H2 headings get a table of contents. Build warns on descriptions > 155 chars,
+  titles > 60 chars, unknown categories and internal links to pages that don't exist.
+- Homepage category sections (SKAT, LØN …) appear automatically when a category has ≥ 4 articles.
+- Empty categories are hidden from menu, sidebar and sitemap (page exists, noindex).
+- Images: Unsplash ids; default per category in `CAT_IMAGES`. A failed image shows a neutral
+  placeholder (onerror), never a broken image.
+- GA4: set `SITE["ga_id"]` in build.py; while it is `G-XXXXXXX` no tag is loaded. Search Console:
+  set `SITE["gsc"]`. Kontakt form: replace `DIN-FORM-ID` with the Formspree form id.
+- Privacy: the calculator sends no data; only the chosen kommune is stored in localStorage.
+  No tracking cookies yet – add a consent banner + update /privatlivspolitik/ before adding GA/ads.
+
+## Update every January (from skat.dk)
+1. `RATES` in `static/tools/lonberegner.js`: AM-bidrag, personfradrag, bundskat, mellemskat/topskat/
+   toptopskat rates and limits, skatteloft, beskæftigelsesfradrag (rate + max), jobfradrag
+   (rate, limit, max), ATP.
+2. `KOMMUNER`: kommuneskat and kirkeskat for all 98 kommuner.
+3. Year in titles/texts: homepage title + description in `SITE`, calculator texts ("2026"),
+   tagline in build.py, home.md, articles with the year in slug/title (add `updated:`).
+4. Re-run the Node test and update all example tables in the articles.
+
+Current test (2026, København, no church tax, no pension, full ATP) – must hold before publishing:
+30.000 → ca. 20.319 kr./md.; 40.000 → 26.560; 80.000 → 48.220; 100.000 → 57.346.
+```
+node -e "const {calc}=require('./static/tools/lonberegner.js');for(const b of [30000,40000,80000,100000])console.log(b,Math.round(calc({brutto:b}).nettoMd))"
+```
+
+## Categories (slug: name, menu order)
+skat: Skat · loen: Løn · pension: Pension · oekonomi: Privatøkonomi · guider: Guider
+
+## Writing guidelines
+- Danish, clear and friendly, for real people (no keyword stuffing).
+- Main keyword in the title, first paragraph, one H2 and the meta description.
+- Answer the search in the first paragraph, then H2/H3 sections with tables and worked examples,
+  and an FAQ ("Ofte stillede spørgsmål …") with 3–5 questions.
+- Only numbers from the official rates (or computed with `calc()`). Never invent numbers. State the
+  assumptions of every example (kommune, kirkeskat, pension, ATP).
+- Every article links to the calculator (`/`) and to 1–3 related articles that exist.
+- No gambling, quick loans/SMS-lån or adult content.
+
+## Article plan
+Done: /mellemskat-topskat-2026/ (skat) · /kommuneskat-2026/ (skat) · /am-bidrag/ (loen) ·
+/atp-bidrag-2026/ (pension).
+
+Next:
+1. Løn efter skat examples – e.g. "30.000 kr. efter skat", "40.000 kr. efter skat" (loen)
+2. Feriepenge beregner (loen) – possibly a second tool in `static/tools/`
+3. Beskæftigelsesfradrag 2026 (skat)
+4. Forskudsopgørelse – sådan retter du den (guider)
+5. English: "Salary after tax Denmark" (guider) – one English page for expats, `lang` attribute on content
+
+## Workflow rules
+- Always run `python build.py` (no errors/warnings) and the Node test above before pushing.
+- Commit messages: write to a file and use `git commit -F` (PowerShell breaks quotes in `-m`).

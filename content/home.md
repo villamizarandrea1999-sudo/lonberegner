@@ -1,0 +1,61 @@
+---
+title: Sådan beregnes din løn
+description: Sådan regner lønberegneren din løn efter skat ud.
+date: 2026-11-26
+---
+Lønberegneren viser, hvad du ca. får udbetalt, når AM-bidrag, skat, pension og ATP er trukket fra din bruttoløn. Den bruger de officielle satser for 2026 og kommuneskatten i alle 98 kommuner. Her kan du se, hvordan beregningen foregår trin for trin.
+
+## 1. Pension og ATP trækkes først
+
+Din egen pensionsindbetaling (den del, du selv betaler via arbejdsgiveren) og dit ATP-bidrag trækkes fra bruttolønnen, før der beregnes AM-bidrag. Arbejder du fuldtid, betaler du **99 kr. om måneden** i ATP. Læs mere om [ATP-bidraget i 2026](/atp-bidrag-2026/).
+
+## 2. AM-bidrag på 8 %
+
+Af resten betaler du **8 % i arbejdsmarkedsbidrag**. Det, der er tilbage, kaldes din personlige indkomst. Se et regneeksempel i vores guide til [AM-bidrag](/am-bidrag/).
+
+## 3. Fradrag
+
+Inden kommuneskatten beregnes, trækkes dine fradrag fra:
+
+- **Personfradrag:** 54.100 kr. om året.
+- **Beskæftigelsesfradrag:** 12,75 % af din arbejdsindkomst, dog højst 63.300 kr.
+- **Jobfradrag:** 4,5 % af arbejdsindkomsten over 235.200 kr., dog højst 3.100 kr.
+- **Andre fradrag**, fx kørsel, fagforening og a-kasse, som du selv kan skrive ind i beregneren.
+
+## 4. Kommuneskat, kirkeskat og bundskat
+
+Kommuneskatten afhænger af, hvor du bor – fra 23,39 % i København til 26,30 % i de dyreste kommuner. Er du medlem af folkekirken, betaler du også kirkeskat. Begge beregnes af din skattepligtige indkomst efter fradrag. Bundskatten er **12,01 %** af din personlige indkomst over personfradraget. Se alle satser i [kommuneskat 2026](/kommuneskat-2026/).
+
+## 5. Mellemskat, topskat og toptopskat
+
+Fra 2026 er der tre trin oven på bundskatten:
+
+| Skat | Sats | Af personlig indkomst over |
+|---|---|---|
+| Mellemskat | 7,5 % | 641.200 kr. |
+| Topskat | 7,5 % | 777.900 kr. |
+| Toptopskat | 5 % | 2.592.700 kr. |
+
+Skatteloftet på 44,57 % for kommuneskat, bundskat og mellemskat kan sænke mellemskatten, hvis du bor i en kommune med høj kommuneskat. Læs hele forklaringen i [mellemskat og topskat 2026](/mellemskat-topskat-2026/).
+
+## Ofte stillede spørgsmål om lønberegneren
+
+### Hvor præcis er lønberegneren?
+
+Beregningen er vejledende. Den bruger de officielle satser for 2026, men din præcise skat afhænger af alle dine indtægter og fradrag og står i din forskudsopgørelse på skat.dk.
+
+### Hvad betyder marginalskat?
+
+Marginalskatten er den del af de næste 100 kr., du tjener, der går til AM-bidrag og skat. Den viser, hvor meget du reelt beholder af en lønstigning.
+
+### Skal jeg vælge kirkeskat?
+
+Kun hvis du er medlem af folkekirken. Er du ikke medlem, så fjern fluebenet ved "Medlem af folkekirken", så beregnes der ingen kirkeskat.
+
+### Gemmer lønberegneren mine oplysninger?
+
+Nej. Beregningen foregår i din egen browser, og der sendes ingen tal til os. Kun den kommune, du har valgt, huskes lokalt i din browser til næste gang.
+
+### Hvorfor er min lønseddel anderledes?
+
+Din lønseddel bygger på dit skattekort, som Skattestyrelsen laver ud fra din forskudsopgørelse. Har du fx andre indtægter, fradrag eller frynsegoder, kan beløbet afvige fra beregneren.
