@@ -31,6 +31,8 @@ Skattestyrelsen udbetaler overskydende skat automatisk, efter at årsopgørelsen
 
 Overskydende skat bliver altid udbetalt til din **NemKonto** – du skal ikke selv gøre noget. Du kan heller ikke få udbetalingen fremskyndet, heller ikke ved at ringe til Skattestyrelsen.
 
+**Pas på svindel:** Skattestyrelsen udbetaler automatisk til din NemKonto. De skriver aldrig konkrete beløb i mails eller sms'er og beder aldrig om dine bankkonto- eller betalingsoplysninger. Får du sådan en besked, er den falsk.
+
 Er beløbet 200 kr. eller derunder, og lykkes udbetalingen til din NemKonto ikke, bortfalder pengene efter 3 måneder. Sørg derfor for, at din NemKonto er opdateret.
 
 ## Hvorfor tager udbetalingen længere tid?
@@ -53,7 +55,7 @@ Du får typisk penge tilbage, hvis du har haft flere fradrag eller en lavere ind
 
 ## Hvis du skal betale restskat
 
-Viser årsopgørelsen, at du har betalt for lidt, skal du betale restskat. For indkomståret 2025 var fristen **1. juli 2026**, hvis du ville undgå rentetillæg.
+Viser årsopgørelsen, at du har betalt for lidt, skal du betale restskat. For indkomståret 2025 gjaldt det godt 800.000 borgere, som i gennemsnit skulle betale 9.850 kr. For indkomståret 2025 var fristen **1. juli 2026**, hvis du ville undgå rentetillæg.
 
 Den bedste måde at undgå restskat på er at holde din forskudsopgørelse opdateret i løbet af året – fx når du får ny løn, nyt job eller dagpenge.
 
@@ -62,6 +64,14 @@ Den bedste måde at undgå restskat på er at holde din forskudsopgørelse opdat
 ### Hvornår bliver overskydende skat udbetalt?
 
 For indkomståret 2025 blev overskydende skat udbetalt fra 24. april 2026. Årsopgørelsen for 2026 kommer i marts 2027, og Skattestyrelsen offentliggør datoerne for udbetalingen på skat.dk.
+
+### Hvornår plejer overskydende skat at blive udbetalt?
+
+Overskydende skat bliver udbetalt, efter at årsopgørelsen er kommet i marts. For indkomståret 2025 kom årsopgørelsen 23. marts 2026, og udbetalingerne begyndte 24. april 2026.
+
+### Kan Skattestyrelsen sende mig en sms om penge tilbage?
+
+Skattestyrelsen skriver aldrig konkrete beløb i mails eller sms'er og beder aldrig om dine bankkonto- eller betalingsoplysninger. Pengene bliver udbetalt automatisk til din NemKonto.
 
 ### Hvornår kommer årsopgørelsen?
 

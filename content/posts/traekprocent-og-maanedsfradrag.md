@@ -53,6 +53,12 @@ Med kirkeskat ligger summen mellem 36 og 40 % i alle 98 kommuner – i 74 af dem
 
 Betaler du også mellemskat eller topskat, skal der trækkes mere skat af den øverste del af lønnen. Kommuneskatten i din egen kommune finder du i [kommuneskat 2026](/kommuneskat-2026/), og grænserne for de højere skatter i [mellemskat og topskat 2026](/mellemskat-topskat-2026/).
 
+## Beregn trækprocent 2026 – alle 98 kommuner
+
+Vil du selv regne et skøn over din trækprocent ud, så læg kommuneskat, eventuel kirkeskat og bundskat (12,01 %) sammen for din kommune. Tabellen herunder har gjort det for alle kommuner med satserne for 2026. Din præcise trækprocent står i din forskudsopgørelse.
+
+{{traekprocent_tabel}}
+
 ## Hovedkort, bikort og frikort
 
 - **Hovedkort:** Bruges dér, hvor du tjener mest – fx dit hovedjob eller SU. Kun hovedkortet har månedsfradrag, og det kan kun bruges af én arbejdsgiver eller udbetaler ad gangen.
@@ -72,6 +78,14 @@ Vil du have trukket mere skat i løbet af året, skal du ifølge Skattestyrelsen
 ### Hvad er en normal trækprocent?
 
 Kommuneskat, kirkeskat og bundskat giver tilsammen mellem ca. 36 og 40 % i 2026, afhængigt af kommunen. Derfor har mange lønmodtagere en trækprocent i det område. Din præcise trækprocent fastsætter Skattestyrelsen ud fra din forskudsopgørelse.
+
+### Hvordan regner man trækprocenten ud?
+
+Et skøn får du ved at lægge din kommuneskat, eventuel kirkeskat og bundskatten på 12,01 % sammen. I København giver det 36,20 % med kirkeskat og 35,40 % uden. Skattestyrelsen beregner den præcise trækprocent ud fra din forskudsopgørelse.
+
+### Hvad er trækprocenten i 2026?
+
+Den afhænger af din kommune. Kommuneskat, kirkeskat og bundskat giver tilsammen mellem 36,05 % (Rudersdal) og 39,61 % (Læsø) i 2026. Se tallet for din kommune i tabellen ovenfor.
 
 ### Er AM-bidraget med i trækprocenten?
 

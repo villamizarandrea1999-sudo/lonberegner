@@ -17,9 +17,37 @@ Forskudsopgørelsen er Skattestyrelsens skøn over, hvad du kommer til at tjene 
 
 Ud fra forskudsopgørelsen beregner Skattestyrelsen automatisk din **trækprocent** og dit **månedsfradrag**, som står på dit skattekort. Læs mere i [trækprocent og månedsfradrag](/traekprocent-og-maanedsfradrag/).
 
-## Hvornår kan du se forskudsopgørelsen 2027?
+## Forskudsopgørelse 2027 – datoer og frister
 
-Forskudsopgørelsen for det kommende år bliver tilgængelig hvert år i november. Forskudsopgørelsen for **2027** kan du tjekke og rette **fra 24. november 2026**. Du kan rette den så mange gange, du vil, i løbet af året.
+| | Dato |
+|---|---|
+| Åbner i TastSelv | 24. november 2026 |
+| Ret senest, hvis det skal gælde fra første løn i januar | ca. 20. januar |
+| Sidste frist for at rette forskudsopgørelsen for 2027 | 31. december 2027 |
+
+Forskudsopgørelsen for det kommende år bliver tilgængelig hvert år i november – for 2027 kan ca. 5,5 mio. borgere se og rette den. Åbningen blev i år udskudt to uger, så nye fradrag kunne nå at komme med. Du kan rette forskudsopgørelsen så mange gange, du vil, i løbet af året. Tallene, der står i den fra start, bygger på dine tidligere forskuds- og årsopgørelser – derfor skal du selv tjekke dem.
+
+## Nye fradrag i 2027 – også med virkning for 2026
+
+Folketinget vedtog 12. november 2026 tre nye fradrag, som er bygget ind i forskudsopgørelsen for 2027:
+
+- fradrag for **motion og undervisning i musik**,
+- et **øget seniorbeskæftigelsesfradrag**,
+- et højere **fradrag for dagplejere**.
+
+Fradragene gælder for 2027, men har også **tilbagevirkende kraft for 2026**. Ifølge Skattestyrelsen kan du bruge hele årets fradrag på lønnen for december, hvis du retter din forskudsopgørelse for 2026. Gør du det ikke, kan du skrive fradraget på årsopgørelsen i marts i stedet.
+
+## Tjekliste: det skal du kigge efter
+
+Skattestyrelsen anbefaler især at tjekke forskudsopgørelsen, hvis du har:
+
+1. **skiftet job eller fået en anden løn** – ret din forventede løn for hele året,
+2. **ændret kørsel** til og fra arbejde – det påvirker dit kørselsfradrag,
+3. **ændret renter**, fx efter omlægning af lån eller nyt lån,
+4. **købt eller solgt bolig**,
+5. **giftet dig eller er blevet skilt**.
+
+Det kan betale sig: For indkomståret 2025 havde godt 800.000 borgere betalt for lidt i skat – i gennemsnit 9.850 kr. i restskat.
 
 ## Hvornår skal du rette din forskudsopgørelse?
 
@@ -65,7 +93,11 @@ Kan Skattestyrelsen se, at din økonomi har ændret sig, uden at du har rettet n
 
 ### Hvornår kan man se forskudsopgørelsen for 2027?
 
-Du kan tjekke og rette forskudsopgørelsen for 2027 i TastSelv fra 24. november 2026.
+Du kan tjekke og rette forskudsopgørelsen for 2027 i TastSelv fra 24. november 2026. Den kan rettes indtil 31. december 2027.
+
+### Hvornår skal jeg rette, hvis det skal gælde fra januar?
+
+Skal en rettelse gælde allerede fra den første løn i januar, skal du ifølge Skattestyrelsen rette forskudsopgørelsen inden ca. 20. januar.
 
 ### Hvordan retter jeg min lønindkomst i forskudsopgørelsen?
 

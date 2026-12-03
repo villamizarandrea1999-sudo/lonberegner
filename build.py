@@ -162,8 +162,16 @@ def kommuner_table():
     return "\n".join(lines)
 
 
+def traek_table():
+    """Kommuneskat + bundskat (+ kirkeskat) pr. kommune – vejledende sammenlægning til artiklen om trækprocent."""
+    bund = float(re.search(r"bundskat:\s*([\d.]+)", CALC_JS.read_text(encoding="utf-8")).group(1)) * 100
+    lines = ["| Kommune | Kommuneskat + bundskat | Med kirkeskat |", "|---|---|---|"]
+    lines += [f"| {n} | {da_num(k + bund)} % | {da_num(k + c + bund)} % |" for n, k, c in KOMMUNER]
+    return "\n".join(lines)
+
+
 # Pladsholdere i Markdown, der udfyldes ved bygning
-PLACEHOLDERS = {"{{kommuner_tabel}}": kommuner_table}
+PLACEHOLDERS = {"{{kommuner_tabel}}": kommuner_table, "{{traekprocent_tabel}}": traek_table}
 
 
 # ---------- Indlæsning ----------
