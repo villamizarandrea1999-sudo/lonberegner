@@ -24,6 +24,7 @@ h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.15}
 .logo{display:inline-flex;align-items:center;gap:.18em;font:700 clamp(2.4rem,9vw,5.4rem)/1 var(--head);text-transform:uppercase;letter-spacing:.01em;color:var(--ink);text-decoration:none}
 .logo-icon{width:.55em;height:.73em;flex:none}
 .logo-icon text{text-transform:none}
+.mast-h1{margin:0;font-size:inherit;line-height:1}
 .mast-tag{margin:10px 0 0;font:400 clamp(.58rem,1.6vw,.74rem)/1.5 var(--serif);letter-spacing:.22em;text-transform:uppercase;color:var(--ink)}
 .nav{background:var(--paper);position:sticky;top:0;z-index:10}
 .nav-inner{display:flex;justify-content:center;flex-wrap:wrap;gap:0 4px;border-bottom:3px double var(--ink)}
@@ -49,7 +50,7 @@ h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.15}
 .front{display:grid;grid-template-columns:1fr;gap:0;padding:24px 0 8px}
 .front-left{display:none}
 .front-main{padding-bottom:24px}
-.front-h1{font-size:clamp(3rem,9vw,5rem);text-transform:uppercase;margin:0 0 6px;letter-spacing:.01em}
+.front-title{font-size:clamp(1.9rem,4.6vw,2.8rem);text-transform:uppercase;margin:0 0 8px;letter-spacing:.01em}
 .front-lead{font-size:1rem;color:#333;margin:0 0 18px}
 .front-right{border-top:3px solid var(--ink);padding-top:16px}
 @media (min-width:760px){

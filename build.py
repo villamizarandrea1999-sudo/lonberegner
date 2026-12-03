@@ -51,6 +51,15 @@ WARNINGS = []
 CALC_JS = ROOT / "static" / "tools" / "lonberegner.js"
 
 
+def dk_now():
+    """Dansk tid (GitHub Actions kører i UTC). Uden tidszonedata (fx Windows uden tzdata) bruges lokal tid."""
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.now(ZoneInfo("Europe/Copenhagen")).replace(tzinfo=None)
+    except Exception:
+        return datetime.now()
+
+
 def da_date(d):
     return f"{d.day}. {MONTHS[d.month - 1]} {d.year}"
 
@@ -164,8 +173,11 @@ def page(title, description, path, content, extra_head="", og_image=None, body_c
            f'<a href="/blog/"{cur if path == "/blog/" else ""}>Blog</a>' + "".join(
                f'<a href="/kategori/{k}/"{cur if path == f"/kategori/{k}/" else ""}>{v}</a>'
                for k, v in CATEGORIES.items() if k in ACTIVE_CATS))
-    now = datetime.now()
+    now = dk_now()
     today = f"{WEEKDAYS[now.weekday()]} {da_date(now)}"
+    # Forsiden: avishovedets navn er sidens H1 (ingen dobbelt "Lønberegner"); andre sider har deres egen H1
+    brand = f'<a class="logo" href="/">{LOGO_ICON}<span>Lønberegner</span></a>'
+    brand = f'<h1 class="mast-h1">{brand}</h1>' if path == "/" else brand
     og = og_image or SITE["url"] + "/og.png"
     gsc = f'<meta name="google-site-verification" content="{esc(SITE["gsc"])}">' if SITE["gsc"] else ""
     return f"""<!doctype html>
@@ -210,11 +222,12 @@ def page(title, description, path, content, extra_head="", og_image=None, body_c
 <body{f' class="{body_class}"' if body_class else ''}>
 <header class="masthead">
   <div class="wrap mast-top">
-    <span class="mast-date">I dag: {today}</span>
+    <span class="mast-date">I dag: <span id="today">{today}</span></span>
+    <script>/* Dagens dato fra besøgendes ur (dansk tid); byggedatoen er reserve */try{{document.getElementById("today").textContent=new Date().toLocaleDateString("da-DK",{{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"Europe/Copenhagen"}}).replace(" den "," ")}}catch(e){{}}</script>
     <a class="btn-calc" href="/#lonberegner">Beregn din løn</a>
   </div>
   <div class="wrap mast-brand">
-    <a class="logo" href="/">{LOGO_ICON}<span>Lønberegner</span></a>
+    {brand}
     <p class="mast-tag">Din guide til løn, skat og pension · Opdateret med satserne for 2026</p>
   </div>
 </header>
@@ -514,7 +527,7 @@ def build():
     home = f"""<section class="front">
   <div class="front-main">
     <p class="kicker">Gratis lønberegner 2026</p>
-    <h1 class="front-h1">Lønberegner</h1>
+    <h2 class="front-title">Beregn din løn efter skat</h2>
     <p class="front-lead">{lead}</p>
     {calculator_html()}
   </div>
