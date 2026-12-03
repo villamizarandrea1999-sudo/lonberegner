@@ -72,26 +72,28 @@ skat: Skat · loen: Løn · pension: Pension · oekonomi: Privatøkonomi · guid
 
 ## Article plan (keyword research, Dec 2026)
 Rule: one page per search intent, not one per keyword – synonyms go on the same page.
+Rule (owner, Dec 2026): before writing or updating any page, check Google Denmark's top 5 for its main
+keyword (google.dk, hl=da, gl=dk): content types (calculator/table/definition), outline, the
+"Folk spørger også om" questions and the AI overview – then cover that intent better. Facts from
+official sources only (skat.dk, sktst.dk, borger.dk, dst.dk); verify before publishing.
 - Homepage owns the "lønberegner" cluster (hvad får jeg udbetalt, løn efter skat, hvor meget får jeg
   udbetalt, beregn løn, nettoløn beregner …). Never create separate pages for these.
 
 Done: /mellemskat-topskat-2026/ · /kommuneskat-2026/ · /am-bidrag/ · /atp-bidrag-2026/ ·
-/skatteberegner/ (tool) · /traekprocent-og-maanedsfradrag/ · /forskudsopgoerelse/ · /udbetaling-af-skat/
+/skatteberegner/ (tool) · /traekprocent-og-maanedsfradrag/ · /forskudsopgoerelse/ · /udbetaling-af-skat/ ·
+/gennemsnitsloen-danmark/ (DST Lønstruktur 2025; update each September) · /brutto-netto-loen/ (tool)
 (update with the 2027 dates for årsopgørelse 2026 when skat.dk publishes them).
 
 Next, in priority order:
-1. /hvor-meget-betaler-man-i-skat/ (skatteprocent danmark, hvad betaler man i skat)
-2. /gennemsnitsloen-danmark/ (gennemsnitsløn, medianløn, lønstatistik – needs Danmarks Statistik source)
-3. /brutto-netto-loen/ (nettoløn, brutto netto, bruttoløn)
-4. /personfradrag-2026/ (hvor meget må man tjene skattefrit)
-5. "X kr. efter skat" pages, e.g. /loen/30000-efter-skat/ for 20.000, 23.000–28.000, 30.000, 32.000,
+1. "X kr. efter skat" pages, e.g. /loen/30000-efter-skat/ for 20.000, 23.000–28.000, 30.000, 32.000,
    35.000, 37.000, 40.000, 45.000, 50.000 – each needs unique content (real breakdown, table for several
    kommuner, with/without pension), never an empty template.
-6. Calculators: /dagpenge-efter-skat/, /pension-efter-skat/, /b-skat-beregner/, /feriepenge-efter-skat/,
-   /timeloen-beregner/.
-7. Salary by profession ("[Profession] løn 2026 – før og efter skat", real overenskomst/løntrin data):
-   sygeplejerske, jurist, sundhedsplejerske, pædagog, cand.merc/økonom, tjener.
-8. English: /en/salary-calculator-denmark/ (tax calculator, salary calculator) with hreflang en.
+2. /pension-efter-skat/ and /dagpenge-efter-skat/ (fill the Pension category).
+3. Salary by profession ("[Profession] løn 2026 – før og efter skat", real overenskomst/løntrin data):
+   sygeplejerske and jurist first, then sundhedsplejerske, pædagog, cand.merc/økonom, tjener.
+4. English: /en/salary-calculator-denmark/ (tax calculator, salary calculator) with hreflang en.
+Later: /hvor-meget-betaler-man-i-skat/, /personfradrag-2026/, /b-skat-beregner/, /feriepenge-efter-skat/,
+/timeloen-beregner/.
 Skip: brand keywords (ida/jobindex/djøf lønberegner …), generic words without intent, old years, Swedish.
 
 ## Workflow rules
