@@ -177,7 +177,9 @@ def page(title, description, path, content, extra_head="", og_image=None, body_c
     today = f"{WEEKDAYS[now.weekday()]} {da_date(now)}"
     # Forsiden: avishovedets navn er sidens H1 (ingen dobbelt "Lønberegner"); andre sider har deres egen H1
     brand = f'<a class="logo" href="/">{LOGO_ICON}<span>Lønberegner</span></a>'
-    brand = f'<h1 class="mast-h1">{brand}</h1>' if path == "/" else brand
+    if path == "/":  # ikonet som billede, så H1-teksten kun er "Lønberegner" (ikke "kr" fra SVG'en)
+        brand = ('<h1 class="mast-h1"><a class="logo" href="/"><img class="logo-icon" src="/favicon.svg" alt="" '
+                 'width="48" height="64"><span>Lønberegner</span></a></h1>')
     og = og_image or SITE["url"] + "/og.png"
     gsc = f'<meta name="google-site-verification" content="{esc(SITE["gsc"])}">' if SITE["gsc"] else ""
     return f"""<!doctype html>
