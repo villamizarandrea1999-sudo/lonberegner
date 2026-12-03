@@ -51,15 +51,6 @@ WARNINGS = []
 CALC_JS = ROOT / "static" / "tools" / "lonberegner.js"
 
 
-def dk_now():
-    """Dansk tid (GitHub Actions kører i UTC). Uden tidszonedata (fx Windows uden tzdata) bruges lokal tid."""
-    try:
-        from zoneinfo import ZoneInfo
-        return datetime.now(ZoneInfo("Europe/Copenhagen")).replace(tzinfo=None)
-    except Exception:
-        return datetime.now()
-
-
 def da_date(d):
     return f"{d.day}. {MONTHS[d.month - 1]} {d.year}"
 
@@ -83,6 +74,75 @@ def load_kommuner():
 
 
 KOMMUNER = load_kommuner()
+
+
+def load_rates():
+    """Satserne fra RATES i lønberegneren (bruges i faktaboksen på forsiden)."""
+    src = CALC_JS.read_text(encoding="utf-8")
+    block = re.search(r"var RATES = \{(.*?)\};", src, re.S).group(1)
+    return {k: float(v) for k, v in re.findall(r"(\w+):\s*([\d.]+)", block)}
+
+
+RATES = load_rates()
+
+
+def kr(x):
+    return f"{round(x):,}".replace(",", ".") + " kr."
+
+
+def pct(x, decimals=None):
+    """0.1201 -> '12,01 %', 0.08 -> '8 %'"""
+    v = x * 100
+    s = f"{v:.2f}".rstrip("0").rstrip(".") if decimals is None else f"{v:.{decimals}f}"
+    return s.replace(".", ",") + " %"
+
+
+def rates_box():
+    R = RATES
+    rows = [("AM-bidrag", pct(R["am"])), ("Bundskat", pct(R["bundskat"])), ("Personfradrag", kr(R["personfradrag"])),
+            ("Mellemskat", f'{pct(R["mellemskat"])} <small>over {kr(R["mellemGraense"])}</small>'),
+            ("Topskat", f'{pct(R["topskat"])} <small>over {kr(R["topGraense"])}</small>'),
+            ("Toptopskat", f'{pct(R["toptopskat"])} <small>over {kr(R["toptopGraense"])}</small>'),
+            ("Beskæftigelses&shy;fradrag", f'{pct(R["beskFradrag"])} <small>maks. {kr(R["beskFradragMax"])}</small>'),
+            ("ATP (fuldtid)", f'{kr(R["atpMd"])}/md.')]
+    body = "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in rows)
+    return (f'<aside class="side-box rates"><p class="side-box-title">Satserne {int(R["year"])}</p>'
+            f'<dl>{body}</dl><a class="side-more" href="#saadan">Sådan beregnes din løn »</a></aside>')
+
+
+def kommune_box(link):
+    low = sorted(KOMMUNER, key=lambda k: k[1])[:5]
+    items = "".join(f'<li><span class="rk">{i}</span><span class="rn">{esc(n)}</span><span class="rp">{da_num(k)} %</span></li>'
+                    for i, (n, k, _) in enumerate(low, 1))
+    more = f'<a class="side-more" href="{link}">Se alle 98 kommuner »</a>' if link else ""
+    return (f'<aside class="side-box rank"><p class="side-box-title">Laveste kommuneskat {int(RATES["year"])}</p>'
+            f'<ol>{items}</ol>{more}</aside>')
+
+
+def how_section(h):
+    """content/home.md som avissektion: intro, trin som nummererede kort, FAQ som fold-ud-liste."""
+    body = h["html"]
+    first = body.find("<h2")
+    intro, rest = (body[:first], body[first:]) if first >= 0 else (body, "")
+    steps, faq = [], ""
+    for title, content in re.findall(r"<h2[^>]*>(.*?)</h2>(.*?)(?=<h2|\Z)", rest, re.S):
+        if title.strip().startswith("Ofte stillede spørgsmål"):
+            qs = "".join(f'<details class="faq-item"><summary>{q}</summary><div class="faq-a">{a.strip()}</div></details>'
+                         for q, a in re.findall(r"<h3[^>]*>(.*?)</h3>(.*?)(?=<h3|\Z)", content, re.S))
+            faq = f'<div class="how-faq"><h2 class="how-sub">{title}</h2>{qs}</div>'
+            continue
+        m = re.match(r"\s*(\d+)\.\s*(.*)", title, re.S)
+        no, name = (m.group(1), m.group(2)) if m else (str(len(steps) + 1), title)
+        wide = " step-wide" if "<table" in content else ""
+        steps.append(f'<article class="step{wide}"><span class="step-no">{no}</span><h3>{name}</h3>'
+                     f'<div class="step-body prose">{content.strip()}</div></article>')
+    return f"""<section class="how" id="saadan">
+  <div class="rule-head"><h2>{esc(h["title"])}</h2></div>
+  <div class="how-intro prose">{intro.strip()}</div>
+  <div class="steps">{"".join(steps)}</div>
+  {faq}
+  <div class="how-cta"><p>Klar til at se dit eget tal?</p><a href="#lonberegner">Beregn din løn efter skat →</a></div>
+</section>"""
 
 
 def kommuner_table():
@@ -173,13 +233,8 @@ def page(title, description, path, content, extra_head="", og_image=None, body_c
            f'<a href="/blog/"{cur if path == "/blog/" else ""}>Blog</a>' + "".join(
                f'<a href="/kategori/{k}/"{cur if path == f"/kategori/{k}/" else ""}>{v}</a>'
                for k, v in CATEGORIES.items() if k in ACTIVE_CATS))
-    now = dk_now()
+    now = datetime.now()
     today = f"{WEEKDAYS[now.weekday()]} {da_date(now)}"
-    # Forsiden: avishovedets navn er sidens H1 (ingen dobbelt "Lønberegner"); andre sider har deres egen H1
-    brand = f'<a class="logo" href="/">{LOGO_ICON}<span>Lønberegner</span></a>'
-    if path == "/":  # ikonet som billede, så H1-teksten kun er "Lønberegner" (ikke "kr" fra SVG'en)
-        brand = ('<h1 class="mast-h1"><a class="logo" href="/"><img class="logo-icon" src="/favicon.svg" alt="" '
-                 'width="48" height="64"><span>Lønberegner</span></a></h1>')
     og = og_image or SITE["url"] + "/og.png"
     gsc = f'<meta name="google-site-verification" content="{esc(SITE["gsc"])}">' if SITE["gsc"] else ""
     return f"""<!doctype html>
@@ -224,12 +279,11 @@ def page(title, description, path, content, extra_head="", og_image=None, body_c
 <body{f' class="{body_class}"' if body_class else ''}>
 <header class="masthead">
   <div class="wrap mast-top">
-    <span class="mast-date">I dag: <span id="today">{today}</span></span>
-    <script>/* Dagens dato fra besøgendes ur (dansk tid); byggedatoen er reserve */try{{document.getElementById("today").textContent=new Date().toLocaleDateString("da-DK",{{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"Europe/Copenhagen"}}).replace(" den "," ")}}catch(e){{}}</script>
+    <span class="mast-date">I dag: {today}</span>
     <a class="btn-calc" href="/#lonberegner">Beregn din løn</a>
   </div>
   <div class="wrap mast-brand">
-    {brand}
+    <a class="logo" href="/">{LOGO_ICON}<span>Lønberegner</span></a>
     <p class="mast-tag">Din guide til løn, skat og pension · Opdateret med satserne for 2026</p>
   </div>
 </header>
@@ -523,18 +577,18 @@ def build():
     home_md = ROOT / "content" / "home.md"
     if home_md.exists():
         h = parse(home_md)
-        how = f'<section class="paper-sec how">{section_head(h["title"])}<div class="prose how-body">{h["html"]}</div></section>'
-        how_faq = faq_schema(h["html"])
+        how = how_section(h)
+        how_faq = faq_schema(h["html"])  # schema fra den oprindelige H3-struktur
     lead = "Se hvad du får udbetalt efter AM-bidrag, skat og pension – med satserne for 2026 i alle 98 kommuner."
     home = f"""<section class="front">
   <div class="front-main">
     <p class="kicker">Gratis lønberegner 2026</p>
-    <h2 class="front-title">Beregn din løn efter skat</h2>
+    <h1 class="front-h1">Lønberegner</h1>
     <p class="front-lead">{lead}</p>
     {calculator_html()}
   </div>
-  {'<div class="front-left">' + left + '</div>' if left else ''}
-  {'<div class="front-right">' + right + '</div>' if right else ''}
+  <div class="front-left"><div class="col-list">{left}</div>{rates_box()}</div>
+  <div class="front-right"><div class="col-list">{right}</div>{kommune_box("/kommuneskat-2026/" if "kommuneskat-2026" in slugs else "")}</div>
 </section>
 {'<section class="paper-sec">' + section_head("Blog", "/blog/") + '<div class="grid4">' + "".join(card(p) for p in posts[:8]) + '</div></section>' if posts else ''}
 {sections}
