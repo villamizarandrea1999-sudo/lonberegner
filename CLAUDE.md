@@ -31,6 +31,9 @@ long-tail searches and internal links back to `/`.
 - Articles with 4+ H2 headings get a table of contents. Build warns on descriptions > 155 chars,
   titles > 60 chars, unknown categories and internal links to pages that don't exist.
 - Homepage category sections (SKAT, LØN …) appear automatically when a category has ≥ 4 articles.
+- Front matter `calculator: true` embeds the calculator at the top of an article instead of the photo
+  (+ WebApplication JSON-LD), e.g. /skatteberegner/. Tool pages listed in `TOOLS` in build.py get a
+  menu link right after "Lønberegner" once published.
 - Empty categories are hidden from menu, sidebar and sitemap (page exists, noindex).
 - Images: Unsplash ids; default per category in `CAT_IMAGES`. A failed image shows a neutral
   placeholder (onerror), never a broken image.
@@ -67,16 +70,29 @@ skat: Skat · loen: Løn · pension: Pension · oekonomi: Privatøkonomi · guid
 - Every article links to the calculator (`/`) and to 1–3 related articles that exist.
 - No gambling, quick loans/SMS-lån or adult content.
 
-## Article plan
-Done: /mellemskat-topskat-2026/ (skat) · /kommuneskat-2026/ (skat) · /am-bidrag/ (loen) ·
-/atp-bidrag-2026/ (pension).
+## Article plan (keyword research, Dec 2026)
+Rule: one page per search intent, not one per keyword – synonyms go on the same page.
+- Homepage owns the "lønberegner" cluster (hvad får jeg udbetalt, løn efter skat, hvor meget får jeg
+  udbetalt, beregn løn, nettoløn beregner …). Never create separate pages for these.
 
-Next:
-1. Løn efter skat examples – e.g. "30.000 kr. efter skat", "40.000 kr. efter skat" (loen)
-2. Feriepenge beregner (loen) – possibly a second tool in `static/tools/`
-3. Beskæftigelsesfradrag 2026 (skat)
-4. Forskudsopgørelse – sådan retter du den (guider)
-5. English: "Salary after tax Denmark" (guider) – one English page for expats, `lang` attribute on content
+Done: /mellemskat-topskat-2026/ · /kommuneskat-2026/ · /am-bidrag/ · /atp-bidrag-2026/ ·
+/skatteberegner/ (tool) · /traekprocent-og-maanedsfradrag/ · /forskudsopgoerelse/ · /udbetaling-af-skat/
+(update with the 2027 dates for årsopgørelse 2026 when skat.dk publishes them).
+
+Next, in priority order:
+1. /hvor-meget-betaler-man-i-skat/ (skatteprocent danmark, hvad betaler man i skat)
+2. /gennemsnitsloen-danmark/ (gennemsnitsløn, medianløn, lønstatistik – needs Danmarks Statistik source)
+3. /brutto-netto-loen/ (nettoløn, brutto netto, bruttoløn)
+4. /personfradrag-2026/ (hvor meget må man tjene skattefrit)
+5. "X kr. efter skat" pages, e.g. /loen/30000-efter-skat/ for 20.000, 23.000–28.000, 30.000, 32.000,
+   35.000, 37.000, 40.000, 45.000, 50.000 – each needs unique content (real breakdown, table for several
+   kommuner, with/without pension), never an empty template.
+6. Calculators: /dagpenge-efter-skat/, /pension-efter-skat/, /b-skat-beregner/, /feriepenge-efter-skat/,
+   /timeloen-beregner/.
+7. Salary by profession ("[Profession] løn 2026 – før og efter skat", real overenskomst/løntrin data):
+   sygeplejerske, jurist, sundhedsplejerske, pædagog, cand.merc/økonom, tjener.
+8. English: /en/salary-calculator-denmark/ (tax calculator, salary calculator) with hreflang en.
+Skip: brand keywords (ida/jobindex/djøf lønberegner …), generic words without intent, old years, Swedish.
 
 ## Workflow rules
 - Always run `python build.py` (no errors/warnings) and the Node test above before pushing.

@@ -251,7 +251,10 @@
         (r.toptopskat > 0 ? money("Toptopskat (5 %)", r.toptopskat, true) : "");
       $("lb-rows").innerHTML = rows;
       $("lb-total").innerHTML = row("Til udbetaling", kr(r.nettoMd), kr(r.netto));
-      $("lb-note").innerHTML = "Fradrag brugt: beskæftigelsesfradrag " + kr(r.beskaeftigelsesfradrag) +
+      var samlet = r.am + r.skat;
+      $("lb-note").innerHTML = "<strong>Samlet skat inkl. AM-bidrag: " + kr(samlet) + " pr. år (" +
+        pct(r.brutto > 0 ? samlet / r.brutto * 100 : 0, 1) + " af bruttolønnen).</strong> " +
+        "Fradrag brugt: beskæftigelsesfradrag " + kr(r.beskaeftigelsesfradrag) +
         ", jobfradrag " + kr(r.jobfradrag) + ", personfradrag " + kr(RATES.personfradrag) +
         (r.fradrag > 0 ? ", øvrige fradrag " + kr(r.fradrag) : "") + " (pr. år). " +
         "Beregningen er vejledende – din præcise skat står i din forskudsopgørelse på " +

@@ -1,0 +1,80 @@
+---
+title: Udbetaling af skat – hvornår får man penge tilbage?
+description: Hvornår bliver overskydende skat udbetalt? Se datoerne for årsopgørelsen, udbetaling til NemKonto, hvorfor det kan tage tid, og fristen for restskat.
+date: 2026-12-02
+category: skat
+sponsored: false
+image: 1625225233840-695456021cde
+h1: Udbetaling af skat – hvornår får du penge tilbage?
+crumb: Udbetaling af skat
+---
+Har du betalt for meget i skat, får du pengene tilbage, når din **årsopgørelse** er klar. Overskydende skat bliver udbetalt automatisk til din **NemKonto** – for indkomståret 2025 fra **24. april 2026**. Årsopgørelsen for **2026** kommer i **marts 2027**.
+
+Her kan du se datoerne, hvordan udbetalingen foregår, hvorfor den nogle gange tager længere tid, og hvad du gør, hvis du i stedet skal betale restskat.
+
+## Hvornår bliver overskydende skat udbetalt?
+
+Skattestyrelsen udbetaler overskydende skat automatisk, efter at årsopgørelsen er dannet. Sådan så datoerne ud for **indkomståret 2025**:
+
+| Dato | Hvad sker der |
+|---|---|
+| Januar 2026 | Skattestyrelsen modtager oplysninger fra arbejdsgivere, banker m.fl. |
+| Februar 2026 | Oplysningerne samles, og skatten beregnes. |
+| 23. marts 2026 | Årsopgørelsen kan ses i TastSelv. |
+| Fra 24. april 2026 | Overskydende skat udbetales. |
+| 20. maj 2026 | Frist for at rette årsopgørelsen (normalt 1. maj – forlænget for 2025). |
+| 1. juli 2026 | Frist for at betale restskat, hvis du vil undgå rentetillæg. |
+
+**Årsopgørelsen for 2026** kommer i marts 2027. Skattestyrelsen offentliggør de præcise datoer for udbetaling i 2027 på skat.dk, og vi opdaterer artiklen, når de er kendt.
+
+## Sådan bliver pengene udbetalt
+
+Overskydende skat bliver altid udbetalt til din **NemKonto** – du skal ikke selv gøre noget. Du kan heller ikke få udbetalingen fremskyndet, heller ikke ved at ringe til Skattestyrelsen.
+
+Er beløbet 200 kr. eller derunder, og lykkes udbetalingen til din NemKonto ikke, bortfalder pengene efter 3 måneder. Sørg derfor for, at din NemKonto er opdateret.
+
+## Hvorfor tager udbetalingen længere tid?
+
+Ifølge Skattestyrelsen kan udbetalingen tage længere tid, hvis:
+
+- du ikke har indsendt din selvangivelse,
+- du skal have et stort beløb tilbage, fordi Skattestyrelsen så tjekker dine skatteforhold først,
+- du eller din ægtefælle skylder penge til det offentlige.
+
+Skylder du penge, som er sendt til inddrivelse – fx restskat fra tidligere år, licens eller børnebidrag – kan overskydende skat blive brugt til at betale gælden (modregning). Du får besked i Digital Post.
+
+For overskydende skat for indkomståret 2025 er rentetillægget 0 %.
+
+## Hvor meget får jeg tilbage i skat?
+
+Det står på din årsopgørelse i TastSelv. Beløbet er forskellen mellem den skat, der er trukket i løbet af året, og den skat, du faktisk skal betale ud fra din endelige indkomst og dine fradrag.
+
+Du får typisk penge tilbage, hvis du har haft flere fradrag eller en lavere indkomst, end din [forskudsopgørelse](/forskudsopgoerelse/) regnede med – eller hvis din trækprocent har været for høj. Omvendt skal du betale restskat, hvis du har tjent mere eller haft færre fradrag end forventet. Se, hvordan trækket bliver beregnet, i [trækprocent og månedsfradrag](/traekprocent-og-maanedsfradrag/).
+
+## Hvis du skal betale restskat
+
+Viser årsopgørelsen, at du har betalt for lidt, skal du betale restskat. For indkomståret 2025 var fristen **1. juli 2026**, hvis du ville undgå rentetillæg.
+
+Den bedste måde at undgå restskat på er at holde din forskudsopgørelse opdateret i løbet af året – fx når du får ny løn, nyt job eller dagpenge.
+
+## Ofte stillede spørgsmål om udbetaling af skat
+
+### Hvornår bliver overskydende skat udbetalt?
+
+For indkomståret 2025 blev overskydende skat udbetalt fra 24. april 2026. Årsopgørelsen for 2026 kommer i marts 2027, og Skattestyrelsen offentliggør datoerne for udbetalingen på skat.dk.
+
+### Hvornår kommer årsopgørelsen?
+
+Årsopgørelsen kommer i marts året efter indkomståret. For 2025 kunne den ses i TastSelv fra 23. marts 2026. Årsopgørelsen for 2026 kommer i marts 2027.
+
+### Hvor bliver pengene udbetalt til?
+
+Overskydende skat bliver udbetalt automatisk til din NemKonto.
+
+### Hvorfor har jeg ikke fået mine penge tilbage?
+
+Udbetalingen kan tage længere tid, hvis du ikke har indsendt din selvangivelse, skal have et stort beløb tilbage, eller hvis du eller din ægtefælle skylder penge til det offentlige. Så kan beløbet blive brugt til at betale gælden.
+
+### Kan jeg få udbetalingen hurtigere?
+
+Nej. Ifølge Skattestyrelsen kan du ikke fremskynde udbetalingen – heller ikke ved at ringe eller betale din gæld.

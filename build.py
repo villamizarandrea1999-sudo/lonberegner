@@ -13,8 +13,8 @@ SITE = {
     # Navngiven skribent: udfyld når der er en rigtig person, fx
     # {"name": "Fornavn Efternavn", "bio": "Kort bio …", "url": "/om-os/"}. Indtil da bruges redaktionen.
     "author": None,
-    "home_title": "Lønberegner 2026 – beregn din løn efter skat",
-    "home_description": "Gratis lønberegner 2026: se din løn efter skat i alle 98 kommuner – med AM-bidrag, bundskat, mellemskat, topskat, pension og fradrag.",
+    "home_title": "Lønberegner 2026 – hvad får jeg udbetalt efter skat?",
+    "home_description": "Hvad får jeg udbetalt? Gratis lønberegner 2026: se din løn efter skat i alle 98 kommuner – med AM-bidrag, skat, pension og fradrag.",
     "lang": "da-DK",       # dansk, rettet mod Danmark
     "country": "DK",
     # Google Analytics 4: skift til jeres rigtige måle-ID. Så længe der står XXXXXXX, indlæses ingen sporing.
@@ -23,6 +23,9 @@ SITE = {
     "gsc": "1fJ4e03YsKFnkv29eEJs82CIJoNSyQKZQa76GaIqMQ0",
 }
 ACTIVE_CATS = set()  # kategorier med mindst én publiceret artikel (sættes i build())
+# Værktøjssider i menuen efter "Lønberegner" (slug: menunavn) – vises kun, når siden er publiceret
+TOOLS = {"skatteberegner": "Skatteberegner"}
+ACTIVE_TOOLS = set()
 # Rækkefølgen her styrer menuen
 CATEGORIES = {
     "skat": "Skat",
@@ -238,7 +241,8 @@ def page(title, description, path, content, extra_head="", og_image=None, body_c
     canonical = SITE["url"] + path
     cur = ' aria-current="page"'
     nav = (f'<a href="/"{cur if path == "/" else ""}>Lønberegner</a>'
-           f'<a href="/blog/"{cur if path == "/blog/" else ""}>Blog</a>' + "".join(
+           + "".join(f'<a href="/{k}/"{cur if path == f"/{k}/" else ""}>{v}</a>' for k, v in TOOLS.items() if k in ACTIVE_TOOLS)
+           + f'<a href="/blog/"{cur if path == "/blog/" else ""}>Blog</a>' + "".join(
                f'<a href="/kategori/{k}/"{cur if path == f"/kategori/{k}/" else ""}>{v}</a>'
                for k, v in CATEGORIES.items() if k in ACTIVE_CATS))
     now = dk_now()
@@ -514,6 +518,9 @@ def build():
     ACTIVE_CATS.clear()
     ACTIVE_CATS.update(p["category"] for p in posts)  # tomme kategorier skjules i menu, sidebar og sitemap
     slugs = {p["slug"] for p in posts}
+    ACTIVE_TOOLS.clear()
+    ACTIVE_TOOLS.update(k for k in TOOLS if k in slugs)
+    calc_tag = f'<script src="/tools/lonberegner.js?v={asset_ver("tools/lonberegner.js")}" defer></script>'
     known = slugs | {f.stem for f in (ROOT / "content/pages").glob("*.md")} | {"blog", ""} | \
         {f"kategori/{k}" for k in ACTIVE_CATS}
 
@@ -546,6 +553,15 @@ def build():
                 + f'<span>{p["reading"]} min. læsetid</span></p>')
         rel_html = ('<section class="related">' + section_head("Læs også") + '<div class="grid4">'
                     + "".join(card(q) for q in related) + '</div></section>') if related else ""
+        # Front matter `calculator: true`: lønberegneren indsættes øverst i stedet for billedet (fx /skatteberegner/)
+        tool = p.get("calculator", "").lower() == "true"
+        tool_head = ""
+        if tool:
+            tool_head = calc_tag + "\n" + jsonld({
+                "@context": "https://schema.org", "@type": "WebApplication", "name": h1,
+                "url": f"{SITE['url']}/{p['slug']}/", "applicationCategory": "FinanceApplication",
+                "operatingSystem": "Alle", "inLanguage": SITE["lang"], "description": p.get("description", ""),
+                "offers": {"@type": "Offer", "price": "0", "priceCurrency": "DKK"}})
         content = f"""{crumbs(trail)}
 <div class="post-layout">
 <article class="post">
@@ -555,11 +571,11 @@ def build():
     <p class="lead">{esc(p.get('description', ''))}</p>
     {meta}
   </header>
-  <figure class="post-hero">{thumb(p, 1400, 788, eager=True, cls="thumb wide")}</figure>
+  {calculator_html() if tool else f'<figure class="post-hero">{thumb(p, 1400, 788, eager=True, cls="thumb wide")}</figure>'}
   {notice}
   {toc_html(p)}
   <div class="prose">{p['html']}</div>
-  <p class="calc-inline"><a href="/#lonberegner">Beregn din egen løn efter skat i lønberegneren →</a></p>
+  <p class="calc-inline"><a href="{'#lonberegner' if tool else '/#lonberegner'}">{'Til beregneren øverst på siden ↑' if tool else 'Beregn din egen løn efter skat i lønberegneren →'}</a></p>
   <footer class="post-foot"><span>Kategori:</span> <a href="/kategori/{p['category']}/">{cat}</a></footer>
   {author_box()}
 </article>
@@ -569,7 +585,7 @@ def build():
         if len(p["title"]) > 60:
             WARNINGS.append(f"{p['slug']}: titlen er {len(p['title'])} tegn (Google viser ca. 60)")
         write(f"/{p['slug']}/", page(page_title(p["title"]), p.get("description", ""), f"/{p['slug']}/", content,
-                                     schema + "\n" + faq_schema(p["html"]) + "\n" + breadcrumb_schema(trail),
+                                     schema + "\n" + faq_schema(p["html"]) + "\n" + breadcrumb_schema(trail) + "\n" + tool_head,
                                      og_image=image_url(p, 1200, 630), og_type="article"))
 
     # ---------- Forside: avislayout med lønberegneren i midten ----------
@@ -619,7 +635,6 @@ def build():
              "publisher": {"@id": f"{base}/#organization"}},
         ],
     })
-    calc_tag = f'<script src="/tools/lonberegner.js?v={asset_ver("tools/lonberegner.js")}" defer></script>'
     write("/", page(SITE["home_title"], SITE["home_description"], "/", home,
                     f"{site_schema}\n{how_faq}\n{calc_tag}", body_class="home"))
 

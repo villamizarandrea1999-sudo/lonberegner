@@ -36,9 +36,13 @@ Fra 2026 er der tre trin oven på bundskatten:
 | Topskat | 7,5 % | 777.900 kr. |
 | Toptopskat | 5 % | 2.592.700 kr. |
 
-Skatteloftet på 44,57 % for kommuneskat, bundskat og mellemskat kan sænke mellemskatten, hvis du bor i en kommune med høj kommuneskat. Læs hele forklaringen i [mellemskat og topskat 2026](/mellemskat-topskat-2026/).
+Skatteloftet på 44,57 % for kommuneskat, bundskat og mellemskat kan sænke mellemskatten, hvis du bor i en kommune med høj kommuneskat. Læs hele forklaringen i [mellemskat og topskat 2026](/mellemskat-topskat-2026/). Vil du kun se skatten, så brug [skatteberegneren](/skatteberegner/).
 
 ## Ofte stillede spørgsmål om lønberegneren
+
+### Hvad får jeg udbetalt efter skat?
+
+Det afhænger af din løn, din kommune, din pension og dine fradrag. Med 40.000 kr. om måneden i København får du fx ca. 26.560 kr. udbetalt (uden kirkeskat og pension, med fuldt ATP-bidrag). Skriv din egen løn i lønberegneren øverst på siden, så ser du dit tal.
 
 ### Hvor præcis er lønberegneren?
 
