@@ -61,10 +61,6 @@ København har den laveste kommuneskat i 2026 med 23,39 %. Derefter kommer Vejle
 
 Den højeste kommuneskat i 2026 er 26,30 %. Den har 11 kommuner: Brønderslev, Haderslev, Langeland, Lolland, Læsø, Nyborg, Odsherred, Sorø, Svendborg, Vesthimmerland og Vordingborg.
 
-### Hvilken kommune betaler jeg skat til?
-
-Du betaler kommuneskat og kirkeskat til den kommune, du bor i. Flytter du, ændres satsen på dit skattekort, når din adresse er opdateret.
-
 ### Er kirkeskat en del af kommuneskatten?
 
 Nej, kirkeskat er en særskilt skat, som kun medlemmer af folkekirken betaler. Den beregnes dog af det samme grundlag som kommuneskatten.

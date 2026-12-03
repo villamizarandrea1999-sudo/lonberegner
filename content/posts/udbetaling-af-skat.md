@@ -23,7 +23,7 @@ Skattestyrelsen udbetaler overskydende skat automatisk, efter at årsopgørelsen
 | 23. marts 2026 | Årsopgørelsen kan ses i TastSelv. |
 | Fra 24. april 2026 | Overskydende skat udbetales. |
 | 20. maj 2026 | Frist for at rette årsopgørelsen (normalt 1. maj – forlænget for 2025). |
-| 1. juli 2026 | Frist for at betale restskat, hvis du vil undgå rentetillæg. |
+| 1. juli 2026 | Frist for at betale restskat med den lave rente (3,7 %) i stedet for procenttillæg (5,7 %). |
 
 **Årsopgørelsen for 2026** kommer i marts 2027. Skattestyrelsen offentliggør de præcise datoer for udbetaling i 2027 på skat.dk, og vi opdaterer artiklen, når de er kendt.
 
@@ -45,7 +45,7 @@ Ifølge Skattestyrelsen kan udbetalingen tage længere tid, hvis:
 
 Skylder du penge, som er sendt til inddrivelse – fx restskat fra tidligere år, licens eller børnebidrag – kan overskydende skat blive brugt til at betale gælden (modregning). Du får besked i Digital Post.
 
-For overskydende skat for indkomståret 2025 er rentetillægget 0 %.
+Procentgodtgørelsen af overskydende skat er 0 % for indkomståret 2025.
 
 ## Hvor meget får jeg tilbage i skat?
 
@@ -55,7 +55,14 @@ Du får typisk penge tilbage, hvis du har haft flere fradrag eller en lavere ind
 
 ## Hvis du skal betale restskat
 
-Viser årsopgørelsen, at du har betalt for lidt, skal du betale restskat. For indkomståret 2025 gjaldt det godt 800.000 borgere, som i gennemsnit skulle betale 9.850 kr. For indkomståret 2025 var fristen **1. juli 2026**, hvis du ville undgå rentetillæg.
+Viser årsopgørelsen, at du har betalt for lidt, skal du betale restskat. For indkomståret 2025 gjaldt det godt 800.000 borgere, som i gennemsnit skulle betale 9.850 kr. Sådan var reglerne for restskat for indkomståret 2025:
+
+| Hvornår betaler du? | Hvad koster det? |
+|---|---|
+| Senest 1. juli 2026 | Rente på 3,7 % fra 1. januar til betalingsdagen |
+| Efter 1. juli 2026 | Procenttillæg på 5,7 % af restskatten |
+
+Betaler du ikke selv, bliver restskatten op til **25.368 kr. inkl. tillæg** regnet ind i din skat for 2027. Er restskatten større, skal du som minimum betale det, der ligger over 25.368 kr. – det bliver opkrævet automatisk i op til tre rater i august, september og oktober 2026. Du kan også vælge at indbetale frivilligt.
 
 Den bedste måde at undgå restskat på er at holde din forskudsopgørelse opdateret i løbet af året – fx når du får ny løn, nyt job eller dagpenge.
 

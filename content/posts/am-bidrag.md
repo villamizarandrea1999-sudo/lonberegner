@@ -16,6 +16,8 @@ Herunder kan du se, hvad AM-bidraget er, et regneeksempel trin for trin og en ta
 
 AM-bidraget er en skat på **8 %** af din løn og andre indtægter fra arbejde. Det trækkes, før de andre skatter beregnes, og det trækkes af hele grundlaget – der er intet fradrag, før du begynder at betale.
 
+**Unge under 18 år:** Fra og med 2026 betaler du først AM-bidrag fra det år, du fylder 18 år.
+
 Grundlaget for AM-bidrag er din bruttoløn minus:
 
 - dit **ATP-bidrag** (99 kr. om måneden ved fuldtid – se [ATP-bidrag 2026](/atp-bidrag-2026/))
@@ -77,7 +79,7 @@ For en fuldtidsansat uden egen pension er AM-bidraget ca. 3.192 kr. om måneden 
 
 ### Er der fradrag i AM-bidraget?
 
-Nej. Personfradraget og beskæftigelsesfradraget gælder ikke AM-bidraget. Du betaler 8 % af hele grundlaget fra første krone.
+Nej. Personfradraget og beskæftigelsesfradraget gælder ikke AM-bidraget. Du betaler 8 % af hele grundlaget fra første krone. Undtagelsen er unge: Fra og med 2026 betaler du først AM-bidrag fra det år, du fylder 18 år.
 
 ### Betaler man AM-bidrag af pension?
 

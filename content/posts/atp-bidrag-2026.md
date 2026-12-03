@@ -22,7 +22,7 @@ ATP-bidraget afhænger af, hvor mange timer du arbejder om måneden. Du betaler 
 | 39–77 timer | 33 kr. | 66 kr. | 99 kr. |
 | Under 39 timer | 0 kr. | 0 kr. | 0 kr. |
 
-Satserne gælder for månedslønnede. Arbejder du fuldtid, ligger du i det øverste trin, og din egen andel er 99 kr. om måneden – 1.188 kr. om året.
+Satserne er ATP's A-bidrag for månedslønnede i 2026 (kilde: borger.dk, ATP-satser for 2026 i privat virksomhed). Arbejder du fuldtid, ligger du i det øverste trin, og din egen andel er 99 kr. om måneden – 1.188 kr. om året.
 
 ## Hvad er ATP?
 

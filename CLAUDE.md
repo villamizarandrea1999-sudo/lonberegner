@@ -43,6 +43,15 @@ long-tail searches and internal links back to `/`.
   No tracking cookies yet – add a consent banner + update /privatlivspolitik/ before adding GA/ads.
 
 ## Update every January (from skat.dk)
+Official sources (verified 2 Dec 2026; the first three need a real browser – they load with JavaScript):
+- Rates & limits: https://skat.dk/hjaelp/satser (shows this year and next year side by side)
+- Kommuneskat/kirkeskat, all 98: https://svmn.dk/tal-og-metode/satser/oversigt-over-kommuneskatter
+  (choose the year; its "Skatteloftsnedslag" column must equal 7,5 % minus our mellemskat rate)
+- ATP: https://www.borger.dk/pension-og-efterloen/ATP-Livslang-pension-oversigt/atp-bidraget/atp-satser-for-privat-virksomhed
+- Restskat rules: https://skat.dk/borger/aarsopgoerelse/betal-restskat/betal-restskat
+- Årsopgørelse dates: https://skat.dk/borger/aarsopgoerelse/aarsopgoerelsen
+- Gennemsnitsløn: Danmarks Statistik "Lønstruktur" NYT (each September)
+
 1. `RATES` in `static/tools/lonberegner.js`: AM-bidrag, personfradrag, bundskat, mellemskat/topskat/
    toptopskat rates and limits, skatteloft, beskæftigelsesfradrag (rate + max), jobfradrag
    (rate, limit, max), ATP.
