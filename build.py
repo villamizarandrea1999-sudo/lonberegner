@@ -20,7 +20,7 @@ SITE = {
     # Google Analytics 4: skift til jeres rigtige måle-ID. Så længe der står XXXXXXX, indlæses ingen sporing.
     "ga_id": "G-XXXXXXX",
     # Google Search Console: indsæt verifikationskoden (kun content-værdien). Tom = intet meta-tag.
-    "gsc": "",
+    "gsc": "1fJ4e03YsKFnkv29eEJs82CIJoNSyQKZQa76GaIqMQ0",
 }
 ACTIVE_CATS = set()  # kategorier med mindst én publiceret artikel (sættes i build())
 # Rækkefølgen her styrer menuen
