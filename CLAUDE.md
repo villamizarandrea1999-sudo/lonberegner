@@ -8,14 +8,15 @@ and long-tail searches; later earn from ads, affiliate links and sponsored posts
 
 ## Search intent
 The intent for "lønberegner" is the calculator itself, so the calculator is always the main
-element of the homepage (H1 "Lønberegner", calculator directly under it). Articles support it with
+element of the homepage. The masthead name "Lønberegner" is the homepage H1 (only once on the page);
+the calculator sits directly under the heading "Beregn din løn efter skat". Articles support it with
 long-tail searches and internal links back to `/`.
 
 ## How the site works (do not break)
 - Static site on GitHub Pages, built by `build.py` (Python + markdown), same setup as spelfortva.com.
   Custom domain lonberegner.dk (`static/CNAME`), HTTPS enforced.
 - `python build.py` → `dist/`. Pushing to main triggers GitHub Actions (build + deploy). A daily
-  rebuild (05:00 UTC) publishes future-dated articles and refreshes "I dag: {dato}" in the header.
+  rebuild (05:00 UTC) publishes future-dated articles.
 - Preview locally: `python -m http.server 8000 --directory dist` (root-relative links don't work from file://).
 - Calculator: `static/tools/lonberegner.js`, vanilla JS. `RATES` and `KOMMUNER` at the top of the file.
   The engine `calc()` is DOM-free and exported with `module.exports` (testable in Node).
