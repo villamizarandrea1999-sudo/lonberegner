@@ -84,7 +84,7 @@ Skriv din egen løn, pension og kommune i [lønberegneren](/) for at få dit pr�
 
 ## Gennemsnitlig timeløn
 
-Danmarks Statistik regner timelønnen om til månedsløn ved at gange med 160,33 timer (en 37-timers uge). Regner man baglæns, svarer en gennemsnitlig månedsløn på 53.916 kr. til ca. **336 kr. i timen**, og medianlønnen på 48.700 kr. til ca. **304 kr. i timen** – før skat og inklusive pension.
+Danmarks Statistik regner timelønnen om til månedsløn ved at gange med 160,33 timer (en 37-timers uge). Regner man baglæns, svarer en gennemsnitlig månedsløn på 53.916 kr. til ca. **336 kr. i timen**, og medianlønnen på 48.700 kr. til ca. **304 kr. i timen** – før skat og inklusive pension. Vil du regne din egen timeløn om til månedsløn – eller omvendt – så brug beregneren [timeløn til månedsløn](/timeloen-til-maanedsloen/). Typiske lønninger for sygeplejersker, læger, pædagoger og andre fag finder du under [lønberegner for dit fag](/loenberegner-fag/).
 
 ## Ofte stillede spørgsmål om gennemsnitsløn
 

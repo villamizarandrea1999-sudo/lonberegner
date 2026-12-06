@@ -90,3 +90,8 @@ Nej. Din egen pensionsindbetaling trækkes fra, før nettolønnen beregnes. Til 
 ### Hvor mange procent af bruttolønnen får man udbetalt?
 
 Med de satser, der gælder i 2026, får du ca. 60–70 % af bruttolønnen udbetalt ved månedslønninger mellem 20.000 og 80.000 kr. (København, uden kirkeskat og pension). Jo højere løn, jo lavere andel.
+
+## Se også
+
+- [Timeløn til månedsløn](/timeloen-til-maanedsloen/) – omregn timeløn og se løn efter skat
+- [Lønberegner for dit fag](/loenberegner-fag/) – typisk løn for sygeplejersker, læger, pædagoger m.fl.
