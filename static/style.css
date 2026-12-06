@@ -288,6 +288,7 @@ h1,h2,h3,.card-title{font-family:var(--head);font-weight:700;line-height:1.15}
 .how-cta p{margin:0;font:700 clamp(1.3rem,3vw,1.8rem)/1.15 var(--head);text-transform:uppercase}
 .how-cta a{background:var(--accent);color:#fff;text-decoration:none;font:600 .95rem var(--head);letter-spacing:.06em;text-transform:uppercase;padding:13px 18px}
 .how-cta a:hover{background:var(--accent-dark)}
+.sal-table{scroll-margin-top:60px}
 .sal-table .prose{max-width:none}
 .sal-table table{width:100%}
 .sal-table td:not(:first-child),.sal-table th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}
