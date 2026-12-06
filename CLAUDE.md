@@ -64,6 +64,8 @@ Official sources (verified 2 Dec 2026; the first three need a real browser – t
 3. Year in titles/texts: homepage title + description in `SITE`, calculator texts ("2026"),
    tagline in build.py, home.md, articles with the year in slug/title (add `updated:`).
 4. Re-run the Node test and update all example tables in the articles.
+   Static tables to recompute with calc(): homepage "Løn efter skat 2026 – tabel" (content/home.md, shown
+   under the calculator), /loenberegner-fag/ (22 fag), fag pages, timeløn, brutto-netto, am-bidrag.
 
 - Fag pages (/loenberegner-*/): salaries from DST Statistikbanken LONSOFFR (public personnel groups,
   sector 1032, standardberegnet månedsfortjeneste, median/kvartiler × 160,33). Fetch with the free API
@@ -75,6 +77,11 @@ Run `node tests/calc.test.js` (must print OK). Current test (2026, København, n
 ```
 node -e "const {calc}=require('./static/tools/lonberegner.js');for(const b of [30000,40000,80000,100000])console.log(b,Math.round(calc({brutto:b}).nettoMd))"
 ```
+
+## Titles and headings
+- `<title>` never ends with "| Lønberegner" (one rule for all pages); titles ≤ 60 chars and descriptive on
+  their own. Category pages use `seo_title:` in content/categories/*.md.
+- Article cards use `<p class="card-title">`, not H3 (the same article appears several times per page).
 
 ## Categories (slug: name, menu order)
 skat: Skat · loen: Løn · pension: Pension · oekonomi: Privatøkonomi · guider: Guider

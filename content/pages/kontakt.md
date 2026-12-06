@@ -1,5 +1,5 @@
 ---
-title: Kontakt
+title: Kontakt Lønberegner
 description: Kontakt Lønberegner – spørgsmål, rettelser og samarbejde.
 date: 2026-11-26
 ---

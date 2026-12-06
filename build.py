@@ -137,7 +137,7 @@ def how_section(h):
     body = h["html"]
     first = body.find("<h2")
     intro, rest = (body[:first], body[first:]) if first >= 0 else (body, "")
-    steps, faq, extra = [], "", []
+    steps, faq, extra, table = [], "", [], ""
     for title, content in re.findall(r"<h2[^>]*>(.*?)</h2>(.*?)(?=<h2|\Z)", rest, re.S):
         if title.strip().startswith("Ofte stillede spørgsmål"):
             qs = "".join(f'<details class="faq-item"><summary>{q}</summary><div class="faq-a">{a.strip()}</div></details>'
@@ -145,6 +145,10 @@ def how_section(h):
             faq = f'<div class="how-faq"><h2 class="how-sub">{title}</h2>{qs}</div>'
             continue
         m = re.match(r"\s*(\d+)\.\s*(.*)", title, re.S)
+        if title.strip().startswith("Løn efter skat"):  # lønstabellen vises lige under beregneren
+            table = (f'<section class="paper-sec sal-table" id="tabel">{section_head(strip_tags(title))}'
+                     f'<div class="prose">{content.strip()}</div></section>')
+            continue
         if not m:  # H2 uden nummer: almindeligt afsnit efter trinnene (fx deltid)
             extra.append(f'<div class="how-extra prose"><h2 class="how-sub">{title}</h2>{content.strip()}</div>')
             continue
@@ -152,7 +156,7 @@ def how_section(h):
         wide = " step-wide" if "<table" in content else ""
         steps.append(f'<article class="step{wide}"><span class="step-no">{no}</span><h3>{name}</h3>'
                      f'<div class="step-body prose">{content.strip()}</div></article>')
-    return f"""<section class="how" id="saadan">
+    return table, f"""<section class="how" id="saadan">
   <div class="rule-head"><h2>{esc(h["title"])}</h2></div>
   <div class="how-intro prose">{intro.strip()}</div>
   <div class="steps">{"".join(steps)}</div>
@@ -371,12 +375,12 @@ def card(p, kind="grid"):
     href = f"/{p['slug']}/"
     title, desc = esc(p.get("crumb") if kind == "small" and p.get("crumb") else p["title"]), esc(p.get("description", ""))
     if kind == "small":
-        return f"""<article class="mini"><a href="{href}"><div class="mini-text"><h3>{title}</h3><p class="excerpt">{desc}</p></div>
+        return f"""<article class="mini"><a href="{href}"><div class="mini-text"><p class="card-title">{title}</p><p class="excerpt">{desc}</p></div>
   {thumb(p, 160, 160, cls="thumb sq")}</a></article>"""
-    h = "h3"
+    # Korttitler er almindelig tekst (ikke H3): samme artikel kan stå flere steder på en side
     return f"""<article class="card card-{kind}"><a href="{href}">
   {thumb(p, 900 if kind == "big" else 600)}
-  <{h}>{esc(p["title"])}</{h}><p class="excerpt">{desc}</p>{meta_line(p)}</a></article>"""
+  <p class="card-title">{esc(p["title"])}</p><p class="excerpt">{desc}</p>{meta_line(p)}</a></article>"""
 
 
 def section_head(title, href=None, tag="h2"):
@@ -427,9 +431,11 @@ def author_box():
 
 
 def page_title(title):
-    """Tilføj sitenavnet kun hvis hele titlen holder sig inden for ~60 tegn (det Google viser)."""
-    full = f"{title} | {SITE['name']}"
-    return full if len(full) <= 60 else title
+    """Ens titler på hele sitet: aldrig " | Lønberegner" til sidst (de fleste titler er for lange til det).
+    Korte titler skal derfor selv være beskrivende. Build advarer ved over 60 tegn."""
+    if len(title) > 60:
+        WARNINGS.append(f"titel over 60 tegn: {title} ({len(title)})")
+    return title
 
 
 def strip_tags(s):
@@ -636,8 +642,6 @@ def build():
 {sidebar(posts, p)}
 </div>
 {rel_html}"""
-        if len(p["title"]) > 60:
-            WARNINGS.append(f"{p['slug']}: titlen er {len(p['title'])} tegn (Google viser ca. 60)")
         write(f"/{p['slug']}/", page(page_title(p["title"]), p.get("description", ""), f"/{p['slug']}/", content,
                                      schema + "\n" + faq_schema(p["html"]) + "\n" + breadcrumb_schema(trail) + "\n" + tool_head,
                                      og_image=image_url(p, 1200, 630), og_type="article"))
@@ -651,11 +655,11 @@ def build():
         if len(items) >= CAT_SECTION_MIN:
             sections += (f'<section class="paper-sec">{section_head(v, f"/kategori/{k}/")}'
                          f'<div class="grid4">{"".join(card(p) for p in items[:4])}</div></section>')
-    how, how_faq = "", ""
+    how, how_faq, table = "", "", ""
     home_md = ROOT / "content" / "home.md"
     if home_md.exists():
         h = parse(home_md)
-        how = how_section(h)
+        table, how = how_section(h)
         how_faq = faq_schema(h["html"])  # schema fra den oprindelige H3-struktur
     fag = sorted((p for p in posts if p.get("fag")), key=lambda q: q["fag"])
     fag_row = (f'<section class="paper-sec">{section_head("Lønberegner for dit fag", f"/{FAG_HUB}/" if FAG_HUB in slugs else None)}'
@@ -672,6 +676,7 @@ def build():
   <div class="front-left"><div class="col-list">{left}</div>{rates_box()}</div>
   <div class="front-right"><div class="col-list">{right}</div>{kommune_box("/kommuneskat-2026/" if "kommuneskat-2026" in slugs else "")}</div>
 </section>
+{table}
 {'<section class="paper-sec">' + section_head("Blog", "/blog/") + '<div class="grid4">' + "".join(card(p) for p in posts[:8]) + '</div></section>' if posts else ''}
 {fag_row}
 {sections}
@@ -712,12 +717,14 @@ def build():
         noindex = "" if items else '<meta name="robots" content="noindex">'  # tom kategori: findes, men indekseres ikke
         cat_md = ROOT / "content" / "categories" / f"{k}.md"
         h1, desc, intro_html = v, f"Artikler om {v.lower()} – forklaret med satserne for 2026.", ""
+        seo_title = ""
         if cat_md.exists():
             c = parse(cat_md)
             h1, desc = c.get("title", v), c.get("description", desc)
+            seo_title = c.get("seo_title", "")  # <title>, hvis den skal være mere beskrivende end H1
             intro_html = f'<div class="cat-intro prose">{c["html"]}</div>'
         trail = [("Forside", "/"), (v, f"/kategori/{k}/")]
-        write(f"/kategori/{k}/", page(page_title(h1), desc, f"/kategori/{k}/",
+        write(f"/kategori/{k}/", page(page_title(seo_title or h1), desc, f"/kategori/{k}/",
                                       f'{crumbs(trail)}<header class="page-head"><h1>{esc(h1)}</h1></header>{intro_html}<div class="grid4">{body}</div>',
                                       noindex + breadcrumb_schema(trail)))
 
@@ -728,7 +735,7 @@ def build():
                                      f'<article class="post page"><h1>{esc(p["title"])}</h1><div class="prose">{p["html"]}</div></article>'))
 
     # 404
-    (DIST / "404.html").write_text(page("Siden findes ikke | " + SITE["name"], "Siden blev ikke fundet.", "/404.html",
+    (DIST / "404.html").write_text(page(page_title("Siden findes ikke"), "Siden blev ikke fundet.", "/404.html",
         '<div class="post page"><h1>Ups! Siden findes ikke.</h1><p>Siden er måske flyttet eller slettet.</p>'
         '<p><a href="/">Gå til lønberegneren</a> eller <a href="/blog/">læs bloggen</a>.</p></div>',
         '<meta name="robots" content="noindex">'), encoding="utf-8")
