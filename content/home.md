@@ -7,7 +7,7 @@ Lønberegneren viser, hvad du ca. får udbetalt, når AM-bidrag, skat, pension o
 
 ## 1. Pension og ATP trækkes først
 
-Din egen pensionsindbetaling (den del, du selv betaler via arbejdsgiveren) og dit ATP-bidrag trækkes fra bruttolønnen, før der beregnes AM-bidrag. Arbejder du fuldtid, betaler du **99 kr. om måneden** i ATP. Læs mere om [ATP-bidraget i 2026](/atp-bidrag-2026/).
+Din egen pensionsindbetaling (den del, du selv betaler via arbejdsgiveren) og dit ATP-bidrag trækkes fra bruttolønnen, før der beregnes AM-bidrag. Arbejder du fuldtid, betaler du **99 kr. om måneden** i ATP – på deltid mindre. Læs mere om [ATP-bidraget i 2026](/atp-bidrag-2026/).
 
 ## 2. AM-bidrag på 8 %
 
@@ -37,6 +37,10 @@ Fra 2026 er der tre trin oven på bundskatten:
 | Toptopskat | 5 % | 2.592.700 kr. |
 
 Skatteloftet på 44,57 % for kommuneskat, bundskat og mellemskat kan sænke mellemskatten, hvis du bor i en kommune med høj kommuneskat. Læs hele forklaringen i [mellemskat og topskat 2026](/mellemskat-topskat-2026/). Vil du kun se skatten, så brug [skatteberegneren](/skatteberegner/).
+
+## Lønberegner for deltid og nedsat tid
+
+Arbejder du deltid eller på nedsat tid, så skriv dit timetal i feltet **"Timer pr. uge"** i lønberegneren (37 timer er fuld tid). Skriv den løn, du faktisk får for dine timer. Beregneren regner så dit **ATP-bidrag** efter timetallet – 99, 66 eller 33 kr. om måneden eller intet ATP under 9 timer om ugen – og viser under resultatet, hvad din løn svarer til **omregnet til fuld tid**. Har du timeløn, kan du regne den om i [timeløn til månedsløn](/timeloen-til-maanedsloen/), og vil du se typiske lønninger, så se [lønberegner for dit fag](/loenberegner-fag/).
 
 ## Ofte stillede spørgsmål om lønberegneren
 

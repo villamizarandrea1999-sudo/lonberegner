@@ -26,6 +26,8 @@ ACTIVE_CATS = set()  # kategorier med mindst én publiceret artikel (sættes i b
 # Værktøjssider i menuen efter "Lønberegner" (slug: menunavn) – vises kun, når siden er publiceret
 TOOLS = {"skatteberegner": "Skatteberegner"}
 ACTIVE_TOOLS = set()
+# Fagsider: hub-siden får menupunktet "Fag" efter "Blog"; artikler med `fag:` i front matter vises som kort på hubben
+FAG_HUB = "loenberegner-fag"
 # Rækkefølgen her styrer menuen
 CATEGORIES = {
     "skat": "Skat",
@@ -135,7 +137,7 @@ def how_section(h):
     body = h["html"]
     first = body.find("<h2")
     intro, rest = (body[:first], body[first:]) if first >= 0 else (body, "")
-    steps, faq = [], ""
+    steps, faq, extra = [], "", []
     for title, content in re.findall(r"<h2[^>]*>(.*?)</h2>(.*?)(?=<h2|\Z)", rest, re.S):
         if title.strip().startswith("Ofte stillede spørgsmål"):
             qs = "".join(f'<details class="faq-item"><summary>{q}</summary><div class="faq-a">{a.strip()}</div></details>'
@@ -143,7 +145,10 @@ def how_section(h):
             faq = f'<div class="how-faq"><h2 class="how-sub">{title}</h2>{qs}</div>'
             continue
         m = re.match(r"\s*(\d+)\.\s*(.*)", title, re.S)
-        no, name = (m.group(1), m.group(2)) if m else (str(len(steps) + 1), title)
+        if not m:  # H2 uden nummer: almindeligt afsnit efter trinnene (fx deltid)
+            extra.append(f'<div class="how-extra prose"><h2 class="how-sub">{title}</h2>{content.strip()}</div>')
+            continue
+        no, name = m.group(1), m.group(2)
         wide = " step-wide" if "<table" in content else ""
         steps.append(f'<article class="step{wide}"><span class="step-no">{no}</span><h3>{name}</h3>'
                      f'<div class="step-body prose">{content.strip()}</div></article>')
@@ -151,6 +156,7 @@ def how_section(h):
   <div class="rule-head"><h2>{esc(h["title"])}</h2></div>
   <div class="how-intro prose">{intro.strip()}</div>
   <div class="steps">{"".join(steps)}</div>
+  {"".join(extra)}
   {faq}
   <div class="how-cta"><p>Klar til at se dit eget tal?</p><a href="#lonberegner">Beregn din løn efter skat →</a></div>
 </section>"""
@@ -250,7 +256,8 @@ def page(title, description, path, content, extra_head="", og_image=None, body_c
     cur = ' aria-current="page"'
     nav = (f'<a href="/"{cur if path == "/" else ""}>Lønberegner</a>'
            + "".join(f'<a href="/{k}/"{cur if path == f"/{k}/" else ""}>{v}</a>' for k, v in TOOLS.items() if k in ACTIVE_TOOLS)
-           + f'<a href="/blog/"{cur if path == "/blog/" else ""}>Blog</a>' + "".join(
+           + f'<a href="/blog/"{cur if path == "/blog/" else ""}>Blog</a>'
+           + (f'<a href="/{FAG_HUB}/"{cur if path == f"/{FAG_HUB}/" else ""}>Fag</a>' if FAG_HUB in ACTIVE_TOOLS else "") + "".join(
                f'<a href="/kategori/{k}/"{cur if path == f"/kategori/{k}/" else ""}>{v}</a>'
                for k, v in CATEGORIES.items() if k in ACTIVE_CATS))
     now = dk_now()
@@ -472,30 +479,65 @@ def toc_html(p):
     return f'<details class="toc" open><summary>Indhold</summary><ol>{items}</ol></details>'
 
 
-def calculator_html():
-    """Formular og resultatboks; static/tools/lonberegner.js regner og udfylder resultatet."""
+def calculator_html(brutto=None):
+    """Formular og resultatboks; static/tools/lonberegner.js regner og udfylder resultatet.
+    brutto: forudfyldt månedsløn (fx på fagsiderne); standard 40.000 kr."""
     opts = "".join(f'<option{" selected" if n == "København" else ""}>{esc(n)}</option>' for n, _, _ in KOMMUNER)
-    return f"""<section id="lonberegner" class="calc" aria-label="Lønberegner">
+    data = f' data-brutto="{int(brutto)}"' if brutto else ""
+    value = f"{int(brutto):,}".replace(",", ".") if brutto else "40.000"
+    return f"""<section id="lonberegner" class="calc" aria-label="Lønberegner"{data}>
 <form id="lb-form" class="calc-form" novalidate>
   <div class="f f-wide"><label for="lb-brutto">Bruttoløn (før skat)</label>
-    <div class="inp-row"><input id="lb-brutto" inputmode="decimal" value="40.000" autocomplete="off">
+    <div class="inp-row"><input id="lb-brutto" inputmode="decimal" value="{value}" autocomplete="off">
     <select id="lb-periode" aria-label="Periode"><option value="md">pr. måned</option><option value="aar">pr. år</option></select></div></div>
-  <div class="f f-wide"><label for="lb-kommune">Kommune</label><select id="lb-kommune">{opts}</select></div>
+  <div class="f"><label for="lb-timer">Timer pr. uge</label><input id="lb-timer" inputmode="decimal" value="37" autocomplete="off">
+    <small>37 = fuld tid. Styrer dit ATP-bidrag</small></div>
   <div class="f"><label for="lb-pension">Egen pension (%)</label><input id="lb-pension" inputmode="decimal" value="4" autocomplete="off"></div>
+  <div class="f"><label for="lb-kommune">Kommune</label><select id="lb-kommune">{opts}</select></div>
   <div class="f"><label for="lb-fradrag">Andre fradrag (kr./år)</label><input id="lb-fradrag" inputmode="decimal" value="0" autocomplete="off">
     <small>Kørsel, fagforening, a-kasse</small></div>
-  <label class="chk"><input type="checkbox" id="lb-kirke" checked> Medlem af folkekirken</label>
-  <label class="chk"><input type="checkbox" id="lb-fuldtid" checked> Fuldtid (ATP 99 kr./md.)</label>
+  <label class="chk f-wide"><input type="checkbox" id="lb-kirke" checked> Medlem af folkekirken</label>
 </form>
 <div class="calc-result" aria-live="polite">
   <div class="res-head"><p class="res-label">Du får udbetalt ca.</p><p class="res-num" id="lb-netto">–</p>
     <p class="res-per">pr. måned</p><p class="res-sub" id="lb-sub"></p></div>
+  <p class="res-deltid" id="lb-deltid" hidden></p>
   <noscript><p class="res-note">Slå JavaScript til i din browser for at bruge lønberegneren.</p></noscript>
   <div class="table-wrap"><table class="res-table"><thead><tr><th scope="col">2026</th><th scope="col">Pr. måned</th><th scope="col">Pr. år</th></tr></thead>
     <tbody id="lb-rows"></tbody><tfoot id="lb-total"></tfoot></table></div>
   <p class="res-note" id="lb-note">Beregningen er vejledende – din præcise skat står i din forskudsopgørelse på skat.dk.</p>
 </div>
 </section>"""
+
+
+def timeloen_html():
+    """Timeløn ↔ månedsløn; static/tools/timeloen.js regner med samme motor som lønberegneren."""
+    opts = "".join(f'<option{" selected" if n == "København" else ""}>{esc(n)}</option>' for n, _, _ in KOMMUNER)
+    return f"""<section id="timeloen" class="calc" aria-label="Timeløn til månedsløn">
+<form id="tl-form" class="calc-form" novalidate>
+  <div class="f"><label for="tl-timeloen">Timeløn (kr.)</label><input id="tl-timeloen" inputmode="decimal" value="200" autocomplete="off"></div>
+  <div class="f"><label for="tl-maanedsloen">Eller: månedsløn (kr.)</label><input id="tl-maanedsloen" inputmode="decimal" value="40.000" autocomplete="off"></div>
+  <div class="f"><label for="tl-timer">Timer pr. uge</label><input id="tl-timer" inputmode="decimal" value="37" autocomplete="off"><small>37 timer = 160,33 timer pr. måned</small></div>
+  <div class="f"><label for="tl-kommune">Kommune</label><select id="tl-kommune">{opts}</select></div>
+  <label class="chk f-wide"><input type="checkbox" id="tl-kirke"> Medlem af folkekirken</label>
+</form>
+<div class="tl-tool calc-result" aria-live="polite">
+  <div class="tl-out"><div class="res-head"><p class="res-label">Timeløn → månedsløn</p><p class="res-num" id="tl-md">–</p><p class="res-per">før skat pr. måned</p></div>
+    <dl class="tl-list" id="tl-a"></dl></div>
+  <div class="tl-out"><div class="res-head"><p class="res-label">Månedsløn → timeløn</p><p class="res-num" id="tl-time">–</p><p class="res-per">før skat pr. time</p></div>
+    <dl class="tl-list" id="tl-b"></dl></div>
+</div>
+<noscript><p class="res-note">Slå JavaScript til i din browser for at bruge beregneren.</p></noscript>
+<p class="res-note">Udbetalt er beregnet med lønberegnerens motor: satserne for 2026, ATP efter dit timetal og uden pension. Beregningen er vejledende.</p>
+</section>"""
+
+
+def fag_cards(posts):
+    """Kort til hub-siden /loenberegner-fag/: alle artikler med `fag:` i front matter."""
+    items = sorted((q for q in posts if q.get("fag")), key=lambda q: q["fag"])
+    return '<div class="fag-grid">' + "".join(
+        f'<a class="fag-card" href="/{q["slug"]}/"><strong>{esc(q["fag"])}</strong><span>{esc(q.get("description", ""))}</span>'
+        f'<em>Beregn løn efter skat →</em></a>' for q in items) + "</div>"
 
 
 def write(path, text):
@@ -527,7 +569,7 @@ def build():
     ACTIVE_CATS.update(p["category"] for p in posts)  # tomme kategorier skjules i menu, sidebar og sitemap
     slugs = {p["slug"] for p in posts}
     ACTIVE_TOOLS.clear()
-    ACTIVE_TOOLS.update(k for k in TOOLS if k in slugs)
+    ACTIVE_TOOLS.update(k for k in list(TOOLS) + [FAG_HUB] if k in slugs)
     calc_tag = f'<script src="/tools/lonberegner.js?v={asset_ver("tools/lonberegner.js")}" defer></script>'
     known = slugs | {f.stem for f in (ROOT / "content/pages").glob("*.md")} | {"blog", ""} | \
         {f"kategori/{k}" for k in ACTIVE_CATS}
@@ -563,9 +605,13 @@ def build():
                     + "".join(card(q) for q in related) + '</div></section>') if related else ""
         # Front matter `calculator: true`: lønberegneren indsættes øverst i stedet for billedet (fx /skatteberegner/)
         tool = p.get("calculator", "").lower() == "true"
+        widget = p.get("tool", "")  # fx "timeloen": eget værktøj øverst
+        if "{{fag_kort}}" in p["html"]:
+            p["html"] = p["html"].replace("<p>{{fag_kort}}</p>", fag_cards(posts)).replace("{{fag_kort}}", fag_cards(posts))
         tool_head = ""
-        if tool:
-            tool_head = calc_tag + "\n" + jsonld({
+        if tool or widget:
+            scripts = calc_tag + (f'\n<script src="/tools/{widget}.js?v={asset_ver(f"tools/{widget}.js")}" defer></script>' if widget else "")
+            tool_head = scripts + "\n" + jsonld({
                 "@context": "https://schema.org", "@type": "WebApplication", "name": h1,
                 "url": f"{SITE['url']}/{p['slug']}/", "applicationCategory": "FinanceApplication",
                 "operatingSystem": "Alle", "inLanguage": SITE["lang"], "description": p.get("description", ""),
@@ -579,11 +625,11 @@ def build():
     <p class="lead">{esc(p.get('description', ''))}</p>
     {meta}
   </header>
-  {calculator_html() if tool else f'<figure class="post-hero">{thumb(p, 1400, 788, eager=True, cls="thumb wide")}</figure>'}
+  {calculator_html(p.get("brutto")) if tool else timeloen_html() if widget == "timeloen" else f'<figure class="post-hero">{thumb(p, 1400, 788, eager=True, cls="thumb wide")}</figure>'}
   {notice}
   {toc_html(p)}
   <div class="prose">{p['html']}</div>
-  <p class="calc-inline"><a href="{'#lonberegner' if tool else '/#lonberegner'}">{'Til beregneren øverst på siden ↑' if tool else 'Beregn din egen løn efter skat i lønberegneren →'}</a></p>
+  <p class="calc-inline"><a href="{'#lonberegner' if tool else '#timeloen' if widget else '/#lonberegner'}">{'Til beregneren øverst på siden ↑' if tool or widget else 'Beregn din egen løn efter skat i lønberegneren →'}</a></p>
   <footer class="post-foot"><span>Kategori:</span> <a href="/kategori/{p['category']}/">{cat}</a></footer>
   {author_box()}
 </article>
@@ -611,6 +657,10 @@ def build():
         h = parse(home_md)
         how = how_section(h)
         how_faq = faq_schema(h["html"])  # schema fra den oprindelige H3-struktur
+    fag = sorted((p for p in posts if p.get("fag")), key=lambda q: q["fag"])
+    fag_row = (f'<section class="paper-sec">{section_head("Lønberegner for dit fag", f"/{FAG_HUB}/" if FAG_HUB in slugs else None)}'
+               '<div class="fag-row">' + "".join('<a href="/' + q["slug"] + '/">' + esc(q["fag"]) + '</a>' for q in fag)
+               + '</div></section>') if fag else ""
     lead = "Se hvad du får udbetalt efter AM-bidrag, skat og pension – med satserne for 2026 i alle 98 kommuner."
     home = f"""<section class="front">
   <div class="front-main">
@@ -623,6 +673,7 @@ def build():
   <div class="front-right"><div class="col-list">{right}</div>{kommune_box("/kommuneskat-2026/" if "kommuneskat-2026" in slugs else "")}</div>
 </section>
 {'<section class="paper-sec">' + section_head("Blog", "/blog/") + '<div class="grid4">' + "".join(card(p) for p in posts[:8]) + '</div></section>' if posts else ''}
+{fag_row}
 {sections}
 {how}"""
     base = SITE["url"]

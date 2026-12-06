@@ -25,7 +25,10 @@
     jobFradrag: 0.045,         // jobfradrag af arbejdsindkomst over grænsen
     jobFradragGraense: 235200,
     jobFradragMax: 3100,
-    atpMd: 99                  // ATP, lønmodtagerens andel pr. måned ved fuldtid
+    atpMd: 99,                 // ATP, lønmodtagerens andel pr. måned ved fuldtid
+    // ATP A-bidrag for månedslønnede (egen andel): [timer pr. måned fra, kr. pr. måned]
+    atpTrin: [[117, 99], [78, 66], [39, 33]],
+    fuldtidTimer: 37           // fuld tid pr. uge (timer pr. måned = timer pr. uge × 52 / 12)
   };
 
   // ---------- Kommuner 2026: [navn, kommuneskat %, kirkeskat %] ----------
@@ -136,10 +139,17 @@
     return findKommune(DEFAULT_KOMMUNE);
   }
   function pos(x) { return x > 0 ? x : 0; }
+  // Egen ATP-andel pr. måned ud fra timer pr. uge (månedslønnede)
+  function atpForTimer(timerUge) {
+    var md = timerUge * 52 / 12;
+    for (var i = 0; i < RATES.atpTrin.length; i++) if (md >= RATES.atpTrin[i][0]) return RATES.atpTrin[i][1];
+    return 0;
+  }
 
   // ---------- Motor (DOM-fri) ----------
   // opts: brutto (kr.), periode ("md"|"aar"), kommune (navn), pension (%), fradrag (kr./år),
-  //       kirke (bool), fuldtid (bool). Alle beløb i resultatet er pr. år.
+  //       kirke (bool), timer (timer pr. uge; styrer ATP) eller fuldtid (bool, ældre parameter).
+  //       Alle beløb i resultatet er pr. år.
   function calcYear(o) {
     var R = RATES;
     var k = findKommune(o.kommune);
@@ -147,7 +157,7 @@
     var gross = o.grossYear;
 
     var pension = gross * o.pension / 100;
-    var atp = o.fuldtid ? R.atpMd * 12 : 0;
+    var atp = o.atpMd * 12;
     var amGrundlag = pos(gross - pension - atp);
     var am = R.am * amGrundlag;
     var pi = amGrundlag - am;                              // personlig indkomst
@@ -188,6 +198,10 @@
       kirke: !!opts.kirke,
       fuldtid: opts.fuldtid !== false
     };
+    // Timer pr. uge styrer ATP-bidraget; uden timer bruges fuldtid (true = fuldt ATP, false = intet ATP)
+    var timer = Number(opts.timer);
+    o.timer = isFinite(timer) && timer > 0 ? timer : (o.fuldtid ? RATES.fuldtidTimer : 0);
+    o.atpMd = opts.timer != null && opts.timer !== "" ? atpForTimer(o.timer) : (o.fuldtid ? RATES.atpMd : 0);
     var brutto = num(opts.brutto, 0);
     o.grossYear = opts.periode === "aar" ? brutto : brutto * 12;
     var r = calcYear(o);
@@ -198,11 +212,16 @@
     r.marginalskat = efterPension > 0 ? (1 - (r2.netto - r.netto) / efterPension) * 100 : 0;
     r.nettoMd = r.netto / 12;
     r.andel = r.brutto > 0 ? r.netto / r.brutto * 100 : 0;
+    r.timer = o.timer;
+    r.atpMd = o.atpMd;
+    // Deltid: lønnen omregnet til fuld tid (37 timer), pr. måned før skat
+    r.fuldtidMd = o.timer > 0 && o.timer < RATES.fuldtidTimer ? (o.grossYear / 12) * RATES.fuldtidTimer / o.timer : null;
     return r;
   }
 
-  var api = { calc: calc, RATES: RATES, KOMMUNER: KOMMUNER, DEFAULT_KOMMUNE: DEFAULT_KOMMUNE };
+  var api = { calc: calc, atpForTimer: atpForTimer, RATES: RATES, KOMMUNER: KOMMUNER, DEFAULT_KOMMUNE: DEFAULT_KOMMUNE };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
+  if (root) root.Lonberegner = api;  // bruges af andre værktøjer, fx timeløn-beregneren
   if (typeof document === "undefined") return;
 
   // ---------- Brugerflade ----------
@@ -225,6 +244,9 @@
     // Kronebeløb: "40.000" og "40 000" accepteres. Procent: "4,5" og "4.5" accepteres.
     var parseNum = function (s) { return Number(String(s).replace(/[\s.]/g, "").replace(",", ".")) || 0; };
     var parsePct = function (s) { return Number(String(s).replace(",", ".")) || 0; };
+    // Forudfyldt løn pr. side: <section id="lonberegner" data-brutto="42000">
+    var box = $("lonberegner");
+    if (box && box.getAttribute("data-brutto")) $("lb-brutto").value = Number(box.getAttribute("data-brutto")).toLocaleString("da-DK");
 
     function row(label, md, yr, cls) {
       return '<tr' + (cls ? ' class="' + cls + '"' : "") + '><th scope="row">' + label + "</th><td>" + md + "</td><td>" + yr + "</td></tr>";
@@ -235,13 +257,13 @@
       var r = calc({
         brutto: parseNum($("lb-brutto").value), periode: $("lb-periode").value, kommune: sel.value,
         pension: parsePct($("lb-pension").value), fradrag: parseNum($("lb-fradrag").value),
-        kirke: $("lb-kirke").checked, fuldtid: $("lb-fuldtid").checked
+        kirke: $("lb-kirke").checked, timer: parsePct($("lb-timer").value) || RATES.fuldtidTimer
       });
       $("lb-netto").textContent = kr(r.nettoMd);
       $("lb-sub").textContent = kr(r.netto) + " pr. år · " + pct(r.andel, 1) + " af bruttolønnen · marginalskat " + pct(r.marginalskat, 1);
       var rows = money("Bruttoløn", r.brutto, false) +
         money("Pension (egen andel)", r.pension, true) +
-        money("ATP", r.atp, true) +
+        money("ATP (" + kr(r.atpMd) + "/md.)", r.atp, true) +
         money("AM-bidrag (8 %)", r.am, true) +
         money("Kommuneskat (" + pct(r.kommunePct, 2) + ")", r.kommuneskat, true) +
         (r.kirkeskat > 0 ? money("Kirkeskat (" + pct(r.kirkePct, 2) + ")", r.kirkeskat, true) : "") +
@@ -251,6 +273,11 @@
         (r.toptopskat > 0 ? money("Toptopskat (5 %)", r.toptopskat, true) : "");
       $("lb-rows").innerHTML = rows;
       $("lb-total").innerHTML = row("Til udbetaling", kr(r.nettoMd), kr(r.netto));
+      var dt = $("lb-deltid");
+      if (dt) {
+        dt.hidden = r.fuldtidMd == null;
+        dt.textContent = r.fuldtidMd == null ? "" : "Omregnet til fuld tid (37 timer): " + kr(r.fuldtidMd) + " pr. måned før skat";
+      }
       var samlet = r.am + r.skat;
       $("lb-note").innerHTML = "<strong>Samlet skat inkl. AM-bidrag: " + kr(samlet) + " pr. år (" +
         pct(r.brutto > 0 ? samlet / r.brutto * 100 : 0, 1) + " af bruttolønnen).</strong> " +

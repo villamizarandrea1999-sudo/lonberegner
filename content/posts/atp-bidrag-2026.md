@@ -45,7 +45,16 @@ Arbejdsgiverens andel på 198 kr. kommer oven i din løn og trækkes ikke af din
 
 ## ATP i lønberegneren
 
-I [lønberegneren](/) er feltet "Fuldtid (ATP 99 kr./md.)" slået til som standard. Så trækkes der 99 kr. om måneden. Arbejder du deltid eller under 39 timer om måneden, kan du fjerne fluebenet – så regner beregneren uden ATP-bidrag. Arbejder du mellem 39 og 116 timer om måneden, er dit faktiske bidrag 33 eller 66 kr., og den reelle udbetaling ligger derfor mellem de to beregninger.
+I [lønberegneren](/) skriver du dine **timer pr. uge** (37 som standard). Beregneren omregner til timer pr. måned (timer pr. uge × 52 ÷ 12) og trækker det ATP-bidrag, der passer til dit timetal:
+
+| Timer pr. uge | Timer pr. måned | Din ATP pr. måned |
+|---|---|---|
+| 27 timer eller mere | 117 eller mere | 99 kr. |
+| 18–26 timer | 78–116 | 66 kr. |
+| 9–17 timer | 39–77 | 33 kr. |
+| Under 9 timer | Under 39 | 0 kr. |
+
+Timer pr. uge er afrundet; grænserne gælder timer pr. måned. Har du timeløn, kan du regne den om i [timeløn til månedsløn](/timeloen-til-maanedsloen/).
 
 ## Ofte stillede spørgsmål om ATP-bidrag
 

@@ -17,7 +17,7 @@ Med **skatteberegneren** ovenfor kan du beregne, hvor meget du betaler i skat af
 2. **Kommune:** Vælg den kommune, du bor i. Kommuneskatten er den største enkelte skat og varierer fra 23,39 % til 26,30 %.
 3. **Pension:** Skriv, hvor mange procent du selv betaler til pension via arbejdsgiveren.
 4. **Andre fradrag:** Fx kørselsfradrag, fagforening og a-kasse pr. år.
-5. **Kirkeskat og ATP:** Fjern fluebenet ved folkekirken, hvis du ikke er medlem, og ved fuldtid, hvis du arbejder under 39 timer om måneden.
+5. **Timer og kirkeskat:** Skriv dine timer pr. uge (37 = fuld tid) – så passer ATP-bidraget til dit timetal. Fjern fluebenet ved folkekirken, hvis du ikke er medlem.
 
 Under resultatet står din samlede skat inkl. AM-bidrag pr. år og din **marginalskat** – den del af de næste 100 kr., du tjener, der går til skat.
 
@@ -82,3 +82,8 @@ Ja. Skatteberegneren regner AM-bidraget på 8 % med i den samlede skat, fordi de
 ### Er skatteberegneren præcis?
 
 Beregningen er vejledende og bygger på de officielle satser for 2026. Din præcise skat afhænger af alle dine indtægter og fradrag og står i din forskudsopgørelse og årsopgørelse på skat.dk.
+
+## Se også
+
+- [Timeløn til månedsløn](/timeloen-til-maanedsloen/) – omregn timeløn og se løn efter skat
+- [Lønberegner for dit fag](/loenberegner-fag/) – typisk løn for sygeplejersker, læger, pædagoger m.fl.
