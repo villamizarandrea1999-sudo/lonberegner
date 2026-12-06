@@ -31,6 +31,11 @@ long-tail searches and internal links back to `/`.
 - Articles with 4+ H2 headings get a table of contents. Build warns on descriptions > 155 chars,
   titles > 60 chars, unknown categories and internal links to pages that don't exist.
 - Homepage category sections (SKAT, LØN …) appear automatically when a category has ≥ 4 articles.
+- Calculator field "Timer pr. uge" (default 37): ATP follows the hours (A-bidrag tiers in `RATES.atpTrin`,
+  hours/month = hours/week × 52 / 12); under 37 h the result shows the salary converted to full time.
+  `calculator: true` + `brutto: 44000` prefills the salary (data-brutto). `tool: timeloen` embeds
+  static/tools/timeloen.js (uses window.Lonberegner.calc). `fag: Navn` puts a post on the hub
+  /loenberegner-fag/ ({{fag_kort}}) and in the homepage row; the hub gets the menu item "Fag".
 - Front matter `calculator: true` embeds the calculator at the top of an article instead of the photo
   (+ WebApplication JSON-LD), e.g. /skatteberegner/. Tool pages listed in `TOOLS` in build.py get a
   menu link right after "Lønberegner" once published.
@@ -60,7 +65,12 @@ Official sources (verified 2 Dec 2026; the first three need a real browser – t
    tagline in build.py, home.md, articles with the year in slug/title (add `updated:`).
 4. Re-run the Node test and update all example tables in the articles.
 
-Current test (2026, København, no church tax, no pension, full ATP) – must hold before publishing:
+- Fag pages (/loenberegner-*/): salaries from DST Statistikbanken LONSOFFR (public personnel groups,
+  sector 1032, standardberegnet månedsfortjeneste, median/kvartiler × 160,33). Fetch with the free API
+  (POST https://api.statbank.dk/v1/data). Pension share (PENSST/STAND) is removed before calc(). Update
+  each autumn when DST publishes the new year; TODO comments mark facts still missing (nyuddannet grundløn).
+
+Run `node tests/calc.test.js` (must print OK). Current test (2026, København, no church tax, no pension, full ATP):
 30.000 → ca. 20.319 kr./md.; 40.000 → 26.560; 80.000 → 48.220; 100.000 → 57.346.
 ```
 node -e "const {calc}=require('./static/tools/lonberegner.js');for(const b of [30000,40000,80000,100000])console.log(b,Math.round(calc({brutto:b}).nettoMd))"
@@ -90,7 +100,9 @@ official sources only (skat.dk, sktst.dk, borger.dk, dst.dk); verify before publ
 
 Done: /mellemskat-topskat-2026/ · /kommuneskat-2026/ · /am-bidrag/ · /atp-bidrag-2026/ ·
 /skatteberegner/ (tool) · /traekprocent-og-maanedsfradrag/ · /forskudsopgoerelse/ · /udbetaling-af-skat/ ·
-/gennemsnitsloen-danmark/ (DST Lønstruktur 2025; update each September) · /brutto-netto-loen/ (tool)
+/gennemsnitsloen-danmark/ (DST Lønstruktur 2025; update each September) · /brutto-netto-loen/ (tool) ·
+/timeloen-til-maanedsloen/ (tool) · /loenberegner-fag/ hub + sygeplejerske, laege, ergoterapeut, paedagog,
+fysioterapeut (DST LONSOFFR 2025)
 (update with the 2027 dates for årsopgørelse 2026 when skat.dk publishes them).
 
 Next, in priority order:
