@@ -1,6 +1,7 @@
 ---
 title: Lønberegner for pædagoger 2026 – løn efter skat
 description: Lønberegner for pædagoger: se din løn efter skat. Offentlig medianløn 2025: 44.860 kr. om måneden inkl. pension (Danmarks Statistik).
+updated: 2026-12-24
 date: 2026-12-06
 category: loen
 sponsored: false
@@ -48,7 +49,7 @@ Arbejder du på **deltid**, så skriv dit timetal i feltet "Timer pr. uge" i ber
 
 ## Brug fagforeningens lønberegner
 
-Vil du se lønnen for en bestemt stilling på overenskomsten – med dine egne tillæg – så brug [BUPL's lønberegner](https://bupl.dk/loen-og-vilkaar/loen/bupls-loenberegner), som dækker BUPL's kommunale overenskomster. Er du socialpædagog, har [Socialpædagogerne en lønberegner](https://loenberegner.sl.dk/), hvor du vælger arbejdsgiver, løntrin og tillæg. Begge viser løn før skat – vores beregner viser, hvad lønnen giver efter skat.
+Vil du se lønnen for en bestemt stilling på overenskomsten – med dine egne tillæg – så brug [BUPL's lønberegner](https://bupl.dk/loen-og-vilkaar/loen/bupls-loenberegner), som dækker BUPL's kommunale overenskomster. Er du socialpædagog, har [Socialpædagogerne en lønberegner](https://loenberegner.sl.dk/), hvor du vælger arbejdsgiver, løntrin og tillæg. Begge viser løn før skat – vores beregner viser, hvad lønnen giver efter skat. Har du fået en anden løn, kan du altid se din **[løn efter skat](/)** i den almindelige lønberegner.
 
 ## Ofte stillede spørgsmål om pædagogers løn
 

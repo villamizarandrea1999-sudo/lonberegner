@@ -1,6 +1,7 @@
 ---
-title: Trækprocent og månedsfradrag – sådan læser du dit skattekort
-description: Hvad er trækprocent og månedsfradrag? Se hvordan din A-skat beregnes, hvorfor trækprocenten ofte ligger omkring 37–40 %, og hvornår du skal rette den.
+title: Trækprocent og månedsfradrag – derfor er din 39 eller 40 %
+description: Hvad er trækprocent og månedsfradrag? Se hvorfor din trækprocent er 39 eller 40 %, hvordan A-skatten beregnes, og hvordan du retter den.
+updated: 2026-12-24
 date: 2026-12-02
 category: skat
 sponsored: false
@@ -9,7 +10,7 @@ crumb: Trækprocent og månedsfradrag
 ---
 Din **trækprocent** og dit **månedsfradrag** står på dit skattekort og bestemmer, hvor meget skat din arbejdsgiver trækker af lønnen hver måned. Kort fortalt: Månedsfradraget er det beløb, du må tjene om måneden uden at betale A-skat, og trækprocenten er den procent, der trækkes af resten. AM-bidraget på 8 % trækkes for sig.
 
-Begge tal beregner Skattestyrelsen automatisk ud fra din forskudsopgørelse. Her kan du se, hvordan de bruges på lønsedlen, hvorfor mange har en trækprocent på 37–40 %, og hvad du gør, hvis tallene ikke passer. Vil du se, hvad du får udbetalt, så brug [lønberegneren](/).
+Begge tal beregner Skattestyrelsen automatisk ud fra din forskudsopgørelse. Her kan du se, hvordan de bruges på lønsedlen, hvorfor mange har en trækprocent på 39 eller 40 %, og hvad du gør, hvis tallene ikke passer. Vil du se, hvad du får udbetalt, så brug [lønberegneren](/).
 
 ## Hvad er trækprocent?
 
@@ -36,7 +37,7 @@ Et regneeksempel med tænkte tal: Din A-indkomst efter AM-bidrag er 30.000 kr., 
 
 Læs mere om første trin i vores guide til [AM-bidrag](/am-bidrag/).
 
-## Hvorfor er min trækprocent 37, 38, 39 eller 40 %?
+## Hvorfor er min trækprocent 39 eller 40 %?
 
 Trækprocenten afspejler den skat, du forventes at betale af hver ekstra krone over dine fradrag. For de fleste lønmodtagere er det kommuneskat, eventuel kirkeskat og bundskat på 12,01 %. Lægger man de tre satser sammen for 2026, giver det:
 
@@ -49,7 +50,7 @@ Trækprocenten afspejler den skat, du forventes at betale af hver ekstra krone o
 | Aalborg | 37,61 % | 38,59 % |
 | Højeste med kirkeskat (Læsø) | 38,31 % | 39,61 % |
 
-Med kirkeskat ligger summen mellem 36 og 40 % i alle 98 kommuner – i 74 af dem mellem 38 og 40 %. Det forklarer, hvorfor mange har en trækprocent i det område. Tallene er vores egen sammenlægning af satserne; det er Skattestyrelsen, der fastsætter din præcise trækprocent.
+Med kirkeskat ligger summen mellem 36 og 40 % i alle 98 kommuner – i 74 af dem mellem 38 og 40 %. I 28 kommuner er den 39 % eller mere. Det forklarer, hvorfor så mange har en trækprocent på 39 eller 40 %: Det er stort set din kommuneskat, kirkeskat og bundskat lagt sammen. Uden kirkeskat er summen ca. 0,4–1,3 procentpoint lavere. Tallene er vores egen sammenlægning af satserne; det er Skattestyrelsen, der fastsætter din præcise trækprocent.
 
 Betaler du også mellemskat eller topskat, skal der trækkes mere skat af den øverste del af lønnen. Kommuneskatten i din egen kommune finder du i [kommuneskat 2026](/kommuneskat-2026/), og grænserne for de højere skatter i [mellemskat og topskat 2026](/mellemskat-topskat-2026/).
 

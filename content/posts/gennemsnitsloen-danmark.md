@@ -1,6 +1,7 @@
 ---
-title: Gennemsnitsløn i Danmark 2025 – 53.916 kr. om måneden
-description: Gennemsnitslønnen i Danmark var 53.916 kr. om måneden i 2025, og medianlønnen 48.700 kr. Se løn efter sektor, region og job – og løn efter skat.
+title: Gennemsnitsløn i Danmark 2026 – lønstatistik og medianløn
+description: Gennemsnitsløn i Danmark: 53.916 kr. om måneden og medianløn 48.700 kr. (nyeste lønstatistik, 2025). Se løn efter sektor, region, job og skat.
+updated: 2026-12-24
 date: 2026-12-02
 category: loen
 sponsored: false
@@ -13,10 +14,12 @@ Herunder kan du se gennemsnitslønnen fordelt på sektor, region og jobtype, for
 
 ## Gennemsnitsløn og medianløn 2025
 
-| | Pr. måned (før skat) |
-|---|---|
-| Gennemsnitsløn | 53.916 kr. |
-| Medianløn | 48.700 kr. |
+| 2025 | Pr. måned før skat | Ca. udbetalt efter skat |
+|---|---|---|
+| Gennemsnitsløn | 53.916 kr. | 34.875 kr. |
+| Medianløn | 48.700 kr. | 31.775 kr. |
+
+*Kilde: Danmarks Statistik, Lønstruktur 2025 (NYT 29. september 2026). Efter skat er beregnet med [lønberegneren](/) som bruttoløn uden pension: satserne for 2026, København, ingen kirkeskat, fuldt ATP. Da tallene indeholder pension, er den faktiske udbetaling lavere – se afsnittet om løn efter skat.*
 
 **Medianlønnen** er den løn, hvor halvdelen af lønmodtagerne tjener mere, og halvdelen tjener mindre. Den er 5.216 kr. lavere end gennemsnittet, fordi meget høje lønninger trækker gennemsnittet op. Vil du vide, om din løn ligger i den øverste eller nederste halvdel, er medianen derfor det bedste tal at sammenligne med.
 
@@ -29,6 +32,15 @@ Danmarks Statistik opgør lønnen som den **standardberegnede månedsfortjeneste
 - personalegoder, genetillæg og uregelmæssige betalinger som engangstillæg og **bonus**.
 
 Betalinger for overtid og fravær er trukket fra. Elever og unge under 18 år er ikke med. Fordi pensionen er med, er tallet højere end den løn, der står som bruttoløn på mange lønsedler.
+
+## Lønstatistik for Danmark
+
+Den officielle **lønstatistik** for Danmark kommer fra Danmarks Statistik. Lønstrukturstatistikken udkommer hvert år i september og dækker året før – tallene for 2025 udkom 29. september 2026, og tallene for 2026 udkommer i september 2027. Du finder tabellerne i Statistikbanken:
+
+- **LONS20** og **LONS30** – løn for alle sektorer, som tallene for sektor, region og job på denne side kommer fra,
+- **LONSOFFR** – løn for offentlige personalegrupper, fx sygeplejersker, lærere og læger.
+
+Alle tal er den standardberegnede månedsfortjeneste ved fuld tid inklusive pension. Vil du se lønnen i et bestemt fag, så se [lønberegner for dit fag](/loenberegner-fag/).
 
 ## Gennemsnitsløn efter sektor
 

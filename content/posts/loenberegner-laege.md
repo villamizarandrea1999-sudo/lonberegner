@@ -1,6 +1,7 @@
 ---
-title: Lønberegner for læger 2026 – løn efter skat
-description: Lønberegner for læger: se løn efter skat for yngre læger, speciallæger og overlæger. Tal fra Danmarks Statistik 2025 og beregning med satserne for 2026.
+title: Lønberegner for læger 2026 – yngre læge til overlæge
+description: Lønberegner for læger 2026: grundløn for læge trin 1 og 2, speciallæge og overlæge, medianløn fra Danmarks Statistik og løn efter skat.
+updated: 2026-12-24
 date: 2026-12-06
 category: loen
 sponsored: false
@@ -29,7 +30,25 @@ Pensionen udgør ca. **15,9 %** af yngre lægers samlede løn i statistikken, ca
 
 *Kilde: Danmarks Statistik, [Statistikbanken tabel LONSOFFR](https://www.statistikbanken.dk/LONSOFFR) – løn for offentlige personalegrupper (læger/yngre læger, special- og overlæger, lægelige chefer), offentlig forvaltning og service, 2025. Median og kvartiler er omregnet til månedsløn med 160,33 timer. Tal for 2026 udkommer i 2027.*
 
-<!-- TODO: løn for læge trin 1 og trin 2 efter Yngre Lægers løntabel – kun med verificeret kilde -->
+## Lægers løn efter stilling – grundløn 2026
+
+Som læge i en region følger din grundløn overenskomsten og stiger, når du rykker op i stilling. Tabellen viser grundlønnen pr. 1. oktober 2026 ved fuld tid:
+
+| Stilling | Grundløn pr. måned (uden pension) | Pension pr. måned | Ca. udbetalt pr. måned |
+|---|---|---|---|
+| Læge (trin 1), grundlønstrin 1 – fx når du starter i hoveduddannelsen | 37.780,08 kr. | 7.314,25 kr. | 25.175 kr. |
+| Læge (trin 1), grundlønstrin 2 – efter 5 års anciennitet i stillingen | 41.288,33 kr. | 7.993,42 kr. | 27.364 kr. |
+| Læge (trin 2) – efter 2,5 år i hoveduddannelsen | 47.657,00 kr. | 9.226,42 kr. | 31.155 kr. |
+| Speciallæge ansat i speciallægestilling | 65.589,00 kr. | 12.698,00 kr. | 41.301 kr. |
+| Overlæge, under 3 års anciennitet | 73.721,33 kr. | – | – |
+| Overlæge, over 3 års anciennitet | 76.732,92 kr. | – | – |
+
+*Kilde: Yngre Læger, "Lønoversigt pr. 1. oktober 2026 – Regionerne" (læge trin 1 og 2 samt speciallæger; nettoløn = løn eksklusive pension), og Overlægeforeningen, "Grundlønninger pr. 1. oktober 2026 for overenskomstansatte overlæger" (laeger.dk). Overlægeforeningens tabel viser ikke pensionen, så vi har ikke regnet udbetalingen ud for overlæger. Udbetalt er beregnet med [lønberegneren](/): satserne for 2026, fuld tid, København (23,39 %), ingen kirkeskat og ingen andre fradrag.*
+
+Læge (trin 1) hed tidligere reservelæge, og læge (trin 2) hed 1. reservelæge. Oveni grundlønnen kommer **kvalifikationstillæg** for yngre læger – fx 4.101,87 kr. om måneden, når du har tilladelse til selvstændigt virke, 6.139,30 kr. efter 1 år af speciallægeuddannelsen og 7.704,42 kr. med speciallægeanerkendelse (tillæggene afløser hinanden). Dertil kommer betaling for vagter, overarbejde og ulempetillæg. Som KBU-læge eller introduktionslæge er du også yngre læge – tjek din præcise stilling og løn i Yngre Lægers lønoversigt.
+
+En ny fælles overenskomst for overlæger og speciallæger i regionerne træder i kraft 1. april 2027, så tallene for de stillinger kan ændre sig.
+
 
 ## Læge: løn før og efter skat
 
@@ -53,13 +72,17 @@ Arbejder du på nedsat tid, så skriv dine timer i feltet "Timer pr. uge" i bere
 
 ## Brug fagforeningens lønberegner
 
-Vil du tjekke, om din løn passer med overenskomsten – fx som læge i trin 1 eller trin 2 – så brug [Yngre Lægers lønberegner](https://laeger.dk/foreninger/yngre-laeger/yl-loenberegner) på læger.dk. Den beregner løn før skat ud fra ansættelse og anciennitet. Vores beregner viser, hvad lønnen giver efter skat.
+Vil du tjekke, om din løn passer med overenskomsten – fx som læge i trin 1 eller trin 2 – så brug **Yngre Lægers lønberegner** ([YL-lønberegneren](https://laeger.dk/foreninger/yngre-laeger/yl-loenberegner) på læger.dk). Den yngre læger-lønberegner beregner løn før skat ud fra ansættelse og anciennitet, og Yngre Læger udgiver også den lønoversigt, vi bruger ovenfor. Vores beregner viser din **[løn efter skat](/)** – skriv din grundløn plus tillæg i beregneren øverst.
 
 ## Ofte stillede spørgsmål om lægers løn
 
 ### Hvad tjener en læge om måneden?
 
 Ifølge Danmarks Statistik havde offentligt ansatte yngre læger en medianløn på ca. 60.180 kr. om måneden inkl. pension i 2025. For special- og overlæger var medianen ca. 99.420 kr. og for lægelige chefer ca. 117.530 kr.
+
+### Hvad er grundlønnen for en yngre læge?
+
+Pr. 1. oktober 2026 er grundlønnen for en læge (trin 1) 37.780,08 kr. om måneden uden pension, og efter 5 år i stillingen 41.288,33 kr. En læge (trin 2) får 47.657,00 kr. Pensionen og kvalifikationstillæg kommer oveni (Yngre Læger, regionerne).
 
 ### Hvad får en læge udbetalt efter skat?
 

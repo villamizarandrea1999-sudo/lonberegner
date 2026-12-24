@@ -1,6 +1,7 @@
 ---
-title: Udbetaling af skat – hvornår får man penge tilbage?
-description: Hvornår bliver overskydende skat udbetalt? Se datoerne for årsopgørelsen, udbetaling til NemKonto, hvorfor det kan tage tid, og fristen for restskat.
+title: Penge tilbage i skat 2026 – hvornår udbetales det i 2027?
+description: Penge tilbage i skat for 2026: årsopgørelsen kommer i marts 2027, og overskydende skat udbetales fra april 2027. Se tidsplan og frister.
+updated: 2026-12-24
 date: 2026-12-02
 category: skat
 sponsored: false
@@ -8,11 +9,27 @@ image: 1625225233840-695456021cde
 h1: Udbetaling af skat – hvornår får du penge tilbage?
 crumb: Udbetaling af skat
 ---
-Har du betalt for meget i skat, får du pengene tilbage, når din **årsopgørelse** er klar. Overskydende skat bliver udbetalt automatisk til din **NemKonto** – for indkomståret 2025 fra **24. april 2026**. Årsopgørelsen for **2026** kommer i **marts 2027**.
+Har du betalt for meget i skat, får du pengene tilbage, når din **årsopgørelse** er klar. Overskydende skat bliver udbetalt automatisk til din **NemKonto**. For **indkomståret 2026** kommer årsopgørelsen i **marts 2027**, og pengene bliver udbetalt i **april 2027** (for 2025 skete det fra 24. april 2026).
 
-Her kan du se datoerne, hvordan udbetalingen foregår, hvorfor den nogle gange tager længere tid, og hvad du gør, hvis du i stedet skal betale restskat.
+Her kan du se, hvornår du får **penge tilbage i skat** for 2026, hvordan udbetalingen foregår, hvorfor den nogle gange tager længere tid, og hvad du gør, hvis du i stedet skal betale restskat.
 
-## Hvornår bliver overskydende skat udbetalt?
+## Hvornår udbetales overskydende skat i 2027?
+
+Skattestyrelsen har offentliggjort tidsplanen for **årsopgørelsen for 2026** måned for måned. De præcise datoer er endnu ikke offentliggjort – vi opdaterer siden, så snart de er på skat.dk.
+
+| Hvornår | Hvad sker der (indkomståret 2026) |
+|---|---|
+| Marts 2027 | Årsopgørelsen er klar og kan ses i TastSelv. |
+| April 2027 | Udbetaling af overskydende skat til din NemKonto. |
+| Maj 2027 | Frist for at rette i årsopgørelsen (normalt 1. maj). |
+| Juli 2027 | Frist for at udfylde oplysningsskemaet. |
+| Juli 2027 | Frist for at indbetale restskat uden procenttillæg. |
+
+*Kilde: Skattestyrelsen, "Årsopgørelsen 2026 – hvornår sker hvad?" på skat.dk (set 24. december 2026).*
+
+Til sammenligning kom årsopgørelsen for 2025 den 23. marts 2026, og overskydende skat blev udbetalt fra 24. april 2026 – se tabellen herunder.
+
+## Sådan var datoerne for indkomståret 2025
 
 Skattestyrelsen udbetaler overskydende skat automatisk, efter at årsopgørelsen er dannet. Sådan så datoerne ud for **indkomståret 2025**:
 
@@ -25,7 +42,7 @@ Skattestyrelsen udbetaler overskydende skat automatisk, efter at årsopgørelsen
 | 20. maj 2026 | Frist for at rette årsopgørelsen (normalt 1. maj – forlænget for 2025). |
 | 1. juli 2026 | Frist for at betale restskat med den lave rente (3,7 %) i stedet for procenttillæg (5,7 %). |
 
-**Årsopgørelsen for 2026** kommer i marts 2027. Skattestyrelsen offentliggør de præcise datoer for udbetaling i 2027 på skat.dk, og vi opdaterer artiklen, når de er kendt.
+**Årsopgørelsen for 2026** kommer i marts 2027, og udbetalingerne begynder i april 2027. Skattestyrelsen offentliggør de præcise datoer på skat.dk, og vi opdaterer artiklen, når de er kendt.
 
 ## Sådan bliver pengene udbetalt
 
@@ -70,7 +87,7 @@ Den bedste måde at undgå restskat på er at holde din forskudsopgørelse opdat
 
 ### Hvornår bliver overskydende skat udbetalt?
 
-For indkomståret 2025 blev overskydende skat udbetalt fra 24. april 2026. Årsopgørelsen for 2026 kommer i marts 2027, og Skattestyrelsen offentliggør datoerne for udbetalingen på skat.dk.
+For indkomståret 2026 udbetaler Skattestyrelsen overskydende skat i april 2027, efter at årsopgørelsen er kommet i marts 2027. Den præcise dato er endnu ikke offentliggjort. For 2025 begyndte udbetalingerne 24. april 2026.
 
 ### Hvornår plejer overskydende skat at blive udbetalt?
 

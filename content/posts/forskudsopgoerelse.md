@@ -1,6 +1,7 @@
 ---
-title: Forskudsopgørelse 2027 – sådan tjekker og retter du den
-description: Forskudsopgørelsen 2027 er åben fra 24. november 2026. Se hvad den er, hvornår du skal rette den, og hvordan du retter lønindkomst og fradrag i TastSelv.
+title: Skat forskudsopgørelse 2027 – sådan tjekker og retter du den
+description: Skat forskudsopgørelse 2027: åben fra 24. november 2026. Se hvad du skal tjekke i januar, fristerne og hvordan du retter løn og fradrag.
+updated: 2026-12-24
 date: 2026-12-02
 category: guider
 sponsored: false
@@ -36,9 +37,15 @@ Folketinget vedtog 12. november 2026 tre nye fradrag, som er bygget ind i forsku
 
 Fradragene gælder for 2027, men har også **tilbagevirkende kraft for 2026**. Ifølge Skattestyrelsen kan du bruge hele årets fradrag på lønnen for december, hvis du retter din forskudsopgørelse for 2026. Gør du det ikke, kan du skrive fradraget på årsopgørelsen i marts i stedet.
 
-## Tjekliste: det skal du kigge efter
+## Det skal du tjekke i januar
 
-Skattestyrelsen anbefaler især at tjekke forskudsopgørelsen, hvis du har:
+Januar er det bedste tidspunkt at tjekke forskudsopgørelsen – ret senest ca. **20. januar**, hvis det skal nå at gælde fra din første løn i januar. Tjek især:
+
+- **Din løn for hele året** (felt 201): passer den med din nye løn eller lønstigning?
+- **Trækprocent og månedsfradrag** på din første lønseddel i januar: svarer de til din forskudsopgørelse?
+- **De nye fradrag** for motion, undervisning i musik, seniorbeskæftigelse og dagplejere, hvis de gælder for dig.
+
+Skattestyrelsen anbefaler desuden især at tjekke forskudsopgørelsen, hvis du har:
 
 1. **skiftet job eller fået en anden løn** – ret din forventede løn for hele året,
 2. **ændret kørsel** til og fra arbejde – det påvirker dit kørselsfradrag,
@@ -93,6 +100,10 @@ Kan Skattestyrelsen se, at din økonomi har ændret sig, uden at du har rettet n
 ### Hvornår kan man se forskudsopgørelsen for 2027?
 
 Du kan tjekke og rette forskudsopgørelsen for 2027 i TastSelv fra 24. november 2026. Den kan rettes indtil 31. december 2027.
+
+### Hvor længe kan man rette forskudsopgørelsen?
+
+Du kan rette forskudsopgørelsen for 2027 så mange gange, du vil, frem til 31. december 2027. Jo tidligere du retter, jo mere af året når den nye trækprocent at virke – ellers bliver forskellen gjort op i årsopgørelsen.
 
 ### Hvornår skal jeg rette, hvis det skal gælde fra januar?
 

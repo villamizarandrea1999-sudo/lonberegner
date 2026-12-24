@@ -1,6 +1,7 @@
 ---
 title: Lønberegner for fysioterapeuter 2026 – løn efter skat
 description: Lønberegner for fysioterapeuter: se din løn efter skat. Offentlig medianløn 2025: 46.050 kr. om måneden inkl. pension (Danmarks Statistik).
+updated: 2026-12-24
 date: 2026-12-06
 category: loen
 sponsored: false
@@ -50,7 +51,7 @@ Arbejder du deltid eller i flere små stillinger, så skriv dine timer i feltet 
 
 ## Brug fagforeningens lønberegner
 
-Er du offentligt ansat, kan du tjekke din overenskomstløn i Danske Fysioterapeuters lønregnemaskine – du finder den under [løn på fysio.dk](https://www.fysio.dk/radgivning-regler/lon). [Sundhedskartellets lønberegner](https://lonberegner.sundhedskartellet.dk/) kan også bruges af medlemmer af Sundhedskartellet, der er ansat i regioner og kommuner. Begge viser løn før skat – vores beregner viser, hvad lønnen giver efter skat.
+Er du offentligt ansat, kan du tjekke din overenskomstløn i Danske Fysioterapeuters lønregnemaskine – du finder den under [løn på fysio.dk](https://www.fysio.dk/radgivning-regler/lon). [Sundhedskartellets lønberegner](https://lonberegner.sundhedskartellet.dk/) kan også bruges af medlemmer af Sundhedskartellet, der er ansat i regioner og kommuner. Begge viser løn før skat – vores beregner viser, hvad lønnen giver efter skat. Har du fået en anden løn, kan du altid se din **[løn efter skat](/)** i den almindelige lønberegner.
 
 ## Ofte stillede spørgsmål om fysioterapeuters løn
 
