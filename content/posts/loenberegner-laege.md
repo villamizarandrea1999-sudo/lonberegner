@@ -36,16 +36,21 @@ Som yngre læge i en region følger din grundløn overenskomsten for yngre læge
 
 | Stilling | Lønindplacering | Grundløn pr. måned (uden pension) | Pension pr. måned | Ca. udbetalt pr. måned |
 |---|---|---|---|---|
+| KBU-læge (klinisk basisuddannelse) | Læge (trin 1), grundlønstrin 1 | 37.780,08 kr. | 7.314,25 kr. | 25.175 kr. |
+| Introduktionslæge | Læge (trin 1), grundlønstrin 1 | 37.780,08 kr. | 7.314,25 kr. | 25.175 kr. |
 | Hoveduddannelseslæge, de første 2,5 år | Læge (trin 1), grundlønstrin 1 | 37.780,08 kr. | 7.314,25 kr. | 25.175 kr. |
 | Hoveduddannelseslæge efter 2,5 år (3 år i almen medicin) | Læge (trin 2) | 47.657,00 kr. | 9.226,42 kr. | 31.155 kr. |
 | Reservelæge – i dag læge (trin 1) | Grundlønstrin 1 | 37.780,08 kr. | 7.314,25 kr. | 25.175 kr. |
 | Reservelæge – i dag læge (trin 1), efter 5 år i stillingen | Grundlønstrin 2 | 41.288,33 kr. | 7.993,42 kr. | 27.364 kr. |
+| Afdelingslæge (speciallægestilling uden speciallægeanerkendelse) | Speciallæge | 65.589,00 kr. | 12.698,00 kr. | 41.301 kr. |
+| Overlæge, under 3 års anciennitet | Overlæge | 73.721,33 kr. | – | – |
+| Overlæge, over 3 års anciennitet | Overlæge | 76.732,92 kr. | – | – |
 
-*Kilde: Yngre Læger, "Lønoversigt pr. 1. oktober 2026 – Regionerne" og "Forskel mellem læge (trin 1) og læge (trin 2)" (laeger.dk). Nettoløn = løn eksklusive pension. Udbetalt er beregnet med [lønberegneren](/): satserne for 2026, fuld tid, København (23,39 %), ingen kirkeskat og ingen andre fradrag.*
+*Kilde: Yngre Læger, "Lønoversigt pr. 1. oktober 2026 – Regionerne" og "Forskel mellem læge (trin 1) og læge (trin 2)" (laeger.dk); stillingernes indplacering: "Overenskomst for underordnede læger 2024–2026" mellem Danske Regioner og Yngre Læger, § 4 (laeger.dk); overlæger: Overlægeforeningen, "Grundlønninger pr. 1. oktober 2026 for overenskomstansatte overlæger". Pension: 19,36 % for alle yngre læger fra 1. april 2025 (overenskomsten); overlægernes pension fremgår ikke af tabellen, så udbetalingen er ikke regnet ud. Nettoløn = løn eksklusive pension. Udbetalt er beregnet med [lønberegneren](/): satserne for 2026, fuld tid, København (23,39 %), ingen kirkeskat og ingen andre fradrag.*
 
 Ifølge Yngre Læger svarer **læge (trin 1)** til det, der tidligere hed reservelæge, og **læge (trin 2)** til det, der hed 1. reservelæge. Når du starter i hoveduddannelsen, bliver du ansat som læge (trin 1), og efter 2,5 års fuldtidsansættelse i hoveduddannelsen (3 år i almen medicin) skifter stillingen til læge (trin 2).
 
-**KBU-læge og introduktionslæge:** Yngre Lægers sider om KBU og introduktionsstillinger angiver ikke, hvilket løntrin stillingerne aflønnes efter, så vi viser ikke et beløb her. **Afdelingslæge** er heller ikke en lønindplacering i Yngre Lægers regionale lønoversigt. Tjek din præcise indplacering i din ansættelseskontrakt eller med Yngre Lægers lønberegner.
+Ifølge overenskomsten ansættes **KBU-læger** (klinisk basisuddannelse) og **introduktionslæger** som læge (trin 1) – de får altså samme grundløn som en hoveduddannelseslæge i de første 2,5 år. Fra 1. april 2025 hedder afdelingslæger **speciallæger**; titlen **afdelingslæge** bruges kun, når lægen er ansat i en speciallægestilling uden at have speciallægeanerkendelse. Grundlønnen er den samme som for speciallæger, men tillægget for speciallægeanerkendelse følger først med anerkendelsen. Tjek din præcise indplacering i din ansættelseskontrakt eller med Yngre Lægers lønberegner.
 
 Oveni grundlønnen kommer **kvalifikationstillæg** for yngre læger – fx 4.101,87 kr. om måneden, når du har tilladelse til selvstændigt virke, 6.139,30 kr. efter 1 år af speciallægeuddannelsen og 7.704,42 kr. med speciallægeanerkendelse (tillæggene afløser hinanden). Dertil kommer betaling for vagter, overarbejde og ulempetillæg.
 
@@ -90,6 +95,10 @@ Vil du tjekke, om din løn passer med overenskomsten – fx som læge i trin 1 e
 ### Hvad tjener en læge om måneden?
 
 Ifølge Danmarks Statistik havde offentligt ansatte yngre læger en medianløn på ca. 60.180 kr. om måneden inkl. pension i 2025. For special- og overlæger var medianen ca. 99.420 kr. og for lægelige chefer ca. 117.530 kr.
+
+### Hvad tjener en KBU-læge?
+
+En KBU-læge ansættes som læge (trin 1) og får en grundløn på 37.780,08 kr. om måneden pr. 1. oktober 2026 plus 7.314,25 kr. i pension (19,36 %). Det giver ca. 25.175 kr. udbetalt om måneden (2026-satser, København, ingen kirkeskat) – før tillæg for vagter, overarbejde og ulempetillæg.
 
 ### Hvad er grundlønnen for en yngre læge?
 
