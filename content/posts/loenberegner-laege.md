@@ -107,4 +107,4 @@ Mange gør. Topskatten på 7,5 % rammer personlig indkomst over 777.900 kr. om �
 
 - [Lønberegner for dit fag](/loenberegner-fag/) – alle fagsider
 - [Lønberegner for sygeplejersker](/loenberegner-sygeplejerske/) · [ergoterapeuter](/loenberegner-ergoterapeut/) · [fysioterapeuter](/loenberegner-fysioterapeut/) · [pædagoger](/loenberegner-paedagog/)
-- [Gennemsnitsløn i Danmark](/gennemsnitsloen-danmark/) · [Brutto- og nettoløn](/brutto-netto-loen/)
+- [Gennemsnitsløn i Danmark](/gennemsnitsloen-danmark/) · [Nettoløn – brutto til netto](/brutto-netto-loen/)

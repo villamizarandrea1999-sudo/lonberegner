@@ -115,4 +115,4 @@ I kommunerne får du 36 % af timelønnen oveni for arbejde kl. 17–23 og 40 % k
 
 - [Lønberegner for dit fag](/loenberegner-fag/) – alle fagsider
 - [SOSU-hjælper løn](/loenberegner-sosu-hjaelper/) · [Sygeplejerske løn](/loenberegner-sygeplejerske/) · [Pædagogisk assistent løn](/loenberegner-paedagogisk-assistent/)
-- [Timeløn til månedsløn](/timeloen-til-maanedsloen/) · [Brutto- og nettoløn](/brutto-netto-loen/)
+- [Timeløn til månedsløn](/timeloen-til-maanedsloen/) · [Nettoløn – brutto til netto](/brutto-netto-loen/)

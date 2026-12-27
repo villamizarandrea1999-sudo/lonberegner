@@ -125,4 +125,4 @@ En nyuddannet fysioterapeut i en kommune tjener ca. 187–196 kr. i timen uden p
 
 - [Lønberegner for dit fag](/loenberegner-fag/) – alle fagsider
 - [Lønberegner for ergoterapeuter](/loenberegner-ergoterapeut/) · [sygeplejersker](/loenberegner-sygeplejerske/) · [læger](/loenberegner-laege/) · [pædagoger](/loenberegner-paedagog/)
-- [Gennemsnitsløn i Danmark](/gennemsnitsloen-danmark/) · [Brutto- og nettoløn](/brutto-netto-loen/)
+- [Gennemsnitsløn i Danmark](/gennemsnitsloen-danmark/) · [Nettoløn – brutto til netto](/brutto-netto-loen/)

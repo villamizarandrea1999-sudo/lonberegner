@@ -2,6 +2,7 @@
 title: Pædagogmedhjælper løn 2026 – hvad tjener man?
 description: Pædagogmedhjælper løn 2026: grundløn ca. 25.580–26.890 kr., løntrin efter 3, 7 og 11 år, timeløn, løn med og uden uddannelse og løn efter skat.
 date: 2026-12-27
+updated: 2026-12-27
 category: loen
 sponsored: false
 calculator: true
@@ -28,6 +29,21 @@ En pædagogmedhjælper i en kommune får løn efter FOA's overenskomst med KL. L
 *Kilde: FOA, "Lønmagasin – kommunalt ansatte, gældende 1. oktober 2026–1. april 2027" (pædagogmedhjælpere ansat ved kommunale daginstitutioner, skolefritidsordninger og folkeskoler mv.). Månedsløn ved fuld tid (37 timer) uden pension: løntrin efter KL's løntabel pr. 1.10.2026 plus grundlønstillæg (3.272 kr. og 5.272 kr. årligt i 31.3.2000-niveau, omregnet med FOA's reguleringsfaktor 1,662017). Område 4 er fx København og en stor del af hovedstadsområdet. I Københavns Kommunes egne institutioner er tillægget lidt lavere.*
 
 Pensionen er **13,75 %** oveni lønnen, når du er fyldt 21 år og har haft 3 måneders beskæftigelse i en kommune eller region. Den bliver indbetalt til din pensionsordning og ikke udbetalt nu.
+
+## Overenskomst og løntrin for pædagogmedhjælpere
+
+Pædagogmedhjælpere i kommunale daginstitutioner, SFO og skoler er omfattet af **overenskomsten mellem KL og FOA** for pædagogisk personale. Overenskomsten fastsætter grundlønnen som et løntrin plus et årligt grundlønstillæg, og lønnen stiger automatisk med anciennitet:
+
+| Anciennitet | Løntrin | Grundlønstillæg pr. år (31.3.2000-niveau) | Tillæg pr. år i dag (pr. 1.10.2026) |
+|---|---|---|---|
+| Start | 13 | 3.272 kr. | 5.438,12 kr. |
+| Efter 3 år | 16 | 5.272 kr. | 8.762,15 kr. |
+| Efter 7 år | 17 | 5.272 kr. | 8.762,15 kr. |
+| Efter 11 år | 20 | 5.272 kr. | 8.762,15 kr. |
+
+*Kilde: FOA, Lønmagasin for kommunalt ansatte pr. 1. oktober 2026 (pædagogmedhjælpere ved kommunale daginstitutioner, SFO og folkeskoler mv.). Tillæggene omregnes med reguleringsfaktoren 1,662017 pr. 1.10.2026. I Københavns Kommunes egne institutioner er grundlønstillægget reduceret.*
+
+Overenskomsten giver også **pension på 13,75 %** (fra 21 år og 3 måneders beskæftigelse) og en **fritvalgsordning** i dagområdet på 0,41 %, hvor du selv vælger, om beløbet skal udbetales som løn eller gå til pension (pensionen stiger så til 14,16 %). Oveni kan der aftales **lokale tillæg** for funktioner og kvalifikationer – fx for særlige opgaver eller efteruddannelse.
 
 ## Løn med og uden uddannelse
 
@@ -110,4 +126,4 @@ Ja. En pædagogisk assistent starter på ca. 28.230–29.798 kr. om måneden –
 
 - [Lønberegner for dit fag](/loenberegner-fag/) – alle fagsider
 - [Pædagogisk assistent løn](/loenberegner-paedagogisk-assistent/) · [Pædagog løn](/loenberegner-paedagog/) · [SOSU-hjælper løn](/loenberegner-sosu-hjaelper/)
-- [Timeløn til månedsløn](/timeloen-til-maanedsloen/) · [Brutto- og nettoløn](/brutto-netto-loen/)
+- [Timeløn til månedsløn](/timeloen-til-maanedsloen/) · [Nettoløn – brutto til netto](/brutto-netto-loen/)

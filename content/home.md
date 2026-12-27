@@ -61,7 +61,7 @@ Tabellen viser, hvad du ca. får udbetalt pr. måned ved bruttolønninger fra 25
 | 95.000 kr. | 55.065 kr. | 41,9 % | 53.331 kr. |
 | 100.000 kr. | 57.346 kr. | 42,6 % | 55.521 kr. |
 
-*Forudsætninger: satserne for 2026, kommuneskat i København (23,39 %), ingen kirkeskat, fuld tid med ATP-bidrag på 99 kr. om måneden og ingen andre fradrag. Skatteprocenten er AM-bidrag og skat i procent af bruttolønnen uden pension. Fra ca. 58.200 kr. betaler du mellemskat og fra ca. 70.600 kr. også topskat – se [mellemskat og topskat 2026](/mellemskat-topskat-2026/). Flere eksempler finder du i [brutto- og nettoløn](/brutto-netto-loen/) og [lønberegner for dit fag](/loenberegner-fag/).*
+*Forudsætninger: satserne for 2026, kommuneskat i København (23,39 %), ingen kirkeskat, fuld tid med ATP-bidrag på 99 kr. om måneden og ingen andre fradrag. Skatteprocenten er AM-bidrag og skat i procent af bruttolønnen uden pension. Fra ca. 58.200 kr. betaler du mellemskat og fra ca. 70.600 kr. også topskat – se [mellemskat og topskat 2026](/mellemskat-topskat-2026/). Flere eksempler finder du i [nettoløn fra brutto til netto](/brutto-netto-loen/) og [lønberegner for dit fag](/loenberegner-fag/).*
 
 ## Lønberegner for deltid og nedsat tid
 
@@ -72,6 +72,10 @@ Arbejder du deltid eller på nedsat tid, så skriv dit timetal i feltet **"Timer
 ### Hvad får jeg udbetalt efter skat?
 
 Det afhænger af din løn, din kommune, din pension og dine fradrag. Med 40.000 kr. om måneden i København får du fx ca. 26.560 kr. udbetalt (uden kirkeskat og pension, med fuldt ATP-bidrag). Skriv din egen løn i lønberegneren øverst på siden, så ser du dit tal.
+
+### Hvor meget betaler man i skat?
+
+Med en gennemsnitsløn på ca. 53.900 kr. om måneden betaler du ca. 35 % i skat inklusive AM-bidrag i 2026 (København, uden kirkeskat og pension). De fleste lønmodtagere betaler mellem ca. 29 % og 40 % – se tabellen i [hvor meget betaler man i skat?](/hvor-meget-betaler-man-i-skat/)
 
 ### Hvor præcis er lønberegneren?
 

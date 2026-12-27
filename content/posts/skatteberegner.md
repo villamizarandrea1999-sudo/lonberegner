@@ -1,7 +1,7 @@
 ---
 title: Skatteberegner 2026 – beregn din skat og løn efter skat
 description: Skatteberegner 2026: beregn din skat og løn efter skat – AM-bidrag, kommuneskat, bundskat, mellemskat og topskat – og se din skatteprocent.
-updated: 2026-12-24
+updated: 2026-12-27
 date: 2026-12-02
 category: skat
 sponsored: false
@@ -11,6 +11,8 @@ h1: Skatteberegner 2026
 crumb: Skatteberegner
 ---
 Med **skatteberegneren** ovenfor kan du beregne, hvor meget du betaler i skat af din løn i 2026. Skriv din bruttoløn og vælg din kommune – så ser du AM-bidrag, kommuneskat, kirkeskat, bundskat, mellemskat og topskat hver for sig, din **samlede skat** og hvor mange procent af lønnen, der går til skat. Beregneren bruger de officielle satser for 2026.
+
+Vil du bare vide, hvor mange procent man typisk betaler i skat ved forskellige lønninger, så se tabellen i [hvor meget betaler man i skat?](/hvor-meget-betaler-man-i-skat/)
 
 ## Sådan bruger du skatteberegneren
 

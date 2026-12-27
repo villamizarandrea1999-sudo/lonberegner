@@ -132,6 +132,8 @@ h1,h2,h3,.card-title{font-family:var(--head);font-weight:700;line-height:1.15}
 .tl-list div{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}
 .tl-list div:last-child{border-bottom:0}
 .tl-list dt{margin:0}.tl-list dd{margin:0;font-weight:700}
+#lt-verdict{font-size:clamp(1.35rem,5vw,1.9rem);line-height:1.2}
+#lt-src a{color:inherit}
 /* Fag: kort og links */
 .fag-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin:20px 0}
 .fag-card{display:block;border:2px solid var(--ink);padding:16px 18px;text-decoration:none;color:var(--ink);background:#fff}

@@ -67,7 +67,7 @@ Når du sammenligner en timeløn med en månedsløn, så tjek, hvad der er med i
 - **Feriepenge:** Timelønnede får ofte feriepenge (12,5 %) oven i lønnen, mens månedslønnede typisk får løn under ferie plus ferietillæg.
 - **Tillæg:** Aften-, nat- og weekendtillæg samt overarbejde kommer oven i grundlønnen og er ikke med i tabellen.
 
-Derfor kan to job med samme timeløn give forskellig løn om måneden. Vil du se forskellen mellem løn før og efter skat for en bestemt månedsløn, så se [brutto- og nettoløn](/brutto-netto-loen/).
+Derfor kan to job med samme timeløn give forskellig løn om måneden. Vil du se forskellen mellem løn før og efter skat for en bestemt månedsløn, så se [nettoløn fra brutto til netto](/brutto-netto-loen/).
 
 ## Ofte stillede spørgsmål om timeløn til månedsløn
 

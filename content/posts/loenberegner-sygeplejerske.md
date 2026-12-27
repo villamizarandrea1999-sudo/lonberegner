@@ -2,7 +2,7 @@
 title: Sygeplejerske løn 2026 – hvad tjener en sygeplejerske?
 description: Sygeplejerske løn 2026: medianløn ca. 50.170 kr. inkl. pension, startløn som nyuddannet, løntrin i kommune og region og løn efter skat.
 date: 2026-12-06
-updated: 2026-12-24
+updated: 2026-12-27
 category: loen
 sponsored: false
 image: 1758575514475-2a84975db58e
@@ -108,6 +108,22 @@ Løntabellerne ovenfor gælder for sygeplejersker, der er ansat i **regioner og 
 
 Er du ansat **privat**, fx på et privathospital, en klinik eller i et vikarbureau, aftales lønnen i din ansættelseskontrakt eller efter den overenskomst, din arbejdsplads følger. Den kan derfor ligge både over og under de offentlige løntrin. Brug de offentlige tabeller som pejlemærke, når du forhandler løn, og husk at sammenligne pension, tillæg og arbejdstid – ikke kun grundlønnen.
 
+## Sygeplejerske løn i Norge vs. Danmark
+
+Mange danske sygeplejersker overvejer at arbejde i Norge. Ifølge Statistisk sentralbyrå (SSB) tjente norske sygeplejersker i 2025 i gennemsnit **58.290 NOK om måneden**, og medianen var **57.830 NOK** – omregnet ca. **41.010 og 40.690 kr.** Norske mindstelønninger for sygeplejersker fra 1. maj 2026:
+
+| Sygeplejerske i Norge | Pr. år (NOK) | Pr. måned (NOK) | Ca. pr. måned (DKK) |
+|---|---|---|---|
+| Kommune (KS), garantiløn, start | 545.400 | 45.450 | 31.979 |
+| Kommune (KS), garantiløn, 10 år | 620.800 | 51.733 | 36.400 |
+| Sygehus (Spekter), mindsteløn, start | 522.000 | 43.500 | 30.607 |
+| Sygehus (Spekter), mindsteløn, 10 år | 629.000 | 52.417 | 36.880 |
+| Alle sygeplejersker, medianløn 2025 (SSB) | – | 57.830 | 40.689 |
+
+*Kilde: Norsk Sykepleierforbund (nsf.no), garantilønn i KS og minstelønnssatser i Spekter med virkning fra 1. mai 2026; Statistisk sentralbyrå, tabel 11418 "Yrkesfordelt månedslønn" (sykepleiere, alle sektorer, 2025). Omregnet med Danmarks Nationalbanks kurs 70,36 kr. pr. 100 NOK den 23. december 2026.*
+
+Til sammenligning starter en nyuddannet sygeplejerske i Danmark på 29.761–32.574 kr. om måneden uden pension, og den danske medianløn var 50.170 kr. inkl. pension og ca. 43.979 kr. uden pension (2025). Lønnen ser altså ikke meget højere ud i Norge, når den regnes om til danske kroner – men tallene er ikke helt sammenlignelige: Lønbegreberne, pensionsordningerne og skattesystemerne er forskellige, og kursen på norske kroner svinger. Arbejder du som **vikar i Norge**, aftales lønnen med vikarbureauet og kan ligge over mindstelønnen, men der findes ikke en officiel oversigt over vikarlønninger.
+
 ## Sygeplejerske løn efter skat
 
 Hvad giver lønnen udbetalt? Tabellen er regnet med [lønberegneren](/) for nogle typiske lønninger:
@@ -161,4 +177,4 @@ En nyuddannet sygeplejerske på et hospital i hovedstadsområdet (30.795 kr. ude
 
 - [Lønberegner for dit fag](/loenberegner-fag/) – alle fagsider
 - [Lønberegner for læger](/loenberegner-laege/) · [ergoterapeuter](/loenberegner-ergoterapeut/) · [fysioterapeuter](/loenberegner-fysioterapeut/) · [pædagoger](/loenberegner-paedagog/)
-- [Gennemsnitsløn i Danmark](/gennemsnitsloen-danmark/) · [Brutto- og nettoløn](/brutto-netto-loen/)
+- [Gennemsnitsløn i Danmark](/gennemsnitsloen-danmark/) · [Nettoløn – brutto til netto](/brutto-netto-loen/)

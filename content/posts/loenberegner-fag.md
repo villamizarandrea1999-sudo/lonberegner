@@ -11,6 +11,8 @@ crumb: Fag
 ---
 Hvad tjener man i dit fag – og hvad giver det efter skat? Her finder du en **oversigt over medianlønnen i 22 fag** – fra butiksansatte til advokater – og hvad den giver udbetalt. Vælg dit fag herunder. Hver side har **lønberegneren udfyldt med en typisk løn** for faget, en tabel over lønnen før og efter skat og et link til fagforeningens egen lønberegner.
 
+Vil du vide, om din egen løn er høj eller lav i forhold til faget? Brug vores **[løntjek](/loentjek/)** – vælg fag, skriv din løn, og se, om du ligger under, omkring eller over medianen.
+
 {{fag_kort}}
 
 ## Løn efter skat i 22 fag – oversigt
@@ -19,7 +21,7 @@ Tabellen viser medianlønnen i 22 fag og hvad den ca. giver udbetalt. Halvdelen 
 
 | Fag | Medianløn inkl. pension | Uden pension | Ca. udbetalt pr. måned |
 |---|---|---|---|
-| Advokat ² | 78.542 kr. | 69.749 kr. | 43.486 kr. |
+| [Advokat (jurist)](/loenberegner-jurist/) ² | 78.542 kr. | 69.749 kr. | 43.486 kr. |
 | Softwareudvikler (IT) ² | 66.853 kr. | 58.705 kr. | 37.685 kr. |
 | [Læge (yngre læge)](/loenberegner-laege/) ¹ | 60.181 kr. | 50.628 kr. | 32.921 kr. |
 | Lærer (folkeskole) ¹ | 53.159 kr. | 45.261 kr. | 29.731 kr. |
@@ -60,7 +62,7 @@ Fagforeningernes lønberegnere viser løn **før skat** ud fra overenskomst, lø
 
 - [Lønberegner](/) – din løn efter skat i alle 98 kommuner
 - [Timeløn til månedsløn](/timeloen-til-maanedsloen/) – omregn begge veje
-- [Brutto- og nettoløn](/brutto-netto-loen/) – tabel over løn før og efter skat
+- [Nettoløn – brutto til netto](/brutto-netto-loen/) – tabel over løn før og efter skat
 - [Gennemsnitsløn i Danmark](/gennemsnitsloen-danmark/) – hvad tjener danskerne?
 
 ## Ofte stillede spørgsmål om løn i forskellige fag

@@ -9,4 +9,4 @@ Den vigtigste guide i januar er [forskudsopgørelsen](/forskudsopgoerelse/): Her
 
 Undrer du dig over tallene på lønsedlen, så læs om [trækprocent og månedsfradrag](/traekprocent-og-maanedsfradrag/), og få overblik over skatterne i [kommuneskat 2026](/kommuneskat-2026/) og [mellemskat og topskat 2026](/mellemskat-topskat-2026/).
 
-Skal du regne en timeløn om til månedsløn eller sammenligne løn før og efter skat, så brug [timeløn til månedsløn](/timeloen-til-maanedsloen/) og [brutto- og nettoløn](/brutto-netto-loen/).
+Skal du regne en timeløn om til månedsløn eller sammenligne løn før og efter skat, så brug [timeløn til månedsløn](/timeloen-til-maanedsloen/) og [nettoløn fra brutto til netto](/brutto-netto-loen/).

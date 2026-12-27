@@ -9,4 +9,4 @@ Her samler vi vores artikler om **pension og ATP**. Vi forklarer satserne for 20
 
 Din **arbejdsmarkedspension** bliver også trukket før skat. Derfor koster en krone mere i pension mindre end en krone i udbetalt løn – det kan du se, hvis du skriver din pensionsprocent i beregneren. Mange af vores [fagsider](/loenberegner-fag/) viser lønnen både med og uden pension, fx for [sygeplejersker](/loenberegner-sygeplejerske/) og [pædagoger](/loenberegner-paedagog/).
 
-Vil du forstå, hvorfor pension og ATP ikke indgår i AM-bidraget, så læs om [AM-bidrag](/am-bidrag/), og se forskellen på løn før og efter fradrag i [brutto- og nettoløn](/brutto-netto-loen/).
+Vil du forstå, hvorfor pension og ATP ikke indgår i AM-bidraget, så læs om [AM-bidrag](/am-bidrag/), og se forskellen på løn før og efter fradrag i [nettoløn fra brutto til netto](/brutto-netto-loen/).

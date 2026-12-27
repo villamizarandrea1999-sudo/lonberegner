@@ -1,16 +1,20 @@
 ---
-title: Gennemsnitsløn i Danmark 2026 – lønstatistik og medianløn
-description: Gennemsnitsløn i Danmark: 53.916 kr. om måneden og medianløn 48.700 kr. (nyeste lønstatistik, 2025). Se løn efter sektor, region, job og skat.
-updated: 2026-12-24
+title: Gennemsnitsløn i Danmark 2026 – før og efter skat
+description: Gennemsnitsløn i Danmark: 53.916 kr. om måneden og medianløn 48.700 kr. før skat (2025) – ca. 34.875 kr. efter skat. Lønniveau efter sektor og job.
+updated: 2026-12-27
 date: 2026-12-02
 category: loen
 sponsored: false
-h1: Gennemsnitsløn i Danmark – hvad tjener danskerne?
+h1: Gennemsnitsløn i Danmark – før og efter skat
 crumb: Gennemsnitsløn i Danmark
 ---
-**Gennemsnitslønnen i Danmark var 53.916 kr. om måneden i 2025**, og **medianlønnen var 48.700 kr.** Det viser Danmarks Statistiks lønstatistik, der udkom 29. september 2026. Tallene er før skat og inklusive pension og bonus.
+Den **gennemsnitlige løn i Danmark var 53.916 kr. om måneden i 2025**, og **medianlønnen var 48.700 kr.** Det viser Danmarks Statistiks lønstatistik, der udkom 29. september 2026. Tallene er før skat og inklusive pension og bonus.
 
-Herunder kan du se gennemsnitslønnen fordelt på sektor, region og jobtype, forskellen på gennemsnit og median, og hvad gennemsnitslønnen giver udbetalt efter skat. Vil du sammenligne med din egen løn, så skriv den i [lønberegneren](/).
+Herunder kan du se gennemsnitslønnen fordelt på sektor, region og jobtype, forskellen på gennemsnit og median, og hvad gennemsnitslønnen giver udbetalt efter skat. Vil du sammenligne med din egen løn, så brug vores [løntjek](/loentjek/) eller skriv lønnen i [lønberegneren](/).
+
+## Hvad er en gennemsnitlig løn i Danmark?
+
+En gennemsnitlig løn i Danmark er **53.916 kr. om måneden før skat** (2025, inkl. pension), og den typiske løn – **medianlønnen** – er **48.700 kr.**; regnet som bruttoløn uden pension svarer gennemsnitslønnen til ca. **34.875 kr. efter skat**.
 
 ## Gennemsnitsløn og medianløn 2025
 
@@ -41,6 +45,20 @@ Den officielle **lønstatistik** for Danmark kommer fra Danmarks Statistik. Løn
 - **LONSOFFR** – løn for offentlige personalegrupper, fx sygeplejersker, lærere og læger.
 
 Alle tal er den standardberegnede månedsfortjeneste ved fuld tid inklusive pension. Vil du se lønnen i et bestemt fag, så se [lønberegner for dit fag](/loenberegner-fag/).
+
+## Lønniveau – er din løn høj eller lav?
+
+Om din løn er høj eller lav, afhænger af dit fag, din erfaring, sektor og region. Sammenlign derfor med **medianlønnen** frem for gennemsnittet – og helst med medianen i dit eget fag. Husk også, at Danmarks Statistiks tal er inklusive pension, så du skal lægge din (og arbejdsgiverens) pension til din egen løn, før du sammenligner.
+
+| Din løn inkl. pension (pr. måned) | Sammenlignet med lønniveauet i Danmark (2025) |
+|---|---|
+| Under 48.700 kr. | Under medianlønnen – mindst halvdelen tjener mere |
+| 48.700–53.916 kr. | Mellem medianløn og gennemsnitsløn |
+| Over 53.916 kr. | Over gennemsnitslønnen |
+
+*Kilde: Danmarks Statistik, Lønstruktur 2025 (median og gennemsnit, alle sektorer, fuld tid inkl. pension).*
+
+Med vores **[løntjek](/loentjek/)** kan du vælge dit fag, skrive din løn og se, om du ligger under, omkring eller over den typiske løn i faget – og hvad din løn giver efter skat.
 
 ## Gennemsnitsløn efter sektor
 
@@ -116,7 +134,7 @@ Medianlønnen var 48.700 kr. om måneden i 2025. Halvdelen af lønmodtagerne tje
 
 Regnet ud fra Danmarks Statistiks månedsløn og 160,33 timer om måneden svarer gennemsnitslønnen i 2025 til ca. 336 kr. i timen før skat og inklusive pension. Medianen svarer til ca. 304 kr. i timen.
 
-### Hvad er gennemsnitslønnen efter skat?
+### Hvad er gennemsnitslønnen i Danmark efter skat?
 
 Regnet som bruttoløn uden pension i København uden kirkeskat giver 53.916 kr. om måneden ca. 34.875 kr. udbetalt. Da tallet indeholder pension, vil den faktiske udbetaling være lavere.
 

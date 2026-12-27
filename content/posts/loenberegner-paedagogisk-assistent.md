@@ -2,6 +2,7 @@
 title: Pædagogisk assistent løn 2026 – hvad tjener man?
 description: Pædagogisk assistent løn 2026: grundløn ca. 28.230–29.800 kr., løntrin efter 3, 6 og 8 år, timeløn, løn efter skat og forskel til pædagogmedhjælper.
 date: 2026-12-27
+updated: 2026-12-27
 category: loen
 sponsored: false
 calculator: true
@@ -64,6 +65,21 @@ Tabellen er regnet med [lønberegneren](/) for nogle typiske lønninger:
 
 Med 26,30 % i kommuneskat bliver udbetalingen ca. 550–610 kr. lavere om måneden ved disse lønninger.
 
+## Løn for 37 timer og deltid
+
+Lønnen i tabellerne er for **37 timer om ugen** (fuld tid). Arbejder du på deltid, er lønnen fuldtidslønnen delt med 37 og ganget med dit ugentlige timetal:
+
+| Timer pr. uge | Grundløn, område 0 | Grundløn, område 4 | Efter 8 år, område 4 | Udbetalt (grundløn, område 4) |
+|---|---|---|---|---|
+| 37 timer (fuld tid) | 28.230 kr. | 29.798 kr. | 32.538 kr. | ca. 20.193 kr. |
+| 32 timer | 24.415 kr. | 25.771 kr. | 28.141 kr. | ca. 17.679 kr. |
+| 30 timer | 22.889 kr. | 24.160 kr. | 26.382 kr. | ca. 16.661 kr. |
+| 25 timer | 19.074 kr. | 20.134 kr. | 21.985 kr. | ca. 14.126 kr. |
+
+*Kilde: FOA, Lønmagasin for kommunalt ansatte pr. 1. oktober 2026 (deltid: fuldtidsløn ÷ 37 × timetal). Løn før skat og uden pension. Udbetalt er beregnet med [lønberegneren](/): satserne for 2026, København (23,39 %), ingen kirkeskat, ATP efter timetal og ingen andre fradrag.*
+
+Pensionen på 13,75 % beregnes også af deltidslønnen. Skriv dit eget timetal i feltet "Timer pr. uge" i beregneren øverst for at se din udbetaling.
+
 ## Forskel på pædagogisk assistent, pædagogmedhjælper og pædagog
 
 De tre stillinger arbejder ofte side om side i daginstitutioner og SFO, men uddannelsen – og dermed lønnen – er forskellig:
@@ -104,4 +120,4 @@ Den pædagogiske assistent har en uddannelse (PAU) og starter på løntrin 20 pl
 
 - [Lønberegner for dit fag](/loenberegner-fag/) – alle fagsider
 - [Pædagogmedhjælper løn](/loenberegner-paedagogmedhjaelper/) · [Pædagog løn](/loenberegner-paedagog/) · [SOSU-assistent løn](/loenberegner-sosu-assistent/)
-- [Timeløn til månedsløn](/timeloen-til-maanedsloen/) · [Brutto- og nettoløn](/brutto-netto-loen/)
+- [Timeløn til månedsløn](/timeloen-til-maanedsloen/) · [Nettoløn – brutto til netto](/brutto-netto-loen/)

@@ -2,6 +2,7 @@
 title: SOSU-hjælper løn 2026 – hvad tjener en SOSU-hjælper?
 description: SOSU-hjælper løn 2026: medianløn ca. 39.590 kr. inkl. pension, grundløn og løntrin, løn ved 30, 32 og 37 timer, aften- og nattillæg og løn efter skat.
 date: 2026-12-27
+updated: 2026-12-27
 category: loen
 sponsored: false
 calculator: true
@@ -34,6 +35,19 @@ Som SOSU-hjælper i en kommune får du løn efter FOA's overenskomst med KL. Du 
 *Kilde: FOA, "Lønmagasin – kommunalt ansatte, gældende 1. oktober 2026–1. april 2027" (social- og sundhedshjælpere). Månedsløn ved fuld tid (37 timer) uden pension: løntrin efter KL's løntabel pr. 1.10.2026 plus tillæg på 1.578, 2.578 og 3.078 kr. årligt (31.3.2000-niveau, omregnet med faktor 1,662017). Område 4 er fx København og en stor del af hovedstadsområdet.*
 
 Oveni kommer **pension på 14 %**. Arbejder du i ældreplejen **uden en social- og sundhedsfaglig uddannelse**, er grundlønnen løntrin 13 – ca. 25.122–26.432 kr. om måneden – med pension på 14 %, når du er fyldt 21 år og har haft 3 måneders beskæftigelse.
+
+## Uddannet vs. ufaglært SOSU-hjælper
+
+Arbejder du i ældreplejen **uden en social- og sundhedsfaglig uddannelse** (ufaglært), er din grundløn lavere end for en uddannet SOSU-hjælper:
+
+| Kommune, fuld tid | Lønindplacering | Område 0 (lavest) | Område 4 (højest) | Ca. udbetalt (område 0–4) |
+|---|---|---|---|---|
+| Ufaglært (uden social- og sundhedsfaglig uddannelse) | Løntrin 13 | 25.121,92 kr. | 26.432,17 kr. | 17.271–18.092 kr. |
+| Uddannet SOSU-hjælper, startløn | Løntrin 19 + tillæg | 27.680,23 kr. | 29.209,56 kr. | 18.871–19.826 kr. |
+
+*Kilde: FOA, Lønmagasin for kommunalt ansatte pr. 1. oktober 2026 ("Social- og sundhedspersonale, der ikke har en social- og sundhedsfaglig uddannelse" og "Social- og sundhedshjælpere"). Månedsløn uden pension. Udbetalt er beregnet med [lønberegneren](/): satserne for 2026, København (23,39 %), ingen kirkeskat og ingen andre fradrag.*
+
+Med uddannelsen tjener du altså ca. **2.560–2.780 kr. mere om måneden** fra start, og lønnen stiger automatisk efter 4, 7 og 11 år. Begge grupper får 14 % i pension – for ufaglærte dog først, når du er fyldt 21 år og har haft 3 måneders beskæftigelse i en kommune eller region.
 
 ## Løn for 30, 32 og 37 timer
 
@@ -115,4 +129,4 @@ En nyuddannet SOSU-hjælper starter på løntrin 19 plus tillæg (ca. 27.680–2
 
 - [Lønberegner for dit fag](/loenberegner-fag/) – alle fagsider
 - [SOSU-assistent løn](/loenberegner-sosu-assistent/) · [Sygeplejerske løn](/loenberegner-sygeplejerske/) · [Pædagogmedhjælper løn](/loenberegner-paedagogmedhjaelper/)
-- [Timeløn til månedsløn](/timeloen-til-maanedsloen/) · [Brutto- og nettoløn](/brutto-netto-loen/)
+- [Timeløn til månedsløn](/timeloen-til-maanedsloen/) · [Nettoløn – brutto til netto](/brutto-netto-loen/)

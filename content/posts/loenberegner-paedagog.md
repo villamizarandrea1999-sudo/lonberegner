@@ -133,4 +133,4 @@ En nyuddannet pædagog tjener ca. 203–212 kr. i timen uden pension (pr. 1. okt
 - [Lønberegner for dit fag](/loenberegner-fag/) – alle fagsider
 - [Pædagogisk assistent løn](/loenberegner-paedagogisk-assistent/) · [Pædagogmedhjælper løn](/loenberegner-paedagogmedhjaelper/)
 - [Lønberegner for sygeplejersker](/loenberegner-sygeplejerske/) · [læger](/loenberegner-laege/) · [ergoterapeuter](/loenberegner-ergoterapeut/) · [fysioterapeuter](/loenberegner-fysioterapeut/)
-- [Gennemsnitsløn i Danmark](/gennemsnitsloen-danmark/) · [Brutto- og nettoløn](/brutto-netto-loen/)
+- [Gennemsnitsløn i Danmark](/gennemsnitsloen-danmark/) · [Nettoløn – brutto til netto](/brutto-netto-loen/)

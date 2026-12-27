@@ -538,6 +538,27 @@ def timeloen_html():
 </section>"""
 
 
+def loentjek_html():
+    """Løntjek: vælg fag og skriv løn; static/tools/loentjek.js sammenligner med fagets typiske løn."""
+    opts = "".join(f'<option{" selected" if n == "København" else ""}>{esc(n)}</option>' for n, _, _ in KOMMUNER)
+    return f"""<section id="loentjek" class="calc" aria-label="Løntjek">
+<form id="lt-form" class="calc-form" novalidate>
+  <div class="f f-wide"><label for="lt-fag">Dit fag</label><select id="lt-fag"></select></div>
+  <div class="f"><label for="lt-lon">Din månedsløn før skat (kr.)</label><input id="lt-lon" inputmode="decimal" value="40.000" autocomplete="off">
+    <small>Fuld tid, uden pension</small></div>
+  <div class="f"><label for="lt-kommune">Kommune</label><select id="lt-kommune">{opts}</select></div>
+  <label class="chk f-wide"><input type="checkbox" id="lt-kirke"> Medlem af folkekirken</label>
+</form>
+<div class="calc-result" aria-live="polite">
+  <div class="res-head"><p class="res-label">Din løn er</p><p class="res-num" id="lt-verdict">–</p><p class="res-sub" id="lt-sub"></p></div>
+  <dl class="tl-list" id="lt-list"></dl>
+  <p class="res-note" id="lt-src"></p>
+</div>
+<noscript><p class="res-note">Slå JavaScript til i din browser for at bruge løntjekket.</p></noscript>
+<p class="res-note">Løn efter skat er beregnet med lønberegnerens motor: satserne for 2026, fuld tid og uden pension. Løntjekket er vejledende.</p>
+</section>"""
+
+
 def fag_cards(posts):
     """Kort til hub-siden /loenberegner-fag/: alle artikler med `fag:` i front matter."""
     items = sorted((q for q in posts if q.get("fag")), key=lambda q: q["fag"])
@@ -631,11 +652,11 @@ def build():
     <p class="lead">{esc(p.get('description', ''))}</p>
     {meta}
   </header>
-  {calculator_html(p.get("brutto")) if tool else timeloen_html() if widget == "timeloen" else f'<figure class="post-hero">{thumb(p, 1400, 788, eager=True, cls="thumb wide")}</figure>'}
+  {calculator_html(p.get("brutto")) if tool else timeloen_html() if widget == "timeloen" else loentjek_html() if widget == "loentjek" else f'<figure class="post-hero">{thumb(p, 1400, 788, eager=True, cls="thumb wide")}</figure>'}
   {notice}
   {toc_html(p)}
   <div class="prose">{p['html']}</div>
-  <p class="calc-inline"><a href="{'#lonberegner' if tool else '#timeloen' if widget else '/#lonberegner'}">{'Til beregneren øverst på siden ↑' if tool or widget else 'Beregn din egen løn efter skat i lønberegneren →'}</a></p>
+  <p class="calc-inline"><a href="{'#lonberegner' if tool else '#' + widget if widget else '/#lonberegner'}">{'Til beregneren øverst på siden ↑' if tool or widget else 'Beregn din egen løn efter skat i lønberegneren →'}</a></p>
   <footer class="post-foot"><span>Kategori:</span> <a href="/kategori/{p['category']}/">{cat}</a></footer>
   {author_box()}
 </article>
