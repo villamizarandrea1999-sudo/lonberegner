@@ -16,14 +16,17 @@ Herunder kan du se gennemsnitslønnen fordelt på sektor, region og jobtype, for
 
 En gennemsnitlig løn i Danmark er **53.916 kr. om måneden før skat** (2025, inkl. pension), og den typiske løn – **medianlønnen** – er **48.700 kr.**; regnet som bruttoløn uden pension svarer gennemsnitslønnen til ca. **34.875 kr. efter skat**.
 
-## Gennemsnitsløn og medianløn 2025
+## Gennemsnitsløn og medianløn 2023–2025
 
-| 2025 | Pr. måned før skat | Ca. udbetalt efter skat |
-|---|---|---|
-| Gennemsnitsløn | 53.916 kr. | 34.875 kr. |
-| Medianløn | 48.700 kr. | 31.775 kr. |
+| År | Gennemsnitsløn pr. måned før skat | Medianløn pr. måned før skat | Ca. udbetalt efter skat (beregnet med 2026-satser) |
+|---|---|---|---|
+| 2023 | 48.572 kr. | – ¹ | – |
+| 2024 | 51.675 kr. | – ¹ | – |
+| 2025 | 53.916 kr. | 48.700 kr. | 34.875 kr. (gennemsnit) · 31.775 kr. (median) |
 
-*Kilde: Danmarks Statistik, Lønstruktur 2025 (NYT 29. september 2026). Efter skat er beregnet med [lønberegneren](/) som bruttoløn uden pension: satserne for 2026, København, ingen kirkeskat, fuldt ATP. Da tallene indeholder pension, er den faktiske udbetaling lavere – se afsnittet om løn efter skat.*
+*Kilde: Danmarks Statistik, Lønstruktur 2023 (NYT nr. 283, 30. september 2024, rettet 28. november 2024), Lønstruktur 2024 (NYT nr. 279, 29. september 2025) og Lønstruktur 2025 (NYT 29. september 2026). Standardberegnet månedsfortjeneste inkl. pension og bonus. ¹ Medianen for hele arbejdsmarkedet står ikke i udgivelserne for 2023 og 2024. Efter skat er kun beregnet for 2025, med [lønberegneren](/) som bruttoløn uden pension: satserne for 2026, København, ingen kirkeskat, fuldt ATP. Da tallene indeholder pension, er den faktiske udbetaling lavere – se afsnittet om løn efter skat.*
+
+Gennemsnitslønnen steg **11,0 % fra 2023 til 2025** – fra 48.572 kr. til 53.916 kr. om måneden. Fra 2023 til 2024 var stigningen 6,4 %, og fra 2024 til 2025 4,3 %. I 2023 tjente halvdelen af lønmodtagerne mellem 35.696 kr. og 54.964 kr. om måneden.
 
 **Medianlønnen** er den løn, hvor halvdelen af lønmodtagerne tjener mere, og halvdelen tjener mindre. Den er 5.216 kr. lavere end gennemsnittet, fordi meget høje lønninger trækker gennemsnittet op. Vil du vide, om din løn ligger i den øverste eller nederste halvdel, er medianen derfor det bedste tal at sammenligne med.
 
