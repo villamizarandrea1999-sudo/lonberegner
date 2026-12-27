@@ -1,7 +1,8 @@
 ---
 title: Kontakt Lønberegner
-description: Kontakt Lønberegner – spørgsmål, rettelser og samarbejde.
+description: Kontakt Lønberegner: skriv til os med spørgsmål til lønberegneren, rettelser til tal og satser eller forslag til samarbejde og nye artikler.
 date: 2026-11-26
+updated: 2026-12-27
 ---
 Har du spørgsmål til lønberegneren, fundet en fejl, eller vil du samarbejde med os? Skriv til os her – vi læser alle beskeder.
 

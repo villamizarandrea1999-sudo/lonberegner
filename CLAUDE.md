@@ -109,7 +109,7 @@ Done: /mellemskat-topskat-2026/ · /kommuneskat-2026/ · /am-bidrag/ · /atp-bid
 /skatteberegner/ (tool) · /traekprocent-og-maanedsfradrag/ · /forskudsopgoerelse/ · /udbetaling-af-skat/ ·
 /gennemsnitsloen-danmark/ (DST Lønstruktur 2025; update each September) · /brutto-netto-loen/ (tool) ·
 /timeloen-til-maanedsloen/ (tool) · /loenberegner-fag/ hub + sygeplejerske, laege, ergoterapeut, paedagog,
-fysioterapeut (DST LONSOFFR 2025)
+fysioterapeut (DST LONSOFFR 2025) + paedagogmedhjaelper, paedagogisk-assistent, sosu-assistent, sosu-hjaelper (Dec 27: overenskomst tables pr. 1.10.2026 from FOA Lønmagasin, KL 60.01/70.21, Sundhedskartellet satser; tillæg in 31.3.2000-niveau × 1,662017)
 (update with the 2027 dates for årsopgørelse 2026 when skat.dk publishes them).
 
 Next, in priority order:

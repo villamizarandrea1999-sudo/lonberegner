@@ -1,7 +1,7 @@
 ---
 title: Lønberegner for læger 2026 – yngre læge til overlæge
-description: Lønberegner for læger 2026: grundløn for læge trin 1 og 2, speciallæge og overlæge, medianløn fra Danmarks Statistik og løn efter skat.
-updated: 2026-12-24
+description: Lønberegner for læger 2026: yngre læger løn for hoveduddannelseslæge og reservelæge, speciallæge og overlæge, medianløn og løn efter skat.
+updated: 2026-12-27
 date: 2026-12-06
 category: loen
 sponsored: false
@@ -30,25 +30,36 @@ Pensionen udgør ca. **15,9 %** af yngre lægers samlede løn i statistikken, ca
 
 *Kilde: Danmarks Statistik, [Statistikbanken tabel LONSOFFR](https://www.statistikbanken.dk/LONSOFFR) – løn for offentlige personalegrupper (læger/yngre læger, special- og overlæger, lægelige chefer), offentlig forvaltning og service, 2025. Median og kvartiler er omregnet til månedsløn med 160,33 timer. Tal for 2026 udkommer i 2027.*
 
-## Lægers løn efter stilling – grundløn 2026
+## Yngre læger løn
 
-Som læge i en region følger din grundløn overenskomsten og stiger, når du rykker op i stilling. Tabellen viser grundlønnen pr. 1. oktober 2026 ved fuld tid:
+Som yngre læge i en region følger din grundløn overenskomsten for yngre læger i regionerne. Lønnen afhænger af din stilling – og stillingsbetegnelsen skifter undervejs i uddannelsen. Tabellen viser grundlønnen pr. 1. oktober 2026 ved fuld tid:
+
+| Stilling | Lønindplacering | Grundløn pr. måned (uden pension) | Pension pr. måned | Ca. udbetalt pr. måned |
+|---|---|---|---|---|
+| Hoveduddannelseslæge, de første 2,5 år | Læge (trin 1), grundlønstrin 1 | 37.780,08 kr. | 7.314,25 kr. | 25.175 kr. |
+| Hoveduddannelseslæge efter 2,5 år (3 år i almen medicin) | Læge (trin 2) | 47.657,00 kr. | 9.226,42 kr. | 31.155 kr. |
+| Reservelæge – i dag læge (trin 1) | Grundlønstrin 1 | 37.780,08 kr. | 7.314,25 kr. | 25.175 kr. |
+| Reservelæge – i dag læge (trin 1), efter 5 år i stillingen | Grundlønstrin 2 | 41.288,33 kr. | 7.993,42 kr. | 27.364 kr. |
+
+*Kilde: Yngre Læger, "Lønoversigt pr. 1. oktober 2026 – Regionerne" og "Forskel mellem læge (trin 1) og læge (trin 2)" (laeger.dk). Nettoløn = løn eksklusive pension. Udbetalt er beregnet med [lønberegneren](/): satserne for 2026, fuld tid, København (23,39 %), ingen kirkeskat og ingen andre fradrag.*
+
+Ifølge Yngre Læger svarer **læge (trin 1)** til det, der tidligere hed reservelæge, og **læge (trin 2)** til det, der hed 1. reservelæge. Når du starter i hoveduddannelsen, bliver du ansat som læge (trin 1), og efter 2,5 års fuldtidsansættelse i hoveduddannelsen (3 år i almen medicin) skifter stillingen til læge (trin 2).
+
+**KBU-læge og introduktionslæge:** Yngre Lægers sider om KBU og introduktionsstillinger angiver ikke, hvilket løntrin stillingerne aflønnes efter, så vi viser ikke et beløb her. **Afdelingslæge** er heller ikke en lønindplacering i Yngre Lægers regionale lønoversigt. Tjek din præcise indplacering i din ansættelseskontrakt eller med Yngre Lægers lønberegner.
+
+Oveni grundlønnen kommer **kvalifikationstillæg** for yngre læger – fx 4.101,87 kr. om måneden, når du har tilladelse til selvstændigt virke, 6.139,30 kr. efter 1 år af speciallægeuddannelsen og 7.704,42 kr. med speciallægeanerkendelse (tillæggene afløser hinanden). Dertil kommer betaling for vagter, overarbejde og ulempetillæg.
+
+## Speciallæge og overlæge – grundløn 2026
 
 | Stilling | Grundløn pr. måned (uden pension) | Pension pr. måned | Ca. udbetalt pr. måned |
 |---|---|---|---|
-| Læge (trin 1), grundlønstrin 1 – fx når du starter i hoveduddannelsen | 37.780,08 kr. | 7.314,25 kr. | 25.175 kr. |
-| Læge (trin 1), grundlønstrin 2 – efter 5 års anciennitet i stillingen | 41.288,33 kr. | 7.993,42 kr. | 27.364 kr. |
-| Læge (trin 2) – efter 2,5 år i hoveduddannelsen | 47.657,00 kr. | 9.226,42 kr. | 31.155 kr. |
 | Speciallæge ansat i speciallægestilling | 65.589,00 kr. | 12.698,00 kr. | 41.301 kr. |
 | Overlæge, under 3 års anciennitet | 73.721,33 kr. | – | – |
 | Overlæge, over 3 års anciennitet | 76.732,92 kr. | – | – |
 
-*Kilde: Yngre Læger, "Lønoversigt pr. 1. oktober 2026 – Regionerne" (læge trin 1 og 2 samt speciallæger; nettoløn = løn eksklusive pension), og Overlægeforeningen, "Grundlønninger pr. 1. oktober 2026 for overenskomstansatte overlæger" (laeger.dk). Overlægeforeningens tabel viser ikke pensionen, så vi har ikke regnet udbetalingen ud for overlæger. Udbetalt er beregnet med [lønberegneren](/): satserne for 2026, fuld tid, København (23,39 %), ingen kirkeskat og ingen andre fradrag.*
-
-Læge (trin 1) hed tidligere reservelæge, og læge (trin 2) hed 1. reservelæge. Oveni grundlønnen kommer **kvalifikationstillæg** for yngre læger – fx 4.101,87 kr. om måneden, når du har tilladelse til selvstændigt virke, 6.139,30 kr. efter 1 år af speciallægeuddannelsen og 7.704,42 kr. med speciallægeanerkendelse (tillæggene afløser hinanden). Dertil kommer betaling for vagter, overarbejde og ulempetillæg. Som KBU-læge eller introduktionslæge er du også yngre læge – tjek din præcise stilling og løn i Yngre Lægers lønoversigt.
+*Kilde: Yngre Læger, "Lønoversigt pr. 1. oktober 2026 – Regionerne" (speciallæger), og Overlægeforeningen, "Grundlønninger pr. 1. oktober 2026 for overenskomstansatte overlæger" (laeger.dk). Overlægeforeningens tabel viser ikke pensionen, så vi har ikke regnet udbetalingen ud for overlæger.*
 
 En ny fælles overenskomst for overlæger og speciallæger i regionerne træder i kraft 1. april 2027, så tallene for de stillinger kan ændre sig.
-
 
 ## Læge: løn før og efter skat
 

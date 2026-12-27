@@ -2,6 +2,7 @@
 title: Lønberegner for dit fag – se løn efter skat
 description: Løn efter skat i 22 fag: medianløn fra Danmarks Statistik og udbetaling for sygeplejersker, læger, lærere, SOSU, elektrikere, tømrere, IT m.fl.
 date: 2026-12-06
+updated: 2026-12-27
 category: loen
 sponsored: false
 image: 1516841273335-e39b37888115
@@ -33,17 +34,19 @@ Tabellen viser medianlønnen i 22 fag og hvad den ca. giver udbetalt. Halvdelen 
 | [Fysioterapeut](/loenberegner-fysioterapeut/) ¹ | 46.047 kr. | 38.804 kr. | 25.814 kr. |
 | Socialrådgiver ¹ | 45.651 kr. | 39.125 kr. | 26.014 kr. |
 | Tømrer ² | 45.643 kr. | 40.385 kr. | 26.801 kr. |
-| SOSU-assistent ¹ | 45.553 kr. | 40.245 kr. | 26.713 kr. |
+| [SOSU-assistent](/loenberegner-sosu-assistent/) ¹ | 45.553 kr. | 40.245 kr. | 26.713 kr. |
 | Kontorarbejde (fx kontorassistent) ² | 44.981 kr. | 39.247 kr. | 26.090 kr. |
 | [Pædagog](/loenberegner-paedagog/) ¹ | 44.862 kr. | 38.644 kr. | 25.714 kr. |
 | Lastbilchauffør ² | 42.502 kr. | 37.573 kr. | 25.045 kr. |
-| SOSU-hjælper ¹ | 39.589 kr. | 35.416 kr. | 23.699 kr. |
+| [SOSU-hjælper](/loenberegner-sosu-hjaelper/) ¹ | 39.589 kr. | 35.416 kr. | 23.699 kr. |
 | Kok ² | 36.647 kr. | 32.989 kr. | 22.185 kr. |
 | Butiksansat (salg i butik) ² | 31.609 kr. | 28.827 kr. | 19.587 kr. |
 
 *¹ Offentligt ansatte (Danmarks Statistik, [tabel LONSOFFR](https://www.statistikbanken.dk/LONSOFFR), offentlig forvaltning og service). ² Alle sektorer, opgjort efter arbejdsfunktion (Danmarks Statistik, [tabel LONS20](https://www.statistikbanken.dk/LONS20); fx "Elektrikerarbejde", "Softwareudvikling", "Almindeligt kontorarbejde"). Alle tal er for 2025, fuld tid, median af den standardberegnede timefortjeneste × 160,33 timer. Uden pension = minus fagets gennemsnitlige pensionsandel. Udbetalt er beregnet med [lønberegneren](/): satserne for 2026, København (23,39 %), ingen kirkeskat, fuldt ATP og ingen andre fradrag.*
 
-<!-- TODO: egne fagsider for lærer, SOSU, elektriker, tømrer, softwareudvikler m.fl. (SERP-tjek først) -->
+Pædagogmedhjælpere og pædagogiske assistenter er ikke med i tabellen, fordi vi ikke har Danmarks Statistiks medianløn for dem. Til gengæld har de egne sider med overenskomstlønnen pr. 1. oktober 2026: [pædagogmedhjælper løn](/loenberegner-paedagogmedhjaelper/) (grundløn ca. 25.575–26.885 kr.) og [pædagogisk assistent løn](/loenberegner-paedagogisk-assistent/) (grundløn ca. 28.230–29.798 kr.).
+
+<!-- TODO: egne fagsider for lærer, elektriker, tømrer, softwareudvikler m.fl. (SERP-tjek først) -->
 
 ## Sådan er tallene lavet
 
