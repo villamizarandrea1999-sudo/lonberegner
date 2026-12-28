@@ -6,6 +6,11 @@ on:
   schedule:
     - cron: "0 5 * * *"   # hver morgen: udgiver artikler med dagens dato og opdaterer datoen i avishovedet
   workflow_dispatch:
+    inputs:
+      since:
+        description: "IndexNow: send alle URL'er med lastmod fra denne dato (YYYY-MM-DD). Tom = kun i dag"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -19,6 +24,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      urls: ${{ steps.changed.outputs.urls }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,6 +33,20 @@ jobs:
           python-version: "3.12"
       - run: pip install markdown
       - run: python build.py
+      # IndexNow: URL'er i sitemap med dagens lastmod (dansk dato) sendes til Bing m.fl. efter udgivelse
+      - id: changed
+        env:
+          SINCE: ${{ github.event.inputs.since }}
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import re, json, os
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          today = datetime.now(ZoneInfo("Europe/Copenhagen")).strftime("%Y-%m-%d")
+          xml = open("dist/sitemap.xml", encoding="utf-8").read()
+          urls = [u for u, d in re.findall(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>", xml) if (d >= os.environ['SINCE'] if os.environ.get('SINCE') else d == today)]
+          print("urls=" + json.dumps(urls))
+          PY
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
@@ -38,3 +59,17 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+      # Fejl hos IndexNow stopper ikke workflowet – de logges kun
+      - name: IndexNow
+        if: success() && needs.build.outputs.urls != '[]'
+        continue-on-error: true
+        env:
+          URLS: ${{ needs.build.outputs.urls }}
+          KEY: 6eb60dbcd0020bbe2a9153fcf1a57db3
+        run: |
+          body=$(jq -n --arg key "$KEY" --argjson urls "$URLS" \
+            '{host: "lonberegner.dk", key: $key, keyLocation: ("https://lonberegner.dk/" + $key + ".txt"), urlList: $urls}')
+          echo "$body"
+          code=$(curl -s -o resp.txt -w '%{http_code}' -X POST https://api.indexnow.org/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' -d "$body")
+          echo "IndexNow HTTP $code"; cat resp.txt || true

@@ -2,7 +2,8 @@
 
 ## What this site is
 A Danish salary calculator (lønberegner) plus articles about tax, salary, pension and personal
-finance. Language: Danish (da-DK). Market: Denmark. All visible text in Danish.
+finance. Language: Danish (da-DK). Market: Denmark. All visible text in Danish – no English or other-language pages (owner decision,
+28 Dec 2026), even if a brief asks for one.
 Business goal: rank in Google Denmark for "lønberegner", "løn efter skat", "hvad får jeg udbetalt"
 and long-tail searches; later earn from ads, affiliate links and sponsored posts.
 
@@ -110,7 +111,9 @@ Done: /mellemskat-topskat-2026/ · /kommuneskat-2026/ · /am-bidrag/ · /atp-bid
 /gennemsnitsloen-danmark/ (DST Lønstruktur 2025; update each September) · /brutto-netto-loen/ (tool) ·
 /timeloen-til-maanedsloen/ (tool) · /loenberegner-fag/ hub + sygeplejerske, laege, ergoterapeut, paedagog,
 fysioterapeut (DST LONSOFFR 2025) + paedagogmedhjaelper, paedagogisk-assistent, sosu-assistent, sosu-hjaelper (Dec 27: overenskomst tables pr. 1.10.2026 from FOA Lønmagasin, KL 60.01/70.21, Sundhedskartellet satser; tillæg in 31.3.2000-niveau × 1,662017)
-(update with the 2027 dates for årsopgørelse 2026 when skat.dk publishes them).
+· /loenberegner-jurist/ · /hvor-meget-betaler-man-i-skat/ · /loentjek/ (tool, static/tools/loentjek.js –
+keep its data in sync with the fag pages) · IndexNow (see below)
+(update /udbetaling-af-skat/ with the 2027 dates for årsopgørelse 2026 when skat.dk publishes them).
 
 Next, in priority order:
 1. "X kr. efter skat" pages, e.g. /loen/30000-efter-skat/ for 20.000, 23.000–28.000, 30.000, 32.000,
@@ -119,10 +122,19 @@ Next, in priority order:
 2. /pension-efter-skat/ and /dagpenge-efter-skat/ (fill the Pension category).
 3. Salary by profession ("[Profession] løn 2026 – før og efter skat", real overenskomst/løntrin data):
    sygeplejerske and jurist first, then sundhedsplejerske, pædagog, cand.merc/økonom, tjener.
-4. English: /en/salary-calculator-denmark/ (tax calculator, salary calculator) with hreflang en.
-Later: /hvor-meget-betaler-man-i-skat/, /personfradrag-2026/, /b-skat-beregner/, /feriepenge-efter-skat/,
+Later: pension/dagpenge/feriepenge calculators, "X kr. efter skat" pages, fradrag, løn for økonom/cand.merc,
+tjener, sundhedsplejerske, handicaphjælper; Danmarks Statistik medians/quartiles for pædagogmedhjælper,
+pædagogisk assistent, SOSU-assistent and SOSU-hjælper (API unreachable Dec 2026); /personfradrag-2026/, /b-skat-beregner/, /feriepenge-efter-skat/,
 /timeloen-beregner/.
 Skip: brand keywords (ida/jobindex/djøf lønberegner …), generic words without intent, old years, Swedish.
+
+## IndexNow (Bing, Yandex …)
+- Key: `6eb60dbcd0020bbe2a9153fcf1a57db3`, served from `static/6eb60dbcd0020bbe2a9153fcf1a57db3.txt`
+  (file contains only the key – don't delete or rename it).
+- `.github/workflows/deploy.yml`: after a successful deploy, every sitemap URL whose `lastmod` is today
+  (Danish date) is POSTed to https://api.indexnow.org/indexnow. Nothing changed today → step skipped.
+  Errors are logged only (continue-on-error). Manual run: Actions → "Byg og udgiv" → Run workflow with
+  `since: YYYY-MM-DD` to send all URLs with lastmod from that date. So: set `updated:` on changed pages.
 
 ## Workflow rules
 - Always run `python build.py` (no errors/warnings) and the Node test above before pushing.

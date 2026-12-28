@@ -36,6 +36,11 @@ node -e "const {calc}=require('./static/tools/lonberegner.js');for(const b of [3
 ```
 Forventet (København, uden kirkeskat og pension, fuld ATP): 20319, 26560, 48220, 57346.
 
+## IndexNow
+Efter hver udgivelse sender GitHub Actions alle URL'er med dagens `lastmod` i sitemap til IndexNow (Bing m.fl.).
+Nøglen ligger i `static/6eb60dbcd0020bbe2a9153fcf1a57db3.txt`. Husk `updated:` på ændrede sider.
+Manuelt: kør workflowet "Byg og udgiv" med `since: YYYY-MM-DD`. Se CLAUDE.md.
+
 ## Opdater satser hvert år i januar
 `RATES` og `KOMMUNER` øverst i `static/tools/lonberegner.js` (kilde: skat.dk). Se CLAUDE.md.
 
