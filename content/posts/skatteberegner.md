@@ -1,7 +1,7 @@
 ---
-title: Skatteberegner 2026 – beregn din skat og løn efter skat
-description: Skatteberegner 2026: beregn din skat og løn efter skat – AM-bidrag, kommuneskat, bundskat, mellemskat og topskat – og se din skatteprocent.
-updated: 2026-12-27
+title: Skatteberegner 2026 – beregn din skat gratis
+description: Skatteberegner 2026: beregn din skat gratis – AM-bidrag, kommuneskat, bundskat, mellemskat og topskat – og se din løn efter skat og skattekort.
+updated: 2026-12-28
 date: 2026-12-02
 category: skat
 sponsored: false
@@ -10,9 +10,9 @@ image: 1668930185267-1f3c19851b5b
 h1: Skatteberegner 2026
 crumb: Skatteberegner
 ---
-Med **skatteberegneren** ovenfor kan du beregne, hvor meget du betaler i skat af din løn i 2026. Skriv din bruttoløn og vælg din kommune – så ser du AM-bidrag, kommuneskat, kirkeskat, bundskat, mellemskat og topskat hver for sig, din **samlede skat** og hvor mange procent af lønnen, der går til skat. Beregneren bruger de officielle satser for 2026.
+**Beregn din skat for 2026 gratis** med skatteberegneren ovenfor: Skriv din bruttoløn og vælg din kommune – så ser du AM-bidrag, kommuneskat, kirkeskat, bundskat, mellemskat og topskat hver for sig, din **samlede skat** og hvor mange procent af lønnen, der går til skat. Beregneren bruger de officielle satser for 2026.
 
-Vil du bare vide, hvor mange procent man typisk betaler i skat ved forskellige lønninger, så se tabellen i [hvor meget betaler man i skat?](/hvor-meget-betaler-man-i-skat/)
+Det er en enkel skatteberegning 2026 på under et minut – uden login og uden at gemme dine tal. Vil du bare vide, hvor mange procent man typisk betaler i skat, så se [hvor meget betaler man i skat?](/hvor-meget-betaler-man-i-skat/)
 
 ## Sådan bruger du skatteberegneren
 
@@ -38,35 +38,13 @@ Under resultatet står din samlede skat inkl. AM-bidrag pr. år og din **margina
 
 Personfradraget er 54.100 kr. Derudover giver beskæftigelsesfradraget (12,75 %, højst 63.300 kr.) og jobfradraget (4,5 % af arbejdsindkomsten over 235.200 kr., højst 3.100 kr.) et lavere grundlag for kommuneskatten. Læs mere om de enkelte skatter i vores guides til [AM-bidrag](/am-bidrag/), [kommuneskat 2026](/kommuneskat-2026/) og [mellemskat og topskat 2026](/mellemskat-topskat-2026/).
 
-## Hvor meget skat betaler man? Eksempler 2026
+## Eksempel: skat af 40.000 kr. om måneden
 
-Tabellen viser den samlede skat inkl. AM-bidrag for forskellige årslønninger. Eksemplerne er regnet med kommuneskat i København (23,39 %), uden kirkeskat og egen pension og med fuldt ATP-bidrag.
+Med en løn på 40.000 kr. om måneden (480.000 kr. om året) viser skatteberegneren ca. 160.089 kr. i skat inkl. AM-bidrag om året – 33,4 % af lønnen – og ca. 26.560 kr. udbetalt om måneden (København, uden kirkeskat og egen pension, fuldt ATP). Din **marginalskat** – skatten af de næste 100 kr., du tjener – er 37,6 %. Skatten ved andre lønninger og forskellen på skatteprocent og marginalskat finder du i [hvor meget betaler man i skat?](/hvor-meget-betaler-man-i-skat/)
 
-| Årsløn (brutto) | Skat inkl. AM-bidrag pr. år | Skat i % af lønnen | Udbetalt pr. måned | Marginalskat |
-|---|---|---|---|---|
-| 240.000 kr. | 70.570 kr. | 29,4 % | 14.020 kr. | 36,5 % |
-| 300.000 kr. | 92.490 kr. | 30,8 % | 17.194 kr. | 36,5 % |
-| 360.000 kr. | 114.986 kr. | 31,9 % | 20.319 kr. | 37,6 % |
-| 420.000 kr. | 137.537 kr. | 32,7 % | 23.440 kr. | 37,6 % |
-| 480.000 kr. | 160.089 kr. | 33,4 % | 26.560 kr. | 37,6 % |
-| 600.000 kr. | 208.244 kr. | 34,7 % | 32.547 kr. | 40,6 % |
-| 720.000 kr. | 258.433 kr. | 35,9 % | 38.365 kr. | 47,5 % |
-| 840.000 kr. | 315.395 kr. | 37,5 % | 43.618 kr. | 47,5 % |
-| 960.000 kr. | 380.172 kr. | 39,6 % | 48.220 kr. | 54,4 % |
-| 1.200.000 kr. | 510.655 kr. | 42,6 % | 57.346 kr. | 54,4 % |
+## Beregn skat og skattekort 2026
 
-Skatteprocenten stiger med lønnen, fordi personfradraget fylder mindre, jo mere du tjener, og fordi mellemskat og topskat kommer oven i. Bor du i en kommune med højere kommuneskat, eller er du medlem af folkekirken, bliver skatten lidt højere.
-
-## Skatteprocent og marginalskat – hvad er forskellen?
-
-- **Skatteprocenten** (den gennemsnitlige skat) er din samlede skat delt med din bruttoløn. Med 480.000 kr. om året i eksemplet ovenfor er den 33,4 %.
-- **Marginalskatten** er skatten af de næste 100 kr., du tjener. Den er altid højere end gennemsnittet – i samme eksempel 37,6 %.
-
-Marginalskatten er den, der betyder noget, når du vil vide, hvad du får ud af en lønstigning eller ekstra timer.
-
-## Skatteberegner og din forskudsopgørelse
-
-Skatteberegneren giver et vejledende tal. Den skat, du faktisk får trukket, afhænger af din trækprocent og dit månedsfradrag på skattekortet, som Skattestyrelsen beregner ud fra din forskudsopgørelse. Læs, hvordan de hænger sammen, i [trækprocent og månedsfradrag](/traekprocent-og-maanedsfradrag/), og hvordan du retter den i [forskudsopgørelsen](/forskudsopgoerelse/).
+Skatteberegneren giver et vejledende tal. Den skat, du faktisk får trukket, afhænger af din trækprocent og dit månedsfradrag på skattekortet, som Skattestyrelsen beregner ud fra din forskudsopgørelse. Læs, hvordan de hænger sammen, i [trækprocent og månedsfradrag](/traekprocent-og-maanedsfradrag/), og hvordan du retter den i [forskudsopgørelsen](/forskudsopgoerelse/). Vil du se et skøn over dit skattekort – trækprocent og månedsfradrag – så brug [trækprocent-beregneren](/traekprocent-og-maanedsfradrag/#beregn-din-traekprocent).
 
 ## Ofte stillede spørgsmål om skatteberegneren
 
@@ -74,9 +52,13 @@ Skatteberegneren giver et vejledende tal. Den skat, du faktisk får trukket, afh
 
 Med 40.000 kr. om måneden (480.000 kr. om året) betaler du ca. 160.089 kr. i skat inkl. AM-bidrag om året i København uden kirkeskat og pension. Det er 33,4 % af lønnen, og du får ca. 26.560 kr. udbetalt om måneden.
 
-### Hvor mange procent betaler man i skat i Danmark?
+### Hvordan beregner jeg min skat for 2026?
 
-Det afhænger af din løn og din kommune. I eksemplerne ovenfor (København, uden kirkeskat) ligger den samlede skat inkl. AM-bidrag mellem ca. 29 % ved 240.000 kr. om året og ca. 43 % ved 1,2 mio. kr. om året.
+Skriv din bruttoløn i skatteberegneren, vælg din kommune, og angiv pension, fradrag og om du er medlem af folkekirken. Så beregner skatteberegneren AM-bidrag, kommuneskat, kirkeskat, bundskat, mellemskat og topskat med de officielle satser for 2026 og viser din løn efter skat.
+
+### Kan jeg beregne mit skattekort for 2026?
+
+Ja, som et skøn: [Trækprocent-beregneren](/traekprocent-og-maanedsfradrag/#beregn-din-traekprocent) viser din forventede trækprocent og dit månedsfradrag ud fra din løn og kommune. Dit præcise skattekort står i din forskudsopgørelse på skat.dk.
 
 ### Er AM-bidraget med i skatteberegningen?
 

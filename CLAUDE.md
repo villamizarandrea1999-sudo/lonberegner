@@ -65,7 +65,8 @@ Official sources (verified 2 Dec 2026; the first three need a real browser – t
 3. Year in titles/texts: homepage title + description in `SITE`, calculator texts ("2026"),
    tagline in build.py, home.md, articles with the year in slug/title (add `updated:`).
 4. Re-run the Node test and update all example tables in the articles.
-   Static tables to recompute with calc(): homepage "Løn efter skat 2026 – tabel" (content/home.md, shown
+   Static tables to recompute with calc(): kommune ranking on /kommuneskat-2026/, trækprocent table,
+   homepage "Løn efter skat 2026 – tabel" incl. the full 15.000–100.000 table (content/home.md, shown
    under the calculator), /loenberegner-fag/ (22 fag), fag pages, timeløn, brutto-netto, am-bidrag.
 
 - Fag pages (/loenberegner-*/): salaries from DST Statistikbanken LONSOFFR (public personnel groups,
@@ -112,7 +113,9 @@ Done: /mellemskat-topskat-2026/ · /kommuneskat-2026/ · /am-bidrag/ · /atp-bid
 /timeloen-til-maanedsloen/ (tool) · /loenberegner-fag/ hub + sygeplejerske, laege, ergoterapeut, paedagog,
 fysioterapeut (DST LONSOFFR 2025) + paedagogmedhjaelper, paedagogisk-assistent, sosu-assistent, sosu-hjaelper (Dec 27: overenskomst tables pr. 1.10.2026 from FOA Lønmagasin, KL 60.01/70.21, Sundhedskartellet satser; tillæg in 31.3.2000-niveau × 1,662017)
 · /loenberegner-jurist/ · /hvor-meget-betaler-man-i-skat/ · /loentjek/ (tool, static/tools/loentjek.js –
-keep its data in sync with the fag pages) · IndexNow (see below)
+keep its data in sync with the fag pages) · IndexNow (see below) · Dec 28: trækprocent-beregner (static/tools/traekprocent.js,
+{{traekprocent_beregner}}), skattekalender on /udbetaling-af-skat/, kommune ranking #ranking on /kommuneskat-2026/
+(static HTML table – recompute with calc() in January), homepage full table 15.000–100.000 (static, ids #40000 …)
 (update /udbetaling-af-skat/ with the 2027 dates for årsopgørelse 2026 when skat.dk publishes them).
 
 Next, in priority order:

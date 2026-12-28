@@ -1,33 +1,50 @@
 ---
 title: Penge tilbage i skat 2026 – hvornår udbetales det i 2027?
 description: Penge tilbage i skat for 2026: årsopgørelsen kommer i marts 2027, og overskydende skat udbetales fra april 2027. Se tidsplan og frister.
-updated: 2026-12-24
+updated: 2026-12-28
 date: 2026-12-02
 category: skat
 sponsored: false
 image: 1625225233840-695456021cde
-h1: Udbetaling af skat – hvornår får du penge tilbage?
+h1: Penge tilbage i skat 2026 – hvornår udbetales det?
 crumb: Udbetaling af skat
 ---
+<div class="answer-box" markdown="1">
+<p class="box-title">Hvornår kommer årsopgørelsen 2026?</p>
+
+Årsopgørelsen for 2026 kommer i **marts 2027**. Skattestyrelsen offentliggør den præcise dato på skat.dk – sidste år kom årsopgørelsen den **23. marts 2026**.
+
+<p class="box-title">Hvornår udbetales overskydende skat i 2027?</p>
+
+Penge tilbage i skat for 2026 bliver udbetalt til din NemKonto i **april 2027**. Datoen er endnu ikke offentliggjort – sidste år blev overskydende skat udbetalt **fra den 24. april 2026**.
+
+*Kilde: Skattestyrelsen, skat.dk, "Årsopgørelsen" og "Årsopgørelsen 2026 – hvornår sker hvad?" (set 28. december 2026).*
+
+</div>
+
 Har du betalt for meget i skat, får du pengene tilbage, når din **årsopgørelse** er klar. Overskydende skat bliver udbetalt automatisk til din **NemKonto**. For **indkomståret 2026** kommer årsopgørelsen i **marts 2027**, og pengene bliver udbetalt i **april 2027** (for 2025 skete det fra 24. april 2026).
 
 Her kan du se, hvornår du får **penge tilbage i skat** for 2026, hvordan udbetalingen foregår, hvorfor den nogle gange tager længere tid, og hvad du gør, hvis du i stedet skal betale restskat.
 
 ## Hvornår udbetales overskydende skat i 2027?
 
-Skattestyrelsen har offentliggjort tidsplanen for **årsopgørelsen for 2026** måned for måned. De præcise datoer er endnu ikke offentliggjort – vi opdaterer siden, så snart de er på skat.dk.
+Overskydende skat for 2026 bliver udbetalt i **april 2027**, efter at årsopgørelsen er kommet i marts 2027. Skattestyrelsen har offentliggjort tidsplanen måned for måned, men ikke de præcise datoer – vi opdaterer siden, så snart de er på skat.dk. Sidste år blev pengene udbetalt fra den 24. april 2026.
 
-| Hvornår | Hvad sker der (indkomståret 2026) |
-|---|---|
-| Marts 2027 | Årsopgørelsen er klar og kan ses i TastSelv. |
-| April 2027 | Udbetaling af overskydende skat til din NemKonto. |
-| Maj 2027 | Frist for at rette i årsopgørelsen (normalt 1. maj). |
-| Juli 2027 | Frist for at udfylde oplysningsskemaet. |
-| Juli 2027 | Frist for at indbetale restskat uden procenttillæg. |
+## Skattekalender 2027 – vigtige datoer
 
-*Kilde: Skattestyrelsen, "Årsopgørelsen 2026 – hvornår sker hvad?" på skat.dk (set 24. december 2026).*
+| Hvad | 2027 | Sidste år |
+|---|---|---|
+| Forskudsopgørelsen for 2027 åbner | 24. november 2026 | November 2025 |
+| Ret forskudsopgørelsen, så det gælder fra første løn i januar | ca. 20. januar 2027 | – |
+| Årsopgørelsen for 2026 kommer | Marts 2027 (dato ikke offentliggjort) | 23. marts 2026 |
+| Udbetaling af overskydende skat | April 2027 (dato ikke offentliggjort) | Fra 24. april 2026 |
+| Frist for at rette årsopgørelsen | Maj 2027 (normalt 1. maj) | 20. maj 2026 (forlænget) |
+| Frist for oplysningsskema | Juli 2027 | 1. juli 2026 |
+| Betal restskat uden procenttillæg | Juli 2027 | 1. juli 2026 |
+| Forskudsopgørelsen for 2028 åbner | November 2027 | 24. november 2026 |
+| Sidste frist for at rette forskudsopgørelsen for 2027 | 31. december 2027 | – |
 
-Til sammenligning kom årsopgørelsen for 2025 den 23. marts 2026, og overskydende skat blev udbetalt fra 24. april 2026 – se tabellen herunder.
+*Kilde: Skattestyrelsen, skat.dk: "Årsopgørelsen", "Årsopgørelsen 2026 – hvornår sker hvad?" og forskudsopgørelsen for 2027 (set 28. december 2026). Datoer i 2027, der ikke er offentliggjort endnu, er angivet med måned.*
 
 ## Sådan var datoerne for indkomståret 2025
 
@@ -66,9 +83,13 @@ Procentgodtgørelsen af overskydende skat er 0 % for indkomståret 2025.
 
 ## Hvor meget får jeg tilbage i skat?
 
-Det står på din årsopgørelse i TastSelv. Beløbet er forskellen mellem den skat, der er trukket i løbet af året, og den skat, du faktisk skal betale ud fra din endelige indkomst og dine fradrag.
+Det står på din årsopgørelse i TastSelv, når den kommer i marts 2027. Beløbet er forskellen mellem den skat, der er trukket i løbet af året, og den skat, du faktisk skal betale ud fra din endelige indkomst og dine fradrag.
 
 Du får typisk penge tilbage, hvis du har haft flere fradrag eller en lavere indkomst, end din [forskudsopgørelse](/forskudsopgoerelse/) regnede med – eller hvis din trækprocent har været for høj. Omvendt skal du betale restskat, hvis du har tjent mere eller haft færre fradrag end forventet. Se, hvordan trækket bliver beregnet, i [trækprocent og månedsfradrag](/traekprocent-og-maanedsfradrag/).
+
+**Regneeksempel:** Du tjener 40.000 kr. om måneden, bor i København og er ikke medlem af folkekirken. Du har haft 5.000 kr. i fagforeningskontingent eller kørselsfradrag, som ikke stod i din forskudsopgørelse. Et sådant fradrag sparer dig for kommuneskat (23,39 %) – så du får ca. **1.170 kr. tilbage i skat**, når fradraget kommer med på årsopgørelsen (2026-satser, beregnet med [lønberegneren](/)). I en kommune med højere kommuneskat eller med kirkeskat er beløbet lidt højere.
+
+Vil du undgå at få penge tilbage – eller at skulle betale restskat – så tjek dit månedsfradrag og din trækprocent i [trækprocent-beregneren](/traekprocent-og-maanedsfradrag/#beregn-din-traekprocent).
 
 ## Hvis du skal betale restskat
 

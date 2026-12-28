@@ -294,3 +294,13 @@ h1,h2,h3,.card-title{font-family:var(--head);font-weight:700;line-height:1.15}
 .sal-table .prose{max-width:none}
 .sal-table table{width:100%}
 .sal-table td:not(:first-child),.sal-table th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}
+/* Kort svar-boks øverst i artikler (<div class="answer-box" markdown="1">) */
+.prose .answer-box{margin:1.4em 0;padding:4px 18px 6px;border:2px solid var(--ink);border-left:6px solid var(--accent);background:var(--paper)}
+.prose .answer-box h2,.prose .answer-box p.box-title{margin-top:.6em;font:700 1.05rem var(--head)}
+.sal-more{margin:0 0 1.4em;border:2px solid var(--ink)}
+.sal-more summary{cursor:pointer;padding:12px 16px;font:700 .95rem var(--sans)}
+.sal-more[open] summary{border-bottom:1px solid var(--line)}
+.sal-more>p{padding:10px 16px 0;margin:0 0 .8em;font-size:.9rem}
+.sal-more .row-hit td{background:#e8f2ec}
+.sal-more td a{color:inherit}
+.prose .row-hit td,.prose tr:target td{background:#e8f2ec}

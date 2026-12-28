@@ -1,7 +1,8 @@
 ---
 title: Trækprocent og månedsfradrag – derfor er din 39 eller 40 %
 description: Hvad er trækprocent og månedsfradrag? Se hvorfor din trækprocent er 39 eller 40 %, hvordan A-skatten beregnes, og hvordan du retter den.
-updated: 2026-12-24
+updated: 2026-12-28
+tool: traekprocent
 date: 2026-12-02
 category: skat
 sponsored: false
@@ -9,6 +10,13 @@ image: 1709880945165-d2208c6ad2ec
 crumb: Trækprocent og månedsfradrag
 ---
 Din **trækprocent** og dit **månedsfradrag** står på dit skattekort og bestemmer, hvor meget skat din arbejdsgiver trækker af lønnen hver måned. Kort fortalt: Månedsfradraget er det beløb, du må tjene om måneden uden at betale A-skat, og trækprocenten er den procent, der trækkes af resten. AM-bidraget på 8 % trækkes for sig.
+
+<div class="answer-box" markdown="1">
+<p class="box-title">Trækprocent og månedsfradrag – kort svar</p>
+
+**Trækprocenten** er den procent, din arbejdsgiver trækker i A-skat af lønnen over dit månedsfradrag. I 2026 ligger den typisk på **ca. 35–40 %**: kommuneskat, eventuel kirkeskat og bundskat lagt sammen – fx 35,40 % i København uden kirkeskat og 39,61 % i Læsø med kirkeskat. **Månedsfradraget** er den del af lønnen, du ikke betaler A-skat af – ved en løn på 30.000, 40.000 og 50.000 kr. om måneden er det ca. 7.200, 8.040 og 8.160 kr. i København. [Beregn din egen trækprocent](#beregn-din-traekprocent) nedenfor.
+
+</div>
 
 Begge tal beregner Skattestyrelsen automatisk ud fra din forskudsopgørelse. Her kan du se, hvordan de bruges på lønsedlen, hvorfor mange har en trækprocent på 39 eller 40 %, og hvad du gør, hvis tallene ikke passer. Vil du se, hvad du får udbetalt, så brug [lønberegneren](/).
 
@@ -54,7 +62,31 @@ Med kirkeskat ligger summen mellem 36 og 40 % i alle 98 kommuner – i 74 af dem
 
 Betaler du også mellemskat eller topskat, skal der trækkes mere skat af den øverste del af lønnen. Kommuneskatten i din egen kommune finder du i [kommuneskat 2026](/kommuneskat-2026/), og grænserne for de højere skatter i [mellemskat og topskat 2026](/mellemskat-topskat-2026/).
 
-## Beregn trækprocent 2026 – alle 98 kommuner
+## Hvad er en normal trækprocent?
+
+En normal trækprocent er **ca. 35–40 % i 2026** – det er din kommuneskat, eventuel kirkeskat og bundskatten på 12,01 % lagt sammen. Trækprocenten afhænger af din kommune, ikke af din løn; det er månedsfradraget, der ændrer sig med lønnen:
+
+| Månedsløn før skat | Trækprocent ca. (uden kirkeskat) | Månedsfradrag ca. | Trækprocent ca. (med kirkeskat) | Månedsfradrag ca. |
+|---|---|---|---|---|
+| 25.000 kr. | 35,40 % | 6.764 kr. | 36,20 % | 6.789 kr. |
+| 30.000 kr. | 35,40 % | 7.198 kr. | 36,20 % | 7.229 kr. |
+| 35.000 kr. | 35,40 % | 7.619 kr. | 36,20 % | 7.655 kr. |
+| 40.000 kr. | 35,40 % | 8.040 kr. | 36,20 % | 8.081 kr. |
+| 45.000 kr. | 35,40 % | 8.164 kr. | 36,20 % | 8.206 kr. |
+| 50.000 kr. | 35,40 % | 8.164 kr. | 36,20 % | 8.206 kr. |
+| 55.000 kr. | 35,40 % | 8.164 kr. | 36,20 % | 8.206 kr. |
+
+*Kilde: Vores skøn med lønberegneren og satserne for 2026 fra skat.dk: København (kommuneskat 23,39 %, kirkeskat 0,80 %), fuld tid, uden pension og uden andre fradrag. Månedsfradraget er sat, så A-skatten over året svarer til den beregnede skat. Det er et skøn – din præcise trækprocent og dit månedsfradrag står på dit skattekort.*
+
+Månedsfradraget stiger med lønnen op til ca. 41.500 kr. om måneden, fordi beskæftigelsesfradraget vokser – derefter rammer beskæftigelsesfradraget loftet på 63.300 kr. om året. Tjener du over ca. 58.200 kr. om måneden, betaler du også mellemskat, og så kan dit skattekort se anderledes ud.
+
+## Beregn din trækprocent
+
+Skriv din forventede løn, vælg kommune, og se et skøn over din trækprocent, dit månedsfradrag og dit fradrag pr. 14. dag – beregnet med samme motor som [lønberegneren](/):
+
+{{traekprocent_beregner}}
+
+## Trækprocent 2026 – alle 98 kommuner
 
 Vil du selv regne et skøn over din trækprocent ud, så læg kommuneskat, eventuel kirkeskat og bundskat (12,01 %) sammen for din kommune. Tabellen herunder har gjort det for alle kommuner med satserne for 2026. Din præcise trækprocent står i din forskudsopgørelse.
 
@@ -78,7 +110,15 @@ Vil du have trukket mere skat i løbet af året, skal du ifølge Skattestyrelsen
 
 ### Hvad er en normal trækprocent?
 
-Kommuneskat, kirkeskat og bundskat giver tilsammen mellem ca. 36 og 40 % i 2026, afhængigt af kommunen. Derfor har mange lønmodtagere en trækprocent i det område. Din præcise trækprocent fastsætter Skattestyrelsen ud fra din forskudsopgørelse.
+En normal trækprocent er ca. 35–40 % i 2026: kommuneskat, eventuel kirkeskat og bundskat lagt sammen. Med kirkeskat ligger den mellem 36 og 40 % i alle kommuner. Din præcise trækprocent fastsætter Skattestyrelsen ud fra din forskudsopgørelse.
+
+### Hvad er min trækprocent?
+
+Din trækprocent står i din forskudsopgørelse og på dit skattekort i [TastSelv på skat.dk](https://skat.dk/) (log på med MitID) – og på din lønseddel. Vil du have et skøn med det samme, så brug [trækprocent-beregneren](#beregn-din-traekprocent) ovenfor.
+
+### Hvad betyder fradrag pr. md. og pr. 14. dag?
+
+Fradrag pr. md. (månedsfradraget) er det beløb af din månedsløn efter AM-bidrag, du ikke betaler A-skat af. Får du løn hver 14. dag, bruger arbejdsgiveren i stedet fradraget pr. 14. dag fra dit skattekort. Begge bygger på samme årsfradrag, bare fordelt på 12 måneder eller på lønperioder af 14 dage.
 
 ### Hvordan regner man trækprocenten ud?
 

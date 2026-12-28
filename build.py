@@ -559,6 +559,28 @@ def loentjek_html():
 </section>"""
 
 
+def traekprocent_html():
+    """Trækprocent-beregner (indsættes med {{traekprocent_beregner}}); static/tools/traekprocent.js regner."""
+    opts = "".join(f'<option{" selected" if n == "København" else ""}>{esc(n)}</option>' for n, _, _ in KOMMUNER)
+    return f"""<section id="traekprocent" class="calc" aria-label="Beregn din trækprocent">
+<form id="tp-form" class="calc-form" novalidate>
+  <div class="f f-wide"><label for="tp-lon">Forventet løn før skat</label>
+    <div class="inp-row"><input id="tp-lon" inputmode="decimal" value="40.000" autocomplete="off">
+    <select id="tp-periode" aria-label="Periode"><option value="md">pr. måned</option><option value="aar">pr. år</option></select></div></div>
+  <div class="f"><label for="tp-kommune">Kommune</label><select id="tp-kommune">{opts}</select></div>
+  <div class="f"><label for="tp-fradrag">Andre fradrag (kr./år)</label><input id="tp-fradrag" inputmode="decimal" value="0" autocomplete="off">
+    <small>Kørsel, fagforening, renter</small></div>
+  <label class="chk f-wide"><input type="checkbox" id="tp-kirke"> Medlem af folkekirken</label>
+</form>
+<div class="calc-result" aria-live="polite">
+  <div class="res-head"><p class="res-label">Din trækprocent er ca.</p><p class="res-num" id="tp-pct">–</p><p class="res-sub" id="tp-sub"></p></div>
+  <dl class="tl-list" id="tp-list"></dl>
+</div>
+<noscript><p class="res-note">Slå JavaScript til i din browser for at bruge beregneren.</p></noscript>
+<p class="res-note">Skøn beregnet med lønberegnerens motor og satserne for 2026 (fuld tid, uden pension). Din præcise trækprocent og dit månedsfradrag står i din forskudsopgørelse på skat.dk.</p>
+</section>"""
+
+
 def fag_cards(posts):
     """Kort til hub-siden /loenberegner-fag/: alle artikler med `fag:` i front matter."""
     items = sorted((q for q in posts if q.get("fag")), key=lambda q: q["fag"])
@@ -633,6 +655,8 @@ def build():
         # Front matter `calculator: true`: lønberegneren indsættes øverst i stedet for billedet (fx /skatteberegner/)
         tool = p.get("calculator", "").lower() == "true"
         widget = p.get("tool", "")  # fx "timeloen": eget værktøj øverst
+        if "{{traekprocent_beregner}}" in p["html"]:
+            p["html"] = p["html"].replace("<p>{{traekprocent_beregner}}</p>", traekprocent_html()).replace("{{traekprocent_beregner}}", traekprocent_html())
         if "{{fag_kort}}" in p["html"]:
             p["html"] = p["html"].replace("<p>{{fag_kort}}</p>", fag_cards(posts)).replace("{{fag_kort}}", fag_cards(posts))
         tool_head = ""
