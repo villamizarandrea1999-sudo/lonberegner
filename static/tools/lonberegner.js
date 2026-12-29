@@ -219,7 +219,30 @@
     return r;
   }
 
-  var api = { calc: calc, atpForTimer: atpForTimer, RATES: RATES, KOMMUNER: KOMMUNER, DEFAULT_KOMMUNE: DEFAULT_KOMMUNE };
+  // Skat af dagpenge, barselsdagpenge o.l. (pr. måned): ingen AM-bidrag og intet beskæftigelses-/jobfradrag,
+  // men samme skatteskala (personfradrag, bundskat, kommune-/kirkeskat, mellem-/topskat). Modtagerens eget
+  // ATP-bidrag trækkes fra udbetalingen, men giver ikke fradrag (PBL § 19, stk. 2).
+  function calcYdelse(opts) {
+    opts = opts || {};
+    var R = RATES, k = findKommune(opts.kommune || DEFAULT_KOMMUNE);
+    var kommunePct = k[1] / 100, kirkePct = opts.kirke ? k[2] / 100 : 0;
+    var ydelse = Math.max(0, Number(opts.ydelseMd) || 0) * 12;
+    var atp = Math.max(0, Number(opts.atpMd) || 0) * 12;
+    var fradrag = Math.max(0, Number(opts.fradrag) || 0);
+    var pi = ydelse;
+    var kommunalGrundlag = pos(pi - fradrag - R.personfradrag);
+    var kommuneskat = kommunePct * kommunalGrundlag, kirkeskat = kirkePct * kommunalGrundlag;
+    var bundskat = R.bundskat * pos(pi - R.personfradrag);
+    var mellemRate = Math.max(0, Math.min(R.mellemskat, R.skatteloft - kommunePct - R.bundskat));
+    var mellemskat = mellemRate * pos(pi - R.mellemGraense);
+    var topskat = R.topskat * pos(pi - R.topGraense);
+    var skat = kommuneskat + kirkeskat + bundskat + mellemskat + topskat;
+    return { kommune: k[0], kommunePct: k[1], kirkePct: opts.kirke ? k[2] : 0, ydelseMd: ydelse / 12, atpMd: atp / 12,
+      skatMd: skat / 12, nettoMd: (ydelse - atp - skat) / 12, kommuneskat: kommuneskat, kirkeskat: kirkeskat,
+      bundskat: bundskat, mellemskat: mellemskat };
+  }
+
+  var api = { calc: calc, calcYdelse: calcYdelse, atpForTimer: atpForTimer, RATES: RATES, KOMMUNER: KOMMUNER, DEFAULT_KOMMUNE: DEFAULT_KOMMUNE };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   if (root) root.Lonberegner = api;  // bruges af andre værktøjer, fx timeløn-beregneren
   if (typeof document === "undefined") return;

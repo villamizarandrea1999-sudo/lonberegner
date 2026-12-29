@@ -1,13 +1,17 @@
 ---
 title: Trækprocent og månedsfradrag – derfor er din 39 eller 40 %
 description: Hvad er trækprocent og månedsfradrag? Se hvorfor din trækprocent er 39 eller 40 %, hvordan A-skatten beregnes, og hvordan du retter den.
-updated: 2026-12-28
+updated: 2026-12-29
 tool: traekprocent
 date: 2026-12-02
 category: skat
 sponsored: false
-image: 1709880945165-d2208c6ad2ec
 crumb: Trækprocent og månedsfradrag
+image: /img/traekprocent-og-maanedsfradrag.webp
+image_alt: Opslået regnskabsbog med tabeller i dæmpet lys
+image_credit: Denny Müller
+image_credit_url: https://unsplash.com/@redaquamedia
+image_source: https://unsplash.com/photos/jLjfAWwHdB8
 ---
 Din **trækprocent** og dit **månedsfradrag** står på dit skattekort og bestemmer, hvor meget skat din arbejdsgiver trækker af lønnen hver måned. Kort fortalt: Månedsfradraget er det beløb, du må tjene om måneden uden at betale A-skat, og trækprocenten er den procent, der trækkes af resten. AM-bidraget på 8 % trækkes for sig.
 
@@ -85,6 +89,8 @@ Månedsfradraget stiger med lønnen op til ca. 41.500 kr. om måneden, fordi bes
 Skriv din forventede løn, vælg kommune, og se et skøn over din trækprocent, dit månedsfradrag og dit fradrag pr. 14. dag – beregnet med samme motor som [lønberegneren](/):
 
 {{traekprocent_beregner}}
+
+Vil du regne efter i hånden, så husk **ATP-bidraget** (99 kr. om måneden ved fuld tid), som trækkes fra lønnen før AM-bidraget: Udbetalt = løn − ATP − AM-bidrag − (A-indkomst − månedsfradrag) × trækprocent. Med 40.000 kr. i København uden kirkeskat giver det ca. 26.560 kr. – det samme som lønberegneren.
 
 ## Trækprocent 2026 – alle 98 kommuner
 

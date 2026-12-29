@@ -1,12 +1,17 @@
 ---
 title: Gennemsnitsløn i Danmark 2026 – før og efter skat
 description: Gennemsnitsløn i Danmark: 53.916 kr. om måneden og medianløn 48.700 kr. før skat (2025) – ca. 34.875 kr. efter skat. Lønniveau efter sektor og job.
-updated: 2026-12-27
+updated: 2026-12-29
 date: 2026-12-02
 category: loen
 sponsored: false
 h1: Gennemsnitsløn i Danmark – før og efter skat
 crumb: Gennemsnitsløn i Danmark
+image: /img/gennemsnitsloen-danmark.webp
+image_alt: Hvide søjler i forskellig højde mod lys baggrund
+image_credit: Алекс Арцибашев
+image_credit_url: https://unsplash.com/@lxrcbsv
+image_source: https://unsplash.com/photos/vVHXeu0YNbk
 ---
 Den **gennemsnitlige løn i Danmark var 53.916 kr. om måneden i 2025**, og **medianlønnen var 48.700 kr.** Det viser Danmarks Statistiks lønstatistik, der udkom 29. september 2026. Tallene er før skat og inklusive pension og bonus.
 

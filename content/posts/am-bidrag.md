@@ -4,9 +4,14 @@ description: AM-bidrag er 8 % af din løn efter ATP og egen pension. Se regneeks
 date: 2026-11-24
 category: loen
 sponsored: false
-image: 1553877522-43269d4ea984
 h1: AM-bidrag – sådan beregnes de 8 % af din løn
 crumb: AM-bidrag
+image: /img/am-bidrag.webp
+image_alt: Stabler af mønter, der bliver højere fra venstre mod højre
+image_credit: Kamil
+image_credit_url: https://unsplash.com/@kamil916
+image_source: https://unsplash.com/photos/894I850Hyl0
+updated: 2026-12-29
 ---
 **AM-bidrag** (arbejdsmarkedsbidrag) er den første skat, der bliver trukket af din løn. Satsen er **8 %**, og den betales af din løn, efter at ATP-bidrag og din egen pensionsindbetaling er trukket fra. Med en løn på 40.000 kr. om måneden betaler du ca. **3.192 kr. i AM-bidrag** om måneden.
 

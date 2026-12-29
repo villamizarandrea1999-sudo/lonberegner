@@ -9,6 +9,12 @@ brutto: 40200
 fag: SOSU-assistent
 h1: SOSU-assistent løn 2026 – lønberegner
 crumb: SOSU-assistent
+image: /img/loenberegner-sosu-assistent.webp
+image_alt: Plejer strikker sammen med to ældre beboere ved et bord
+image_credit: Age Cymru
+image_credit_url: https://unsplash.com/@agecymru
+image_source: https://unsplash.com/photos/D394dKgOjec
+updated: 2026-12-29
 ---
 Hvad er **lønnen for en SOSU-assistent** (social- og sundhedsassistent, SSA) i 2026? Offentligt ansatte SOSU-assistenter havde en **medianløn på ca. 45.550 kr. om måneden** inkl. pension og tillæg ved fuld tid. Som nyuddannet i en kommune starter du på en **grundløn på ca. 29.580–31.100 kr.** om måneden før skat og uden pension, afhængigt af hvor i landet du arbejder.
 

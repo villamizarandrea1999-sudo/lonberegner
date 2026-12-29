@@ -6,6 +6,12 @@ category: skat
 sponsored: false
 h1: Hvor meget betaler man i skat i Danmark?
 crumb: Hvor meget betaler man i skat?
+image: /img/hvor-meget-betaler-man-i-skat.webp
+image_alt: To personer udfylder og underskriver papirer ved et bord
+image_credit: Romain Dancre
+image_credit_url: https://unsplash.com/@romaindancre
+image_source: https://unsplash.com/photos/doplSDELX7E
+updated: 2026-12-29
 ---
 **Hvor meget betaler man i skat?** Med en gennemsnitsløn på 53.916 kr. om måneden betaler du i 2026 **ca. 18.940 kr. i skat om måneden – ca. 35 % af lønnen** inklusive AM-bidrag (København, uden kirkeskat og pension). Med en løn på 30.000 kr. er det ca. 32 %, og med 80.000 kr. ca. 40 %.
 

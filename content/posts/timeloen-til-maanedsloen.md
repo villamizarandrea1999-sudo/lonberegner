@@ -4,10 +4,15 @@ description: Omregn timeløn til månedsløn – og omvendt. Ved 37 timer om uge
 date: 2026-12-06
 category: loen
 sponsored: false
-image: 1533749047139-189de3cf06d3
 tool: timeloen
 h1: Timeløn til månedsløn
 crumb: Timeløn til månedsløn
+image: /img/timeloen-til-maanedsloen.webp
+image_alt: Vægur på en blå væg i skrå sollys
+image_credit: Renel Wackett
+image_credit_url: https://unsplash.com/@renelwackett
+image_source: https://unsplash.com/photos/_BK4gpog-G4
+updated: 2026-12-29
 ---
 Vil du regne **timeløn til månedsløn**, ganger du timelønnen med dine timer pr. uge, med 52 uger og dividerer med 12 måneder. Arbejder du fuld tid (37 timer om ugen), svarer det til at gange timelønnen med **160,33 timer**. En timeløn på 200 kr. giver altså ca. **32.067 kr. om måneden** før skat – og ca. 21.609 kr. udbetalt i København uden kirkeskat og pension.
 

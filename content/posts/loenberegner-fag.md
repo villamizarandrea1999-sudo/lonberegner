@@ -5,9 +5,13 @@ date: 2026-12-06
 updated: 2026-12-29
 category: loen
 sponsored: false
-image: 1516841273335-e39b37888115
 h1: Lønberegner for dit fag
 crumb: Fag
+image: /img/loenberegner-fag.webp
+image_alt: Mange mennesker på vej gennem en stor hal, sort-hvid set oppefra
+image_credit: rawkkim
+image_credit_url: https://unsplash.com/@rawkkim
+image_source: https://unsplash.com/photos/JO67qnr5KpU
 ---
 Hvad tjener man i dit fag – og hvad giver det efter skat? Her finder du en **oversigt over medianlønnen i 22 fag** – fra butiksansatte til advokater – og hvad den giver udbetalt. Vælg dit fag herunder. Hver side har **lønberegneren udfyldt med en typisk løn** for faget, en tabel over lønnen før og efter skat og et link til fagforeningens egen lønberegner.
 
@@ -46,7 +50,7 @@ Tabellen viser medianlønnen i 22 fag og hvad den ca. giver udbetalt. Halvdelen 
 
 *¹ Offentligt ansatte (Danmarks Statistik, [tabel LONSOFFR](https://www.statistikbanken.dk/LONSOFFR), offentlig forvaltning og service). ² Alle sektorer, opgjort efter arbejdsfunktion (Danmarks Statistik, [tabel LONS20](https://www.statistikbanken.dk/LONS20); fx "Elektrikerarbejde", "Softwareudvikling", "Almindeligt kontorarbejde"). Alle tal er for 2025, fuld tid, median af den standardberegnede timefortjeneste × 160,33 timer. Uden pension = minus fagets gennemsnitlige pensionsandel. Udbetalt er beregnet med [lønberegneren](/): satserne for 2026, København (23,39 %), ingen kirkeskat, fuldt ATP og ingen andre fradrag.*
 
-Pædagogmedhjælpere og pædagogiske assistenter er ikke med i tabellen, fordi vi ikke har Danmarks Statistiks medianløn for dem. Til gengæld har de egne sider med overenskomstlønnen pr. 1. oktober 2026: [pædagogmedhjælper løn](/loenberegner-paedagogmedhjaelper/) (grundløn ca. 25.575–26.885 kr.) og [pædagogisk assistent løn](/loenberegner-paedagogisk-assistent/) (grundløn ca. 28.230–29.798 kr.).
+Pædagogmedhjælpere og pædagogiske assistenter er ikke med i tabellen, fordi vi ikke har Danmarks Statistiks medianløn for dem. Til gengæld har de egne sider med overenskomstlønnen pr. 1. oktober 2026: [pædagogmedhjælper løn](/loenberegner-paedagogmedhjaelper/) (grundløn ca. 25.575–26.885 kr.) og [pædagogisk assistent løn](/loenberegner-paedagogisk-assistent/) (grundløn ca. 28.230–29.798 kr.). Det samme gælder [sundhedsplejersker](/loenberegner-sundhedsplejerske/), som har en grundløn på ca. 32.866–34.172 kr. som nyuddannede i en kommune (Dansk Sygeplejeråd, pr. 1. oktober 2026), og [handicaphjælpere](/loenberegner-handicaphjaelper/) i BPA-ordninger, der har en grundløn på ca. 25.122–26.432 kr. ved fuld tid som ufaglærte (Dansk Erhverv og FOA, pr. 1. oktober 2026).
 
 <!-- TODO: egne fagsider for lærer, elektriker, tømrer, softwareudvikler m.fl. (SERP-tjek først) -->
 
@@ -64,6 +68,7 @@ Fagforeningernes lønberegnere viser løn **før skat** ud fra overenskomst, lø
 - [Timeløn til månedsløn](/timeloen-til-maanedsloen/) – omregn begge veje
 - [Nettoløn – brutto til netto](/brutto-netto-loen/) – tabel over løn før og efter skat
 - [Gennemsnitsløn i Danmark](/gennemsnitsloen-danmark/) – hvad tjener danskerne?
+- [Dagpenge efter skat](/dagpenge-efter-skat/) – hvad du får udbetalt, hvis du bliver ledig
 
 ## Ofte stillede spørgsmål om løn i forskellige fag
 

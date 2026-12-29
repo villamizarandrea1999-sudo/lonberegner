@@ -4,8 +4,13 @@ description: ATP-bidrag 2026 for månedslønnede: 99 kr. for dig og 198 kr. for 
 date: 2026-11-23
 category: pension
 sponsored: false
-image: 1633158829875-e5316a358c6f
 crumb: ATP-bidrag 2026
+image: /img/atp-bidrag-2026.webp
+image_alt: Ældre par sidder på en bænk og ser ud over vandet, set bagfra
+image_credit: Matt Bennett
+image_credit_url: https://unsplash.com/@mbennettphoto
+image_source: https://unsplash.com/photos/78hTqvjYMS4
+updated: 2026-12-29
 ---
 Er du månedslønnet og arbejder fuldtid, er dit **ATP-bidrag i 2026 297 kr. om måneden**. Du betaler selv **99 kr.**, og din arbejdsgiver betaler **198 kr.** Arbejder du færre timer, bliver bidraget mindre – og under 39 timer om måneden betales der ikke ATP.
 

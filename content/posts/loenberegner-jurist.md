@@ -9,6 +9,12 @@ brutto: 34158
 fag: Jurist
 h1: Jurist løn 2026 – lønberegner
 crumb: Jurist
+image: /img/loenberegner-jurist.webp
+image_alt: Række af ens indbundne lovsamlinger på en mørk hylde
+image_credit: Nasser Eledroos
+image_credit_url: https://unsplash.com/@nasser_
+image_source: https://unsplash.com/photos/20fmGtxKs_I
+updated: 2026-12-29
 ---
 Hvad er **lønnen for en jurist** i 2026? Som **nyuddannet jurist i staten** – fx anklagerfuldmægtig i anklagemyndigheden – starter du på ca. **34.160 kr. om måneden** før skat plus 18,07 % i pension (ca. 40.110 kr. inkl. pension). Advokater i alle sektorer havde en **medianløn på ca. 78.540 kr.** om måneden inkl. pension i 2025.
 

@@ -152,8 +152,13 @@ def candidates(bruttos, kommuner, timer):
     return out
 
 
+YDELSE_PAGES = {"/dagpenge-efter-skat/"}
+
+
 def check_tables():
     for path, s in PAGES.items():
+        if path in YDELSE_PAGES:
+            continue  # dagpenge beskattes uden AM-bidrag/beskæftigelsesfradrag – testes i tests/calc.test.js
         body = main_html(s)
         for ti, tm in enumerate(re.finditer(r"<table.*?</table>", body, re.S)):
             t = tm.group(0)

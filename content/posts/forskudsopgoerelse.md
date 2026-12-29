@@ -1,11 +1,16 @@
 ---
 title: Skat forskudsopgørelse 2027 – sådan tjekker og retter du den
 description: Skat forskudsopgørelse 2027: åben fra 24. november 2026. Se hvad du skal tjekke i januar, fristerne og hvordan du retter løn og fradrag.
-updated: 2026-12-28
+updated: 2026-12-29
 date: 2026-12-02
 category: guider
 sponsored: false
 crumb: Forskudsopgørelse
+image: /img/forskudsopgoerelse.webp
+image_alt: Hånd skriver på en bærbar computer ved siden af en notesbog og en blyant
+image_credit: Kelly Sikkema
+image_credit_url: https://unsplash.com/@kellysikkema
+image_source: https://unsplash.com/photos/kA50vHmCxbk
 ---
 Din **forskudsopgørelse** er Skattestyrelsens budget over din forventede indkomst og skat for et år. Ud fra den beregnes din trækprocent og dit månedsfradrag – og dermed hvor meget skat der trækkes af din løn. Forskudsopgørelsen for **2027** kan tjekkes og rettes i TastSelv **fra 24. november 2026**.
 

@@ -1,13 +1,17 @@
 ---
 title: Penge tilbage i skat 2026 – hvornår udbetales det i 2027?
 description: Penge tilbage i skat for 2026: årsopgørelsen kommer i marts 2027, og overskydende skat udbetales fra april 2027. Se tidsplan og frister.
-updated: 2026-12-28
+updated: 2026-12-29
 date: 2026-12-02
 category: skat
 sponsored: false
-image: 1625225233840-695456021cde
 h1: Penge tilbage i skat 2026 – hvornår udbetales det?
 crumb: Udbetaling af skat
+image: /img/udbetaling-af-skat.webp
+image_alt: Brun rudekuvert og kuglepen på et lyst bord
+image_credit: Markus Spiske
+image_credit_url: https://unsplash.com/@markusspiske
+image_source: https://unsplash.com/photos/GQXtl7L4Ldc
 ---
 <div class="answer-box" markdown="1">
 <p class="box-title">Hvornår kommer årsopgørelsen 2026?</p>

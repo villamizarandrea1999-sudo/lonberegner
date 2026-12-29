@@ -30,6 +30,8 @@
     { n: "Softwareudvikler (IT)", m: 58705, mi: 66853, s: DST + ", alle sektorer" },
     { n: "SOSU-assistent", m: 40245, mi: 45553, u: "/loenberegner-sosu-assistent/", s: DST + ", offentligt ansatte" },
     { n: "SOSU-hjælper", m: 35416, mi: 39589, u: "/loenberegner-sosu-hjaelper/", s: DST + ", offentligt ansatte" },
+    { n: "Handicaphjælper (BPA)", r: [25122, 30189], u: "/loenberegner-handicaphjaelper/", s: "Dansk Erhverv og FOA, BPA Løn Beregner pr. 1.10.2026 (grundløn fra ufaglært, område 0, til SOSU-assistent, område 4, fuld tid)" },
+    { n: "Sundhedsplejerske", r: [32866, 40003], u: "/loenberegner-sundhedsplejerske/", s: "Dansk Sygeplejeråd og Sundhedskartellet, satser pr. 1.10.2026 (grundløn fra start til efter 10 år, kommune)" },
     { n: "Sygeplejerske", m: 43979, mi: 50170, q1: 39796, q3: 49409, u: "/loenberegner-sygeplejerske/", s: DST + ", offentligt ansatte" },
     { n: "Tømrer", m: 40385, mi: 45643, s: DST + ", alle sektorer" },
     { n: "VVS-montør", m: 46319, mi: 52364, s: DST + ", alle sektorer" }

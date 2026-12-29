@@ -5,12 +5,16 @@ updated: 2026-12-29
 date: 2026-12-06
 category: loen
 sponsored: false
-image: 1761604478724-13fe879468cf
 calculator: true
 brutto: 38600
 fag: Pædagog
 h1: Pædagog løn 2026 – lønberegner
 crumb: Pædagog
+image: /img/loenberegner-paedagog.webp
+image_alt: Tomt legerum i daginstitution med små hvide borde og stole
+image_credit: Camila Mofsovich
+image_credit_url: https://unsplash.com/@camila_mof
+image_source: https://unsplash.com/photos/7Lbw1Dxwj3Y
 ---
 Hvad er **lønnen for en pædagog** i 2026? Offentligt ansatte pædagoger havde en **medianløn på ca. 44.860 kr. om måneden** inkl. pension, og som **nyuddannet pædagog** i en kommunal daginstitution starter du på en grundløn på ca. **32.510–33.930 kr.** om måneden før skat og uden pension, afhængigt af hvor i landet du arbejder.
 

@@ -4,8 +4,13 @@ description: Mellemskat og topskat 2026: grænserne på 641.200, 777.900 og 2.59
 date: 2026-11-26
 category: skat
 sponsored: false
-image: 1631511258193-252ab3da6b8b
 crumb: Mellemskat og topskat 2026
+image: /img/mellemskat-topskat-2026.webp
+image_alt: Stabler af kobber- og guldfarvede mønter på hvid baggrund
+image_credit: Ibrahim Rifath
+image_credit_url: https://unsplash.com/@ripey__
+image_source: https://unsplash.com/photos/OApHds2yEGQ
+updated: 2026-12-29
 ---
 Fra 2026 har Danmark fået et nyt system med **mellemskat, topskat og toptopskat**. I stedet for én topskat er der nu tre trin oven på bundskatten. Kort fortalt: Du betaler **7,5 % i mellemskat** af din personlige indkomst over **641.200 kr.**, yderligere **7,5 % i topskat** over **777.900 kr.** og **5 % i toptopskat** over **2.592.700 kr.** om året.
 

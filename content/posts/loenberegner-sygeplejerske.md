@@ -2,15 +2,19 @@
 title: Sygeplejerske løn 2026 – hvad tjener en sygeplejerske?
 description: Sygeplejerske løn 2026: medianløn ca. 50.170 kr. inkl. pension, startløn som nyuddannet, løntrin i kommune og region og løn efter skat.
 date: 2026-12-06
-updated: 2026-12-27
+updated: 2026-12-29
 category: loen
 sponsored: false
-image: 1758575514475-2a84975db58e
 calculator: true
 brutto: 44000
 fag: Sygeplejerske
 h1: Sygeplejerske løn 2026 – lønberegner
 crumb: Sygeplejerske
+image: /img/loenberegner-sygeplejerske.webp
+image_alt: Sygeplejerske i blåt arbejdstøj skubber en kuvøse ned ad en lys hospitalsgang
+image_credit: Hush Naidoo Jade Photography
+image_credit_url: https://unsplash.com/@hush52
+image_source: https://unsplash.com/photos/ZCO_5Y29s8k
 ---
 Hvad er **lønnen for en sygeplejerske** i 2026? Offentligt ansatte sygeplejersker havde en **medianløn på ca. 50.170 kr. om måneden** inkl. pension, og som **nyuddannet** starter du på ca. **29.760–32.570 kr.** om måneden før skat og uden pension, afhængigt af om du er ansat i en region eller en kommune, og hvor i landet du arbejder.
 
@@ -100,7 +104,7 @@ Arbejder du fx på intensiv, operation, anæstesi eller i psykiatrien, afhænger
 
 *Kilde: Dansk Sygeplejeråd, lønvejledning og løntabeller pr. 1. oktober 2026. Intervallerne går fra laveste til højeste område (specialuddannede) og fra laveste til højeste lederløntrin (ledere). Pension: 14 % (region) og 15 % (kommune) for specialuddannede; 16,8 % eller 22 % for ledere i regionerne og 18,51 % for ledere i kommunerne.*
 
-Overenskomsten har ikke særskilte løntabeller for de enkelte specialer – det er specialuddannelsen og din stilling, der afgør lønnen, plus de tillæg, der aftales lokalt.
+Overenskomsten har ikke særskilte løntabeller for de enkelte specialer – det er specialuddannelsen og din stilling, der afgør lønnen, plus de tillæg, der aftales lokalt. **Sundhedsplejersker** i kommunerne følger lønforløbet for specialuddannede – se [sundhedsplejerske løn](/loenberegner-sundhedsplejerske/).
 
 ## Sygeplejerske løn i det private vs. det offentlige
 
@@ -176,5 +180,6 @@ En nyuddannet sygeplejerske på et hospital i hovedstadsområdet (30.795 kr. ude
 ## Se også
 
 - [Lønberegner for dit fag](/loenberegner-fag/) – alle fagsider
+- [Sundhedsplejerske løn 2026](/loenberegner-sundhedsplejerske/) – startløn og løntrin i kommunen
 - [Lønberegner for læger](/loenberegner-laege/) · [ergoterapeuter](/loenberegner-ergoterapeut/) · [fysioterapeuter](/loenberegner-fysioterapeut/) · [pædagoger](/loenberegner-paedagog/)
 - [Gennemsnitsløn i Danmark](/gennemsnitsloen-danmark/) · [Nettoløn – brutto til netto](/brutto-netto-loen/)

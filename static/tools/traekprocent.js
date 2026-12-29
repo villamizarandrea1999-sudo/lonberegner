@@ -6,6 +6,17 @@
  */
 (function () {
   "use strict";
+  // Skøn ud fra et calc()-resultat (pr. måned). Lønsedlen: brutto − ATP − AM-bidrag − (A-indkomst − fradrag) × trækprocent
+  // = udbetalt, så ATP skal med, hvis man regner efter i hånden.
+  function estimate(r, RATES) {
+    var tp = r.kommunePct + r.kirkePct + RATES.bundskat * 100;
+    var aIndkomst = r.personligIndkomst / 12;               // A-indkomst pr. md. (efter ATP og AM-bidrag)
+    var mf = r.skat > 0 ? Math.max(0, aIndkomst - (r.skat / 12) / (tp / 100)) : aIndkomst;
+    return { traekprocent: tp, maanedsfradrag: mf, aIndkomst: aIndkomst, atp: r.atp / 12, am: r.am / 12,
+      aSkat: r.skat / 12, udbetalt: r.nettoMd };
+  }
+  if (typeof module !== "undefined" && module.exports) module.exports = { estimate: estimate };
+  if (typeof document === "undefined") return;
   function init() {
     var L = window.Lonberegner;
     var $ = function (id) { return document.getElementById(id); };
@@ -23,15 +34,15 @@
     function render() {
       var r = L.calc({ brutto: num($("tp-lon").value), periode: $("tp-periode").value, kommune: sel.value,
         kirke: $("tp-kirke").checked, fradrag: num($("tp-fradrag").value), pension: 0 });
-      var tp = r.kommunePct + r.kirkePct + L.RATES.bundskat * 100;
-      var aIndkomst = r.personligIndkomst / 12;               // A-indkomst pr. md. (efter ATP og AM-bidrag)
-      var mf = r.skat > 0 ? Math.max(0, aIndkomst - (r.skat / 12) / (tp / 100)) : aIndkomst;
+      var e = estimate(r, L.RATES), tp = e.traekprocent, mf = e.maanedsfradrag;
       $("tp-pct").textContent = pct(tp);
       $("tp-list").innerHTML =
         "<div><dt>Månedsfradrag ca.</dt><dd>" + kr(mf) + "</dd></div>" +
         "<div><dt>Fradrag pr. 14. dag ca.</dt><dd>" + kr(mf * 12 / 26) + "</dd></div>" +
         "<div><dt>Årsfradrag ca.</dt><dd>" + kr(mf * 12) + "</dd></div>" +
-        "<div><dt>A-skat pr. måned ca.</dt><dd>" + kr(r.skat / 12) + "</dd></div>" +
+        "<div><dt>ATP-bidrag pr. måned</dt><dd>" + kr(e.atp) + "</dd></div>" +
+        "<div><dt>AM-bidrag pr. måned ca.</dt><dd>" + kr(e.am) + "</dd></div>" +
+        "<div><dt>A-skat pr. måned ca.</dt><dd>" + kr(e.aSkat) + "</dd></div>" +
         "<div><dt>Udbetalt pr. måned ca.</dt><dd>" + kr(r.nettoMd) + "</dd></div>";
       $("tp-sub").textContent = r.mellemskat > 0
         ? "Du betaler mellemskat – Skattestyrelsens skattekort kan derfor se anderledes ud end skønnet."

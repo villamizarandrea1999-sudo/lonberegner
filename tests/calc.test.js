@@ -15,4 +15,28 @@ assert.strictEqual(Math.round(calc({ brutto: 30000, timer: 30 }).fuldtidMd), 370
 assert.strictEqual(calc({ brutto: 40000 }).fuldtidMd, null);
 // Ældre parameter fuldtid:false = intet ATP
 assert.strictEqual(calc({ brutto: 40000, fuldtid: false }).atp, 0);
+// Trækprocent-beregneren: udbetalt regnet "som på lønsedlen" (brutto − ATP − AM-bidrag − (A-indkomst − månedsfradrag)
+// × trækprocent) skal give samme udbetaling som lønberegneren (±5 kr.) – også med kirkeskat
+const { estimate } = require("../static/tools/traekprocent.js");
+const { RATES } = require("../static/tools/lonberegner.js");
+for (const b of [30000, 40000, 50000]) for (const kirke of [false, true]) {
+  const r = calc({ brutto: b, kommune: "København", kirke, pension: 0 });
+  const e = estimate(r, RATES);
+  const loenseddel = b - e.atp - e.am - (e.aIndkomst - e.maanedsfradrag) * e.traekprocent / 100;
+  assert.ok(Math.abs(loenseddel - r.nettoMd) <= 5, `${b} ${kirke}: ${loenseddel} vs ${r.nettoMd}`);
+  assert.ok(Math.abs(e.udbetalt - r.nettoMd) < 0.01);
+}
+// Dagpenge efter skat (calcYdelse + dagpenge.js): tal på /dagpenge-efter-skat/
+{
+  const { calcYdelse } = require("../static/tools/lonberegner.js");
+  const { dagpenge } = require("../static/tools/dagpenge.js");
+  const cases = [[18000, "fuld", false, 10996], [20000, "fuld", false, 12066], [25000, "fuld", false, 14740],
+    [0, "fuld", false, 15607], [0, "fuld", true, 18292], [0, "deltid", false, 10904]];
+  for (const [lon, f, besk, forventet] of cases) {
+    const d = dagpenge(lon, f, besk);
+    const r = calcYdelse({ ydelseMd: d.dagpenge, atpMd: d.atp });
+    assert.ok(Math.abs(r.nettoMd - forventet) <= 1, `dagpenge ${lon} ${f} ${besk}: ${r.nettoMd} vs ${forventet}`);
+  }
+  assert.strictEqual(dagpenge(0, "fuld", false).dagpenge, 22041);
+}
 console.log("OK");

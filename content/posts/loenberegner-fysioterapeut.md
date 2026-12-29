@@ -1,16 +1,20 @@
 ---
 title: Fysioterapeut løn 2026 – hvad tjener en fysioterapeut?
 description: Fysioterapeut løn 2026: medianløn ca. 46.050 kr. inkl. pension, startløn ca. 29.980 kr., løntrin, timeløn, privat praksis og løn efter skat.
-updated: 2026-12-27
+updated: 2026-12-29
 date: 2026-12-06
 category: loen
 sponsored: false
-image: 1649751361457-01d3a696c7e6
 calculator: true
 brutto: 38800
 fag: Fysioterapeut
 h1: Fysioterapeut løn 2026 – lønberegner
 crumb: Fysioterapeut
+image: /img/loenberegner-fysioterapeut.webp
+image_alt: Tomt behandlingsrum med briks og store vinduer
+image_credit: Nightingale Home nurse
+image_credit_url: https://unsplash.com/@nightingaledxb
+image_source: https://unsplash.com/photos/4e017fuMeXE
 ---
 Hvad er **lønnen for en fysioterapeut** i 2026? Offentligt ansatte fysioterapeuter havde en **medianløn på ca. 46.050 kr. om måneden** inkl. pension, og som **nyuddannet** i en kommune starter du på ca. **29.980–31.480 kr.** om måneden før skat og uden pension, afhængigt af hvor i landet du arbejder.
 

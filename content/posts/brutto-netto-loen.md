@@ -2,13 +2,17 @@
 title: Nettoløn 2026 – fra brutto til netto (beregner)
 description: Nettoløn 2026: beregn din løn fra brutto til netto efter AM-bidrag, skat, pension og ATP – med tabel over bruttoløn og nettoløn fra 20.000–80.000 kr.
 date: 2026-12-02
-updated: 2026-12-27
+updated: 2026-12-29
 category: loen
 sponsored: false
 calculator: true
-image: 1587145820266-a5951ee6f620
 h1: Nettoløn – beregn din løn fra brutto til netto
 crumb: Nettoløn
+image: /img/brutto-netto-loen.webp
+image_alt: Lommeregner oven på ark med talkolonner
+image_credit: Joachim Schnürle
+image_credit_url: https://unsplash.com/@joa70
+image_source: https://unsplash.com/photos/aPJZrW3kAuU
 ---
 **Nettoløn** er det beløb, du får udbetalt på din konto, når du går fra brutto til netto – altså når pension, ATP, AM-bidrag og skat er trukket fra. Med en bruttoløn på 40.000 kr. om måneden er nettolønnen fx ca. 26.560 kr. i København (uden kirkeskat og pension).
 

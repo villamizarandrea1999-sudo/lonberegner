@@ -2,7 +2,7 @@
 title: SOSU-hjælper løn 2026 – hvad tjener en SOSU-hjælper?
 description: SOSU-hjælper løn 2026: medianløn ca. 39.590 kr. inkl. pension, grundløn og løntrin, løn ved 30, 32 og 37 timer, aften- og nattillæg og løn efter skat.
 date: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-29
 category: loen
 sponsored: false
 calculator: true
@@ -10,6 +10,11 @@ brutto: 35400
 fag: SOSU-hjælper
 h1: SOSU-hjælper løn 2026 – lønberegner
 crumb: SOSU-hjælper
+image: /img/loenberegner-sosu-hjaelper.webp
+image_alt: Plejebolig med seng og kørestol ved vinduet, sort-hvid
+image_credit: Annabel Podevyn
+image_credit_url: https://unsplash.com/@alpn
+image_source: https://unsplash.com/photos/fUBZHfDAVmc
 ---
 Hvad er **lønnen for en SOSU-hjælper** (social- og sundhedshjælper, SSH) i 2026? Offentligt ansatte SOSU-hjælpere havde en **medianløn på ca. 39.590 kr. om måneden** inkl. pension og tillæg ved fuld tid. Som nyuddannet i en kommune starter du på en **grundløn på ca. 27.680–29.210 kr.** om måneden før skat og uden pension, afhængigt af hvor i landet du arbejder.
 
@@ -49,6 +54,19 @@ Arbejder du i ældreplejen **uden en social- og sundhedsfaglig uddannelse** (ufa
 
 Med uddannelsen tjener du altså ca. **2.560–2.780 kr. mere om måneden** fra start, og lønnen stiger automatisk efter 4, 7 og 11 år. Begge grupper får 14 % i pension – for ufaglærte dog først, når du er fyldt 21 år og har haft 3 måneders beskæftigelse i en kommune eller region.
 
+## Hjemmehjælper og hjemmepleje – løn
+
+I **hjemmeplejen** afhænger lønnen af, hvad du er ansat som. De fleste i kommunernes hjemmepleje er uddannede SOSU-hjælpere eller SOSU-assistenter og får lønnen ovenfor. Er du ansat **uden en social- og sundhedsfaglig uddannelse** – fx som vikar eller afløser i hjemmeplejen – får du løntrin 13 (se tabellen over ufaglærte). FOA's lønoversigt for kommunerne har desuden en særskilt gruppe for **hjemmehjælpere**:
+
+| Hjemmehjælper, kommune, fuld tid | Lønindplacering | Område 0 (lavest) | Område 4 (højest) | Ca. udbetalt (område 0–4) |
+|---|---|---|---|---|
+| Start | Løntrin 15 + tillæg | 26.524,66 kr. | 27.901,66 kr. | 18.150–19.009 kr. |
+| Højeste trin (efter 2 år på løntrin 24) | Løntrin 24 + tillæg | 30.625,15 kr. | 32.144,90 kr. | 20.709–21.658 kr. |
+
+*Kilde: FOA, Lønmagasin for kommunalt ansatte pr. 1. oktober 2026 ("Hjemmehjælpere": løntrinsforløb med 2-årige løntrin 15, 16, 17, 18, 20, 21, 22, 23 og 24; alle får et årligt tillæg på 5.169 kr. og efter 2 år på løntrin 24 i alt 8.069 kr. i 31.3.2000-niveau, omregnet med reguleringsfaktoren 1,662017). Månedsløn uden pension; pension 13 % (fra 21 år og 3 måneders beskæftigelse). Udbetalt er beregnet med [lønberegneren](/): satserne for 2026, København (23,39 %), ingen kirkeskat og ingen andre fradrag.*
+
+Aften-, nat- og weekendtillæggene nedenfor gælder også i hjemmeplejen, når du arbejder på et døgndækket område.
+
 ## Løn for 30, 32 og 37 timer
 
 Mange SOSU-hjælpere arbejder på deltid. Lønnen på deltid er fuldtidslønnen **delt med 37 og ganget med dit ugentlige timetal**:
@@ -63,9 +81,9 @@ Mange SOSU-hjælpere arbejder på deltid. Lønnen på deltid er fuldtidslønnen 
 
 Skriv dit eget timetal i feltet "Timer pr. uge" i beregneren øverst for at se din egen udbetaling.
 
-## Aften-, nat- og weekendtillæg
+## Aftenvagt, nat og weekend – tillæg
 
-Arbejder du på et **døgndækket område** i en kommune, fx plejecenter eller hjemmepleje med aften- og nattevagter, får du disse tillæg oveni timelønnen:
+Som SOSU-hjælper får du **36 % af timelønnen ekstra for en aftenvagt** (kl. 17–23) – med grundlønnen i område 4 ca. 65,58 kr. ekstra i timen – når du arbejder på et **døgndækket område** i en kommune, fx plejecenter eller hjemmepleje med aften- og nattevagter. Alle tillæg oveni timelønnen:
 
 | Tidspunkt | Tillæg |
 |---|---|
@@ -121,6 +139,10 @@ En nyuddannet SOSU-hjælper i en kommune starter på løntrin 19 plus tillæg: c
 
 Med grundlønnen i område 4 er lønnen på 30 timer ca. 23.683 kr. før skat, og det giver ca. 16.358 kr. udbetalt i København uden kirkeskat. Genetillæg for aften, nat og weekend kommer oveni.
 
+### Hvad tjener en hjemmehjælper?
+
+En hjemmehjælper i en kommune starter på løntrin 15 plus tillæg: ca. 26.525 kr. om måneden i område 0 og ca. 27.902 kr. i område 4 ved fuld tid, uden pension (FOA's lønoversigt pr. 1. oktober 2026). Det giver ca. 18.150–19.009 kr. udbetalt i København uden kirkeskat. Er du uddannet SOSU-hjælper i hjemmeplejen, får du SOSU-hjælperlønnen (fra ca. 27.680 kr.), og som ufaglært vikar får du løntrin 13 (fra ca. 25.122 kr.).
+
 ### Hvad er forskellen på løn som SOSU-hjælper og SOSU-assistent?
 
 En nyuddannet SOSU-hjælper starter på løntrin 19 plus tillæg (ca. 27.680–29.210 kr.), mens en SOSU-assistent starter på løntrin 24 plus tillæg (ca. 29.580–31.099 kr.) – ca. 1.890–1.900 kr. mere om måneden fra start.
@@ -128,5 +150,6 @@ En nyuddannet SOSU-hjælper starter på løntrin 19 plus tillæg (ca. 27.680–2
 ## Se også
 
 - [Lønberegner for dit fag](/loenberegner-fag/) – alle fagsider
+- [Handicaphjælper løn](/loenberegner-handicaphjaelper/) – BPA-overenskomsten
 - [SOSU-assistent løn](/loenberegner-sosu-assistent/) · [Sygeplejerske løn](/loenberegner-sygeplejerske/) · [Pædagogmedhjælper løn](/loenberegner-paedagogmedhjaelper/)
 - [Timeløn til månedsløn](/timeloen-til-maanedsloen/) · [Nettoløn – brutto til netto](/brutto-netto-loen/)

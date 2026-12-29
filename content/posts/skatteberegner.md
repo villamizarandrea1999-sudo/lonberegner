@@ -1,14 +1,18 @@
 ---
 title: Skatteberegner 2026 – beregn din skat gratis
 description: Skatteberegner 2026: beregn din skat gratis – AM-bidrag, kommuneskat, bundskat, mellemskat og topskat – og se din løn efter skat og skattekort.
-updated: 2026-12-28
+updated: 2026-12-29
 date: 2026-12-02
 category: skat
 sponsored: false
 calculator: true
-image: 1668930185267-1f3c19851b5b
 h1: Skatteberegner 2026
 crumb: Skatteberegner
+image: /img/skatteberegner.webp
+image_alt: Sort lommeregner på papir med håndskrevne udregninger
+image_credit: Aaron Lefler
+image_credit_url: https://unsplash.com/@alefler
+image_source: https://unsplash.com/photos/ySZdYkPGEbs
 ---
 **Beregn din skat for 2026 gratis** med skatteberegneren ovenfor: Skriv din bruttoløn og vælg din kommune – så ser du AM-bidrag, kommuneskat, kirkeskat, bundskat, mellemskat og topskat hver for sig, din **samlede skat** og hvor mange procent af lønnen, der går til skat. Beregneren bruger de officielle satser for 2026.
 

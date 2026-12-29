@@ -5,12 +5,16 @@ updated: 2026-12-29
 date: 2026-12-06
 category: loen
 sponsored: false
-image: 1773227055624-07b515ba87c5
 calculator: true
 brutto: 39400
 fag: Ergoterapeut
 h1: Ergoterapeut løn 2026 – lønberegner
 crumb: Ergoterapeut
+image: /img/loenberegner-ergoterapeut.webp
+image_alt: Terapeut støtter en persons arm og hånd under en øvelse, sort-hvid
+image_credit: Raspopova Marina
+image_credit_url: https://unsplash.com/@raspopovamarisha
+image_source: https://unsplash.com/photos/O29FNlHuKk8
 ---
 Hvad er **lønnen for en ergoterapeut** i 2026? Offentligt ansatte ergoterapeuter havde en **medianløn på ca. 46.800 kr. om måneden** inkl. pension, og som **nyuddannet** i en kommune starter du på ca. **29.980–31.480 kr.** om måneden før skat og uden pension, afhængigt af hvor i landet du arbejder.
 

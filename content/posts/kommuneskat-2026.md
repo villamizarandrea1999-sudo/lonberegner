@@ -4,9 +4,13 @@ description: Kommuneskat 2026 i alle 98 kommuner: fra 23,39 % i København til 2
 date: 2026-11-25
 category: skat
 sponsored: false
-image: 1513622470522-26c3c8a854bc
 crumb: Kommuneskat 2026
-updated: 2026-12-28
+updated: 2026-12-29
+image: /img/kommuneskat-2026.webp
+image_alt: Københavns Rådhus i rød mursten ved skumring
+image_credit: flickch
+image_credit_url: https://unsplash.com/@flickch
+image_source: https://unsplash.com/photos/pA5Bd5WnM8M
 ---
 **Kommuneskatten** er den største enkelte skat på din løn. I 2026 ligger den mellem **23,39 % i København** og **26,30 %** i de kommuner, der har den højeste sats. Hvor meget du betaler, afhænger altså af, hvor du bor.
 

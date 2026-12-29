@@ -302,7 +302,6 @@ def page(title, description, path, content, extra_head="", og_image=None, body_c
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://images.unsplash.com">
 <!-- Skrifttyper indlæses uden at blokere visningen -->
 <link rel="preload" as="style" href="{FONTS}">
 <link rel="stylesheet" href="{FONTS}" media="print" onload="this.media='all'">
@@ -338,12 +337,24 @@ def page(title, description, path, content, extra_head="", og_image=None, body_c
 </html>"""
 
 
+# Egne fotos i static/img/: <slug>.webp (1200×800), <slug>-sm.webp (600×400) og <slug>-og.jpg (1200×630, til og:image)
+LOCAL_IMG = {"full": ("", ".webp", 1200, 800), "sm": ("-sm", ".webp", 600, 400), "og": ("-og", ".jpg", 1200, 630)}
+
+
+def local_img(img, kind):
+    suffix, ext, w, h = LOCAL_IMG[kind]
+    return img.rsplit(".", 1)[0] + suffix + ext, w, h
+
+
 def image_url(p, w=800, h=None):
     img = p.get("image") or CAT_IMAGES.get(p["category"], "")
     if not img:
         return ""
     if img.startswith("http"):
         return img
+    if img.startswith("/img/"):
+        kind = "og" if (w, h) == (1200, 630) else "sm" if w <= 600 else "full"
+        return SITE["url"] + local_img(img, kind)[0]  # absolut til og:image og schema
     if img.startswith("/"):
         return SITE["url"] + img  # lokalt billede – absolut til og:image og schema
     size = f"&w={w}" + (f"&h={h}" if h else "")
@@ -361,8 +372,12 @@ def thumb(p, w=800, h=None, eager=False, cls="thumb"):
     cat = esc(CATEGORIES.get(p["category"], ""))
     if not url:
         return f'<div class="{cls} ph" data-cat="{cat}" aria-hidden="true"></div>'
-    lazy = "" if eager else ' loading="lazy"'
-    return f'<div class="{cls}" data-cat="{cat}"><img src="{esc(url)}" alt="{esc(p["title"])}"{lazy} onerror="{ONERROR}"></div>'
+    lazy = ' fetchpriority="high"' if eager else ' loading="lazy" decoding="async"'
+    size = ""
+    if (p.get("image") or "").startswith("/img/"):
+        size = ' width="{}" height="{}"'.format(*local_img(p["image"], "sm" if w <= 600 else "full")[1:])
+    alt = p.get("image_alt") or p["title"]
+    return f'<div class="{cls}" data-cat="{cat}"><img src="{esc(url)}" alt="{esc(alt)}"{size}{lazy} onerror="{ONERROR}"></div>'
 
 
 def meta_line(p):
@@ -370,7 +385,16 @@ def meta_line(p):
             f'<span>{esc(CATEGORIES.get(p["category"], ""))}</span></p>')
 
 
-def card(p, kind="grid"):
+def photo_credit(p):
+    """Lille kreditering under artiklens foto: "Foto: Navn / Unsplash"."""
+    if not p.get("image_credit"):
+        return ""
+    name = f'<a href="{esc(p["image_credit_url"])}" rel="noopener">{esc(p["image_credit"])}</a>' if p.get("image_credit_url") else esc(p["image_credit"])
+    src = f'<a href="{esc(p["image_source"])}" rel="noopener">Unsplash</a>' if p.get("image_source") else "Unsplash"
+    return f'<figcaption class="photo-credit">Foto: {name} / {src}</figcaption>'
+
+
+def card(p, kind="grid", eager=False):
     """kind: grid (kort i blog-gitteret), big (stort kort, højre kolonne), small (lille kort, venstre kolonne)."""
     href = f"/{p['slug']}/"
     title, desc = esc(p.get("crumb") if kind == "small" and p.get("crumb") else p["title"]), esc(p.get("description", ""))
@@ -379,7 +403,7 @@ def card(p, kind="grid"):
   {thumb(p, 160, 160, cls="thumb sq")}</a></article>"""
     # Korttitler er almindelig tekst (ikke H3): samme artikel kan stå flere steder på en side
     return f"""<article class="card card-{kind}"><a href="{href}">
-  {thumb(p, 900 if kind == "big" else 600)}
+  {thumb(p, 900 if kind == "big" else 600, eager=eager)}
   <p class="card-title">{esc(p["title"])}</p><p class="excerpt">{desc}</p>{meta_line(p)}</a></article>"""
 
 
@@ -581,6 +605,29 @@ def traekprocent_html():
 </section>"""
 
 
+def dagpenge_html():
+    """Dagpenge efter skat (indsættes med {{dagpenge_beregner}}); static/tools/dagpenge.js regner."""
+    opts = "".join(f'<option{" selected" if n == "København" else ""}>{esc(n)}</option>' for n, _, _ in KOMMUNER)
+    return f"""<section id="dagpenge" class="calc" aria-label="Beregn dagpenge efter skat">
+<form id="dp-form" class="calc-form" novalidate>
+  <div class="f f-wide"><label for="dp-lon">Din løn før skat pr. måned (før du blev ledig)</label>
+    <input id="dp-lon" inputmode="decimal" value="30.000" autocomplete="off">
+    <small>Gennemsnit af de 12 bedste måneder inden for de seneste 24 – uden pension</small></div>
+  <label class="chk f-wide"><input type="checkbox" id="dp-hoejeste"> Jeg får den højeste sats</label>
+  <div class="f"><label for="dp-forsikring">Forsikring</label><select id="dp-forsikring"><option value="fuld">Fuldtidsforsikret</option><option value="deltid">Deltidsforsikret</option></select></div>
+  <div class="f"><label for="dp-kommune">Kommune</label><select id="dp-kommune">{opts}</select></div>
+  <label class="chk f-wide"><input type="checkbox" id="dp-besk"> Med beskæftigelsestillæg (i starten af ledigheden, hvis du har ret til det)</label>
+  <label class="chk f-wide"><input type="checkbox" id="dp-kirke"> Medlem af folkekirken</label>
+</form>
+<div class="calc-result" aria-live="polite">
+  <div class="res-head"><p class="res-label">Udbetalt i dagpenge pr. måned ca.</p><p class="res-num" id="dp-netto">–</p><p class="res-sub" id="dp-sub"></p></div>
+  <dl class="tl-list" id="dp-list"></dl>
+</div>
+<noscript><p class="res-note">Slå JavaScript til i din browser for at bruge beregneren.</p></noscript>
+<p class="res-note">Skøn med satserne for 2026 for en hel måned med dagpenge. Ingen andre fradrag (fx a-kassekontingent). Din a-kasse beregner din præcise sats.</p>
+</section>"""
+
+
 def fag_cards(posts):
     """Kort til hub-siden /loenberegner-fag/: alle artikler med `fag:` i front matter."""
     items = sorted((q for q in posts if q.get("fag")), key=lambda q: q["fag"])
@@ -657,6 +704,8 @@ def build():
         widget = p.get("tool", "")  # fx "timeloen": eget værktøj øverst
         if "{{traekprocent_beregner}}" in p["html"]:
             p["html"] = p["html"].replace("<p>{{traekprocent_beregner}}</p>", traekprocent_html()).replace("{{traekprocent_beregner}}", traekprocent_html())
+        if "{{dagpenge_beregner}}" in p["html"]:
+            p["html"] = p["html"].replace("<p>{{dagpenge_beregner}}</p>", dagpenge_html()).replace("{{dagpenge_beregner}}", dagpenge_html())
         if "{{fag_kort}}" in p["html"]:
             p["html"] = p["html"].replace("<p>{{fag_kort}}</p>", fag_cards(posts)).replace("{{fag_kort}}", fag_cards(posts))
         tool_head = ""
@@ -676,7 +725,7 @@ def build():
     <p class="lead">{esc(p.get('description', ''))}</p>
     {meta}
   </header>
-  {calculator_html(p.get("brutto")) if tool else timeloen_html() if widget == "timeloen" else loentjek_html() if widget == "loentjek" else f'<figure class="post-hero">{thumb(p, 1400, 788, eager=True, cls="thumb wide")}</figure>'}
+  {calculator_html(p.get("brutto")) if tool else timeloen_html() if widget == "timeloen" else loentjek_html() if widget == "loentjek" else f'<figure class="post-hero">{thumb(p, 1400, 788, eager=True, cls="thumb wide")}{photo_credit(p)}</figure>'}
   {notice}
   {toc_html(p)}
   <div class="prose">{p['html']}</div>
@@ -693,7 +742,7 @@ def build():
 
     # ---------- Forside: avislayout med lønberegneren i midten ----------
     left = "".join(card(p, "small") for p in posts[:4])
-    right = "".join(card(p, "big") for p in posts[:2])
+    right = "".join(card(p, "big", eager=(i == 0)) for i, p in enumerate(posts[:2]))
     sections = ""
     for k, v in CATEGORIES.items():
         items = [p for p in posts if p["category"] == k]

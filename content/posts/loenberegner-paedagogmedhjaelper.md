@@ -2,7 +2,7 @@
 title: Pædagogmedhjælper løn 2026 – hvad tjener man?
 description: Pædagogmedhjælper løn 2026: grundløn ca. 25.580–26.890 kr., løntrin efter 3, 7 og 11 år, timeløn, løn med og uden uddannelse og løn efter skat.
 date: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-29
 category: loen
 sponsored: false
 calculator: true
@@ -10,6 +10,11 @@ brutto: 27000
 fag: Pædagogmedhjælper
 h1: Pædagogmedhjælper løn 2026 – lønberegner
 crumb: Pædagogmedhjælper
+image: /img/loenberegner-paedagogmedhjaelper.webp
+image_alt: Børn leger på gulvet med legetøj af træ, kun ben og hænder ses
+image_credit: Matiinu Ramadhan
+image_credit_url: https://unsplash.com/@matiinu
+image_source: https://unsplash.com/photos/Ovmog0nQGZ0
 ---
 Hvad er **lønnen for en pædagogmedhjælper** i 2026? Som pædagogmedhjælper i en kommunal daginstitution, SFO eller skole starter du på en **grundløn på ca. 25.580–26.890 kr. om måneden** før skat ved fuld tid, afhængigt af hvor i landet du arbejder. Efter 11 år er grundlønnen ca. 28.520–30.080 kr. Oveni kommer pension på 13,75 %, når du er fyldt 21 år.
 

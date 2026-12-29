@@ -1,16 +1,20 @@
 ---
 title: Lønberegner for læger 2026 – yngre læge til overlæge
 description: Lønberegner for læger 2026: yngre læger løn for hoveduddannelseslæge og reservelæge, speciallæge og overlæge, medianløn og løn efter skat.
-updated: 2026-12-27
+updated: 2026-12-29
 date: 2026-12-06
 category: loen
 sponsored: false
-image: 1622253692010-333f2da6031d
 calculator: true
 brutto: 50600
 fag: Læge
 h1: Lønberegner for læger
 crumb: Læge
+image: /img/loenberegner-laege.webp
+image_alt: Kirurger i operationsstue, sort-hvid
+image_credit: Piron Guillaume
+image_credit_url: https://unsplash.com/@gpiron
+image_source: https://unsplash.com/photos/U4FyCp3-KzY
 ---
 Med **lønberegneren for læger** ovenfor kan du se, hvad du får udbetalt efter skat. Den er udfyldt med **50.600 kr. om måneden** – omtrent medianlønnen for yngre læger i det offentlige uden pension. Skriv din egen løn, dine timer og din kommune, så får du dit eget tal med satserne for 2026 – inklusive mellemskat og topskat, hvis din løn er høj nok.
 
@@ -43,10 +47,8 @@ Som yngre læge i en region følger din grundløn overenskomsten for yngre læge
 | Reservelæge – i dag læge (trin 1) | Grundlønstrin 1 | 37.780,08 kr. | 7.314,25 kr. | 25.175 kr. |
 | Reservelæge – i dag læge (trin 1), efter 5 år i stillingen | Grundlønstrin 2 | 41.288,33 kr. | 7.993,42 kr. | 27.364 kr. |
 | Afdelingslæge (speciallægestilling uden speciallægeanerkendelse) | Speciallæge | 65.589,00 kr. | 12.698,00 kr. | 41.301 kr. |
-| Overlæge, under 3 års anciennitet | Overlæge | 73.721,33 kr. | – | – |
-| Overlæge, over 3 års anciennitet | Overlæge | 76.732,92 kr. | – | – |
 
-*Kilde: Yngre Læger, "Lønoversigt pr. 1. oktober 2026 – Regionerne" og "Forskel mellem læge (trin 1) og læge (trin 2)" (laeger.dk); stillingernes indplacering: "Overenskomst for underordnede læger 2024–2026" mellem Danske Regioner og Yngre Læger, § 4 (laeger.dk); overlæger: Overlægeforeningen, "Grundlønninger pr. 1. oktober 2026 for overenskomstansatte overlæger". Pension: 19,36 % for alle yngre læger fra 1. april 2025 (overenskomsten); overlægernes pension fremgår ikke af tabellen, så udbetalingen er ikke regnet ud. Nettoløn = løn eksklusive pension. Udbetalt er beregnet med [lønberegneren](/): satserne for 2026, fuld tid, København (23,39 %), ingen kirkeskat og ingen andre fradrag.*
+*Kilde: Yngre Læger, "Lønoversigt pr. 1. oktober 2026 – Regionerne" og "Forskel mellem læge (trin 1) og læge (trin 2)" (laeger.dk); stillingernes indplacering: "Overenskomst for underordnede læger 2024–2026" mellem Danske Regioner og Yngre Læger, § 4 (laeger.dk). Pension: 19,36 % for alle yngre læger fra 1. april 2025 (overenskomsten). Nettoløn = løn eksklusive pension. Udbetalt er beregnet med [lønberegneren](/): satserne for 2026, fuld tid, København (23,39 %), ingen kirkeskat og ingen andre fradrag.*
 
 Ifølge Yngre Læger svarer **læge (trin 1)** til det, der tidligere hed reservelæge, og **læge (trin 2)** til det, der hed 1. reservelæge. Når du starter i hoveduddannelsen, bliver du ansat som læge (trin 1), og efter 2,5 års fuldtidsansættelse i hoveduddannelsen (3 år i almen medicin) skifter stillingen til læge (trin 2).
 
@@ -59,10 +61,10 @@ Oveni grundlønnen kommer **kvalifikationstillæg** for yngre læger – fx 4.10
 | Stilling | Grundløn pr. måned (uden pension) | Pension pr. måned | Ca. udbetalt pr. måned |
 |---|---|---|---|
 | Speciallæge ansat i speciallægestilling | 65.589,00 kr. | 12.698,00 kr. | 41.301 kr. |
-| Overlæge, under 3 års anciennitet | 73.721,33 kr. | – | – |
-| Overlæge, over 3 års anciennitet | 76.732,92 kr. | – | – |
 
-*Kilde: Yngre Læger, "Lønoversigt pr. 1. oktober 2026 – Regionerne" (speciallæger), og Overlægeforeningen, "Grundlønninger pr. 1. oktober 2026 for overenskomstansatte overlæger" (laeger.dk). Overlægeforeningens tabel viser ikke pensionen, så vi har ikke regnet udbetalingen ud for overlæger.*
+*Kilde: Yngre Læger, "Lønoversigt pr. 1. oktober 2026 – Regionerne" (speciallæger, laeger.dk). Udbetalt er beregnet med [lønberegneren](/): satserne for 2026, København (23,39 %), ingen kirkeskat og ingen andre fradrag.*
+
+Overlægernes grundløn pr. 1. oktober 2026 viser vi, når vi har kunnet tjekke den i den officielle lønoversigt. Indtil da kan du se medianlønnen for special- og overlæger fra Danmarks Statistik længere nede på siden.
 
 En ny fælles overenskomst for overlæger og speciallæger i regionerne træder i kraft 1. april 2027, så tallene for de stillinger kan ændre sig.
 

@@ -154,6 +154,10 @@ Af en bruttoløn på 40.000 kr. om måneden får du ca. 26.560 kr. udbetalt uden
 
 40.000 kr. om måneden før skat ligger under medianlønnen i Danmark, som var 48.700 kr. i 2025, og gennemsnitslønnen på 53.916 kr. – men de tal er inklusive pension (Danmarks Statistik). Om det er en god løn, afhænger især af dit fag og din erfaring: Sammenlign med dit fag i [løntjekket](/loentjek/), og se hele lønstatistikken i [gennemsnitsløn i Danmark](/gennemsnitsloen-danmark/).
 
+### Hvad får jeg udbetalt i dagpenge efter skat?
+
+Med den højeste sats på 22.041 kr. om måneden (2026) får en fuldtidsforsikret ca. 15.607 kr. udbetalt efter skat og ATP i København uden kirkeskat. Dagpenge er fri for AM-bidrag, men giver heller ikke beskæftigelsesfradrag. Beregn dit eget beløb på siden om [dagpenge efter skat](/dagpenge-efter-skat/).
+
 ### Hvor præcis er lønberegneren?
 
 Beregningen er vejledende. Den bruger de officielle satser for 2026, men din præcise skat afhænger af alle dine indtægter og fradrag og står i din forskudsopgørelse på skat.dk.

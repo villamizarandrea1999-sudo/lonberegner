@@ -2,7 +2,7 @@
 title: Pædagogisk assistent løn 2026 – hvad tjener man?
 description: Pædagogisk assistent løn 2026: grundløn ca. 28.230–29.800 kr., løntrin efter 3, 6 og 8 år, timeløn, løn efter skat og forskel til pædagogmedhjælper.
 date: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-29
 category: loen
 sponsored: false
 calculator: true
@@ -10,6 +10,11 @@ brutto: 29800
 fag: Pædagogisk assistent
 h1: Pædagogisk assistent løn 2026 – lønberegner
 crumb: Pædagogisk assistent
+image: /img/loenberegner-paedagogisk-assistent.webp
+image_alt: Børnehænder tager farvekridt fra en æske
+image_credit: Tina Floersch
+image_credit_url: https://unsplash.com/@tinafloersch
+image_source: https://unsplash.com/photos/CcbnSarTldQ
 ---
 Hvad er **lønnen for en pædagogisk assistent** i 2026? Som uddannet pædagogisk assistent (PAU) i en kommunal daginstitution, SFO eller skole starter du på en **grundløn på ca. 28.230–29.800 kr. om måneden** før skat ved fuld tid, afhængigt af hvor i landet du arbejder. Efter 8 år er grundlønnen ca. 31.120–32.540 kr., og pensionen på 13,75 % kommer oveni.
 

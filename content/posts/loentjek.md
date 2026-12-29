@@ -2,23 +2,29 @@
 title: Løntjek 2026 – tjek om din løn er for lav
 description: Løntjek: vælg dit fag, skriv din løn og tjek, om du får nok i løn i forhold til medianlønnen i faget – og se din løn efter skat. Gratis og anonymt.
 date: 2026-12-27
+updated: 2026-12-29
 category: loen
 sponsored: false
 tool: loentjek
 h1: Løntjek – tjek din løn
 crumb: Løntjek
+image: /img/loentjek.webp
+image_alt: Håndtegnet kurve på papir med lineal og kuglepenne på et træbord
+image_credit: Isaac Smith
+image_credit_url: https://unsplash.com/@isaacmsmith
+image_source: https://unsplash.com/photos/AT77Q0Njnt0
 ---
 Med **løntjekket** ovenfor kan du tjekke din løn på få sekunder: Vælg dit fag, skriv din månedsløn før skat, og se, om du ligger **under, omkring eller over den typiske løn** i faget – og hvad din løn giver efter skat. Løntjekket er gratis og anonymt: Beregningen sker i din browser, og vi gemmer ikke din løn.
 
 ## Sådan tjekker du din løn
 
-1. **Vælg dit fag** på listen. Vi har tal for 24 fag – fra butiksansatte og SOSU-hjælpere til sygeplejersker, læger og advokater.
+1. **Vælg dit fag** på listen. Vi har tal for 26 fag – fra butiksansatte og SOSU-hjælpere til sygeplejersker, læger og advokater.
 2. **Skriv din månedsløn før skat** ved fuld tid og **uden pension** – det tal, der står som bruttoløn på din lønseddel, før din egen pension er trukket. Arbejder du deltid, så regn lønnen om til 37 timer først.
 3. **Vælg din kommune**, så bliver lønnen efter skat regnet med din kommuneskat.
 
-Løntjekket sammenligner din løn med **medianlønnen** i faget fra Danmarks Statistik – den løn, hvor halvdelen tjener mere og halvdelen mindre. For sygeplejersker, pædagoger, ergoterapeuter, fysioterapeuter og yngre læger viser vi også, hvor halvdelen af faget ligger (nedre og øvre kvartil). For pædagogmedhjælpere og pædagogiske assistenter sammenligner vi med overenskomstens løntrin, fordi vi ikke har en median for dem.
+Løntjekket sammenligner din løn med **medianlønnen** i faget fra Danmarks Statistik – den løn, hvor halvdelen tjener mere og halvdelen mindre. For sygeplejersker, pædagoger, ergoterapeuter, fysioterapeuter og yngre læger viser vi også, hvor halvdelen af faget ligger (nedre og øvre kvartil). For pædagogmedhjælpere, pædagogiske assistenter, sundhedsplejersker og handicaphjælpere sammenligner vi med overenskomstens løntrin, fordi vi ikke har en median for dem.
 
-*Kilde: Danmarks Statistik, lønstatistik 2025 (tabel LONSOFFR for offentligt ansatte og LONS20 for alle sektorer; median og kvartiler af den standardberegnede timefortjeneste × 160,33 timer, minus fagets gennemsnitlige pensionsandel) og FOA, Lønmagasin pr. 1. oktober 2026. Se alle tal i [lønberegner for dit fag](/loenberegner-fag/).*
+*Kilde: Danmarks Statistik, lønstatistik 2025 (tabel LONSOFFR for offentligt ansatte og LONS20 for alle sektorer; median og kvartiler af den standardberegnede timefortjeneste × 160,33 timer, minus fagets gennemsnitlige pensionsandel) og FOA, Lønmagasin pr. 1. oktober 2026, Dansk Sygeplejeråd og Sundhedskartellet (satser pr. 1. oktober 2026) samt Dansk Erhverv og FOA, BPA Løn Beregner oktober 2026. Se alle tal i [lønberegner for dit fag](/loenberegner-fag/).*
 
 ## Får jeg nok i løn?
 

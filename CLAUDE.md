@@ -41,8 +41,15 @@ long-tail searches and internal links back to `/`.
   (+ WebApplication JSON-LD), e.g. /skatteberegner/. Tool pages listed in `TOOLS` in build.py get a
   menu link right after "Lønberegner" once published.
 - Empty categories are hidden from menu, sidebar and sitemap (page exists, noindex).
-- Images: Unsplash ids; default per category in `CAT_IMAGES`. A failed image shows a neutral
-  placeholder (onerror), never a broken image.
+- Images: every article has its OWN photo (never reuse one across articles), stored locally in
+  `static/img/<slug>.webp` (1200×800), `<slug>-sm.webp` (600×400, cards) and `<slug>-og.jpg` (1200×630,
+  og:image). Front matter: `image: /img/<slug>.webp`, `image_alt` (Danish, describes the photo),
+  `image_credit` (photographer), `image_credit_url` (https://unsplash.com/@handle), `image_source`
+  (https://unsplash.com/photos/<id>) → "Foto: Navn / Unsplash" under the hero photo. Unsplash licence only
+  (no Unsplash+), no hotlinking. Style: editorial/documentary, muted, no text/logos, no recognisable
+  children's faces. Pages with `calculator: true` show the calculator instead of the hero photo (photo
+  only in cards/og:image). Old Unsplash ids still work; default per category in `CAT_IMAGES`.
+  A failed image shows a neutral placeholder (onerror), never a broken image.
 - GA4: set `SITE["ga_id"]` in build.py; while it is `G-XXXXXXX` no tag is loaded. Search Console:
   set `SITE["gsc"]`. Kontakt form: replace `DIN-FORM-ID` with the Formspree form id.
 - Privacy: the calculator sends no data; only the chosen kommune is stored in localStorage.
@@ -74,7 +81,12 @@ Official sources (verified 2 Dec 2026; the first three need a real browser – t
   (POST https://api.statbank.dk/v1/data). Pension share (PENSST/STAND) is removed before calc(). Update
   each autumn when DST publishes the new year; TODO comments mark facts still missing (nyuddannet grundløn).
 
-Run `node tests/calc.test.js` (must print OK). Current test (2026, København, no church tax, no pension, full ATP):
+Run `node tests/calc.test.js` (must print OK) and `python scripts/check_consistency.py` after the build
+(must say 0 fejl; it checks fag data across page/hub/løntjek, every udbetalt/netto table cell against calc(),
+rates and kommune rates everywhere; "TJEK" lines are for manual review). /dagpenge-efter-skat/ uses
+`calcYdelse()` (no AM-bidrag, no beskæftigelses-/jobfradrag, own ATP 1,42 kr./time not deductible) and
+static/tools/dagpenge.js – satser from STAR's yearly "Vejledning om satser … arbejdsløshedsforsikringens
+område" (VEJ 10230 for 2026); its numbers are tested in tests/calc.test.js, not by the check script. Current test (2026, København, no church tax, no pension, full ATP):
 30.000 → ca. 20.319 kr./md.; 40.000 → 26.560; 80.000 → 48.220; 100.000 → 57.346.
 ```
 node -e "const {calc}=require('./static/tools/lonberegner.js');for(const b of [30000,40000,80000,100000])console.log(b,Math.round(calc({brutto:b}).nettoMd))"
@@ -116,17 +128,32 @@ fysioterapeut (DST LONSOFFR 2025) + paedagogmedhjaelper, paedagogisk-assistent, 
 keep its data in sync with the fag pages) · IndexNow (see below) · Dec 28: trækprocent-beregner (static/tools/traekprocent.js,
 {{traekprocent_beregner}}), skattekalender on /udbetaling-af-skat/, kommune ranking #ranking on /kommuneskat-2026/
 (static HTML table – recompute with calc() in January), homepage full table 15.000–100.000 (static, ids #40000 …)
-(update /udbetaling-af-skat/ with the 2027 dates for årsopgørelse 2026 when skat.dk publishes them).
+(update /udbetaling-af-skat/ with the 2027 dates for årsopgørelse 2026 when skat.dk publishes them) ·
+Dec 29: content audit + scripts/check_consistency.py, trækprocent-beregner shows ATP/AM lines (+ test),
+own local photo for every article (27), /loenberegner-sundhedsplejerske/ (DSR/Sundhedskartellet satser
+1.10.2026), /dagpenge-efter-skat/ (tool, dagpenge + barselsdagpenge), /loenberegner-handicaphjaelper/
+(Dansk Erhverv/FOA "BPA Løn Beregner oktober 2026", update when a new version is published),
+hjemmehjælper section on SOSU-hjælper.
 
 Next, in priority order:
 1. "X kr. efter skat" pages, e.g. /loen/30000-efter-skat/ for 20.000, 23.000–28.000, 30.000, 32.000,
    35.000, 37.000, 40.000, 45.000, 50.000 – each needs unique content (real breakdown, table for several
    kommuner, with/without pension), never an empty template.
-2. /pension-efter-skat/ and /dagpenge-efter-skat/ (fill the Pension category).
+2. /pension-efter-skat/ (fill the Pension category).
 3. Salary by profession ("[Profession] løn 2026 – før og efter skat", real overenskomst/løntrin data):
-   sygeplejerske and jurist first, then sundhedsplejerske, pædagog, cand.merc/økonom, tjener.
-Later: pension/dagpenge/feriepenge calculators, "X kr. efter skat" pages, fradrag, løn for økonom/cand.merc,
-tjener, sundhedsplejerske, handicaphjælper; Danmarks Statistik medians/quartiles for pædagogmedhjælper,
+   next: cand.merc/økonom (needs DST), tjener.
+Pending verification (owner, Dec 29):
+- Overlæge grundløn pr. 1.10.2026 was REMOVED from /loenberegner-laege/ – no official source found
+  (Overlægeforeningen/Danske Regioner table). Add back only from the official table. New joint
+  overenskomst for overlæger/speciallæger from 1.4.2027.
+- "Verificar de nuevo": the Danmarks Statistik medians/quartiles already on the pages (LONSOFFR/LONS20
+  2025: fag pages, /loenberegner-fag/, /loentjek/, socialpædagog on /loenberegner-paedagog/) were fetched
+  when the API worked but could not be re-checked on Dec 29 (api.statbank.dk unreachable). Re-check them.
+- /loenberegner-oekonom/ (økonom/cand.merc/merkonom) postponed until Danmarks Statistik works (needs DISCO
+  medians). Omsorgsmedhjælper pay and a respiratorisk tillæg amount: no official source yet.
+- Læge Kilde cites "Overenskomst for underordnede læger 2024–2026"; OK26 is in force – update the reference.
+Later: pension/feriepenge calculators, "X kr. efter skat" pages, fradrag, løn for økonom/cand.merc,
+tjener; Danmarks Statistik medians/quartiles for pædagogmedhjælper,
 pædagogisk assistent, SOSU-assistent and SOSU-hjælper (API unreachable Dec 2026); /personfradrag-2026/, /b-skat-beregner/, /feriepenge-efter-skat/,
 /timeloen-beregner/.
 Skip: brand keywords (ida/jobindex/djøf lønberegner …), generic words without intent, old years, Swedish.
