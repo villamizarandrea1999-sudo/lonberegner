@@ -1,7 +1,7 @@
 ---
 title: Ergoterapeut løn 2026 – hvad tjener en ergoterapeut?
 description: Ergoterapeut løn 2026: medianløn ca. 46.800 kr. inkl. pension, startløn ca. 29.980 kr., løntrin i kommune og region, timeløn og løn efter skat.
-updated: 2026-12-27
+updated: 2026-12-29
 date: 2026-12-06
 category: loen
 sponsored: false
@@ -91,7 +91,7 @@ Tabellerne ovenfor gælder for ergoterapeuter i **kommuner og regioner**, og Dan
 | Nyuddannet, kommune, område 4 (overenskomst) | – | 31.475 kr. | 21.240 kr. |
 | 10+ år, kommune, område 4 (overenskomst) | – | 36.767 kr. | 24.542 kr. |
 | Nedre kvartil (25 % tjener mindre) | 43.560 kr. | 36.666 kr. | 24.479 kr. |
-| Median | 46.802 kr. | 39.395 kr. | 26.182 kr. |
+| Median | 46.802 kr. | 39.395 kr. | 26.183 kr. |
 | Øvre kvartil (25 % tjener mere) | 49.972 kr. | 42.063 kr. | 27.830 kr. |
 | Ledere og koordinerende funktioner (median) | 61.378 kr. | 51.388 kr. | 33.372 kr. |
 
@@ -125,7 +125,7 @@ I kommunerne er grundlønnen løntrin 4 + 3.100 kr. de første 4 år, derefter l
 
 ### Hvad får en ergoterapeut udbetalt efter skat?
 
-Med ca. 39.400 kr. om måneden uden pension får en ergoterapeut ca. 26.182 kr. udbetalt i København uden kirkeskat. Beløbet afhænger af kommune, kirkeskat, tillæg og fradrag.
+Med ca. 39.400 kr. om måneden uden pension får en ergoterapeut ca. 26.183 kr. udbetalt i København uden kirkeskat. Beløbet afhænger af kommune, kirkeskat, tillæg og fradrag.
 
 ### Hvor meget tjener en ergoterapeut i timen?
 

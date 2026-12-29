@@ -2,7 +2,7 @@
 title: Lønberegner for dit fag – se løn efter skat
 description: Løn efter skat i 22 fag: medianløn fra Danmarks Statistik og udbetaling for sygeplejersker, læger, lærere, SOSU, elektrikere, tømrere, IT m.fl.
 date: 2026-12-06
-updated: 2026-12-27
+updated: 2026-12-29
 category: loen
 sponsored: false
 image: 1516841273335-e39b37888115
@@ -28,11 +28,11 @@ Tabellen viser medianlønnen i 22 fag og hvad den ca. giver udbetalt. Halvdelen 
 | VVS-montør ² | 52.364 kr. | 46.319 kr. | 30.360 kr. |
 | [Sygeplejerske](/loenberegner-sygeplejerske/) ¹ | 50.170 kr. | 43.979 kr. | 28.969 kr. |
 | Jordemoder ¹ | 50.164 kr. | 43.458 kr. | 28.659 kr. |
-| Elektriker ² | 49.715 kr. | 43.958 kr. | 28.957 kr. |
+| Elektriker ² | 49.715 kr. | 43.958 kr. | 28.956 kr. |
 | Politi (polititjenestemænd) ¹ | 48.025 kr. | 40.457 kr. | 26.846 kr. |
 | Murer ² | 47.948 kr. | 42.518 kr. | 28.101 kr. |
-| Socialpædagog ¹ | 46.855 kr. | 40.848 kr. | 27.089 kr. |
-| [Ergoterapeut](/loenberegner-ergoterapeut/) ¹ | 46.802 kr. | 39.395 kr. | 26.182 kr. |
+| Socialpædagog ¹ | 46.855 kr. | 40.848 kr. | 27.090 kr. |
+| [Ergoterapeut](/loenberegner-ergoterapeut/) ¹ | 46.802 kr. | 39.395 kr. | 26.183 kr. |
 | [Fysioterapeut](/loenberegner-fysioterapeut/) ¹ | 46.047 kr. | 38.804 kr. | 25.814 kr. |
 | Socialrådgiver ¹ | 45.651 kr. | 39.125 kr. | 26.014 kr. |
 | Tømrer ² | 45.643 kr. | 40.385 kr. | 26.801 kr. |
@@ -41,7 +41,7 @@ Tabellen viser medianlønnen i 22 fag og hvad den ca. giver udbetalt. Halvdelen 
 | [Pædagog](/loenberegner-paedagog/) ¹ | 44.862 kr. | 38.644 kr. | 25.714 kr. |
 | Lastbilchauffør ² | 42.502 kr. | 37.573 kr. | 25.045 kr. |
 | [SOSU-hjælper](/loenberegner-sosu-hjaelper/) ¹ | 39.589 kr. | 35.416 kr. | 23.699 kr. |
-| Kok ² | 36.647 kr. | 32.989 kr. | 22.185 kr. |
+| Kok ² | 36.647 kr. | 32.989 kr. | 22.184 kr. |
 | Butiksansat (salg i butik) ² | 31.609 kr. | 28.827 kr. | 19.587 kr. |
 
 *¹ Offentligt ansatte (Danmarks Statistik, [tabel LONSOFFR](https://www.statistikbanken.dk/LONSOFFR), offentlig forvaltning og service). ² Alle sektorer, opgjort efter arbejdsfunktion (Danmarks Statistik, [tabel LONS20](https://www.statistikbanken.dk/LONS20); fx "Elektrikerarbejde", "Softwareudvikling", "Almindeligt kontorarbejde"). Alle tal er for 2025, fuld tid, median af den standardberegnede timefortjeneste × 160,33 timer. Uden pension = minus fagets gennemsnitlige pensionsandel. Udbetalt er beregnet med [lønberegneren](/): satserne for 2026, København (23,39 %), ingen kirkeskat, fuldt ATP og ingen andre fradrag.*

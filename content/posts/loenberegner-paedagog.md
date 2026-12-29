@@ -1,7 +1,7 @@
 ---
 title: Pædagog løn 2026 – hvad tjener en pædagog?
 description: Pædagog løn 2026: medianløn ca. 44.860 kr. inkl. pension, startløn som nyuddannet, løntrin og grundløn, timeløn og pædagog løn efter skat.
-updated: 2026-12-27
+updated: 2026-12-29
 date: 2026-12-06
 category: loen
 sponsored: false
@@ -65,6 +65,10 @@ En **ressourcepædagog** er efter OK26 typisk ansat som **pædagogfaglig special
 | Efter 10 års beskæftigelse | 37.620–38.493 kr. |
 
 *Kilde: Socialpædagogerne (sl.dk), "Løn til nyuddannede socialpædagoger", mindstelønninger i kommunerne pr. 1. oktober 2026 (laveste til højeste område). Pension: 14,95 % oveni.*
+
+Ifølge Danmarks Statistik var **medianlønnen for offentligt ansatte socialpædagoger 46.855 kr. om måneden inkl. pension** i 2025 – ca. 40.848 kr. uden pension, hvilket giver ca. 27.090 kr. udbetalt (2026-satser, København, ingen kirkeskat).
+
+*Kilde: Danmarks Statistik, [Statistikbanken tabel LONSOFFR](https://www.statistikbanken.dk/LONSOFFR) – socialpædagoger, offentlig forvaltning og service, 2025 (median, fuld tid, inkl. pension; uden pension = minus gruppens gennemsnitlige pensionsandel). Udbetalt er beregnet med [lønberegneren](/).*
 
 ## Timeløn for pædagoger
 
