@@ -1,8 +1,8 @@
 ---
-title: Løntjek 2026 – tjek om din løn er for lav
+title: Løntjek 2027 – tjek om din løn er for lav
 description: Løntjek: vælg dit fag, skriv din løn og tjek, om du får nok i løn i forhold til medianlønnen i faget – og se din løn efter skat. Gratis og anonymt.
 date: 2026-12-27
-updated: 2026-12-29
+updated: 2026-12-31
 category: loen
 sponsored: false
 tool: loentjek
@@ -50,7 +50,7 @@ Et løntjek er et godt udgangspunkt, når du skal forhandle løn:
 1. **Find dit niveau:** Se, om du ligger under eller over medianen – og hvor meget i kroner.
 2. **Tjek overenskomsten:** Får du mindst den grundløn og de tillæg, du har krav på?
 3. **Brug fagforeningens tal:** Fagforeningens lønstatistik viser lønnen for din stilling, anciennitet og branche mere præcist end landsgennemsnittet.
-4. **Regn på nettoeffekten:** Brug [lønberegneren](/) til at se, hvad en lønstigning giver efter skat. Med satserne for 2026 får du typisk ca. 59–62 kr. udbetalt af hver 100 kr. i lønstigning ved lønninger op til ca. 58.000 kr. om måneden (København, uden kirkeskat).
+4. **Regn på nettoeffekten:** Brug [lønberegneren](/) til at se, hvad en lønstigning giver efter skat. Med satserne for 2027 får du typisk ca. 59–62 kr. udbetalt af hver 100 kr. i lønstigning ved lønninger op til ca. 59.800 kr. om måneden (København, uden kirkeskat).
 
 ## Ofte stillede spørgsmål om løntjek
 

@@ -1,14 +1,14 @@
 ---
-title: Pædagogmedhjælper løn 2026 – hvad tjener man?
-description: Pædagogmedhjælper løn 2026: grundløn ca. 25.580–26.890 kr., løntrin efter 3, 7 og 11 år, timeløn, løn med og uden uddannelse og løn efter skat.
+title: Pædagogmedhjælper løn 2027 – hvad tjener man?
+description: Pædagogmedhjælper løn 2027: grundløn ca. 25.580–26.890 kr., løntrin efter 3, 7 og 11 år, timeløn, løn med og uden uddannelse og løn efter skat.
 date: 2026-12-27
-updated: 2026-12-29
+updated: 2026-12-31
 category: loen
 sponsored: false
 calculator: true
 brutto: 27000
 fag: Pædagogmedhjælper
-h1: Pædagogmedhjælper løn 2026 – lønberegner
+h1: Pædagogmedhjælper løn 2027 – lønberegner
 crumb: Pædagogmedhjælper
 image: /img/loenberegner-paedagogmedhjaelper.webp
 image_alt: Børn leger på gulvet med legetøj af træ, kun ben og hænder ses
@@ -16,9 +16,9 @@ image_credit: Matiinu Ramadhan
 image_credit_url: https://unsplash.com/@matiinu
 image_source: https://unsplash.com/photos/Ovmog0nQGZ0
 ---
-Hvad er **lønnen for en pædagogmedhjælper** i 2026? Som pædagogmedhjælper i en kommunal daginstitution, SFO eller skole starter du på en **grundløn på ca. 25.580–26.890 kr. om måneden** før skat ved fuld tid, afhængigt af hvor i landet du arbejder. Efter 11 år er grundlønnen ca. 28.520–30.080 kr. Oveni kommer pension på 13,75 %, når du er fyldt 21 år.
+Hvad er **lønnen for en pædagogmedhjælper** i 2027? Som pædagogmedhjælper i en kommunal daginstitution, SFO eller skole starter du på en **grundløn på ca. 25.580–26.890 kr. om måneden** før skat ved fuld tid, afhængigt af hvor i landet du arbejder. Efter 11 år er grundlønnen ca. 28.520–30.080 kr. Oveni kommer pension på 13,75 %, når du er fyldt 21 år.
 
-Med **lønberegneren** ovenfor kan du se, hvad du får udbetalt efter skat. Den er udfyldt med **27.000 kr. om måneden**. Skriv din egen løn, dine timer og din kommune, så får du dit eget tal med satserne for 2026. Herunder finder du løntrin, timeløn, løn med og uden uddannelse og løn efter skat.
+Med **lønberegneren** ovenfor kan du se, hvad du får udbetalt efter skat. Den er udfyldt med **27.000 kr. om måneden**. Skriv din egen løn, dine timer og din kommune, så får du dit eget tal med satserne for 2027. Herunder finder du løntrin, timeløn, løn med og uden uddannelse og løn efter skat.
 
 ## Hvad tjener en pædagogmedhjælper?
 
@@ -96,12 +96,12 @@ Hvad giver lønnen udbetalt? Tabellen er regnet med [lønberegneren](/) for nogl
 
 | Eksempel | Løn før skat | Ca. udbetalt pr. måned |
 |---|---|---|
-| Grundløn, område 0 | 25.575 kr. | 17.557 kr. |
-| Grundløn, område 4 | 26.885 kr. | 18.375 kr. |
-| Efter 7 år, område 4 | 28.796 kr. | 19.568 kr. |
-| Efter 11 år, område 4 | 30.085 kr. | 20.372 kr. |
+| Grundløn, område 0 | 25.575 kr. | 17.600 kr. |
+| Grundløn, område 4 | 26.885 kr. | 18.424 kr. |
+| Efter 7 år, område 4 | 28.796 kr. | 19.617 kr. |
+| Efter 11 år, område 4 | 30.085 kr. | 20.421 kr. |
 
-*Kilde: Løn fra FOA's Lønmagasin pr. 1. oktober 2026. Udbetalt er beregnet med lønberegneren: satserne for 2026, fuld tid (37 timer), kommuneskat i København (23,39 %), ingen kirkeskat, ingen egen pension og ingen andre fradrag.*
+*Kilde: Løn fra FOA's Lønmagasin pr. 1. oktober 2026. Udbetalt er beregnet med lønberegneren: satserne for 2027, fuld tid (37 timer), kommuneskat i København (23,39 %), ingen kirkeskat, ingen egen pension og ingen andre fradrag.*
 
 Med 26,30 % i kommuneskat bliver udbetalingen ca. 480–550 kr. lavere om måneden ved disse lønninger. Arbejder du på deltid, så skriv dit timetal i feltet "Timer pr. uge" i beregneren.
 
@@ -117,7 +117,7 @@ En pædagogmedhjælper i en kommune starter på en grundløn på ca. 25.575–26
 
 ### Hvad får en pædagogmedhjælper i løn efter skat?
 
-Med grundlønnen i område 4 (ca. 26.885 kr.) får en pædagogmedhjælper ca. 18.375 kr. udbetalt om måneden i København uden kirkeskat. I område 0 er det ca. 17.557 kr.
+Med grundlønnen i område 4 (ca. 26.885 kr.) får en pædagogmedhjælper ca. 18.424 kr. udbetalt om måneden i København uden kirkeskat. I område 0 er det ca. 17.600 kr.
 
 ### Hvad er timelønnen for en pædagogmedhjælper?
 

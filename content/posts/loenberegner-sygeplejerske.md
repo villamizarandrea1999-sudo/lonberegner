@@ -1,14 +1,14 @@
 ---
-title: Sygeplejerske løn 2026 – hvad tjener en sygeplejerske?
-description: Sygeplejerske løn 2026: medianløn ca. 50.170 kr. inkl. pension, startløn som nyuddannet, løntrin i kommune og region og løn efter skat.
+title: Sygeplejerske løn 2027 – hvad tjener en sygeplejerske?
+description: Sygeplejerske løn 2027: medianløn ca. 50.170 kr. inkl. pension, startløn som nyuddannet, løntrin i kommune og region og løn efter skat.
 date: 2026-12-06
-updated: 2026-12-29
+updated: 2026-12-31
 category: loen
 sponsored: false
 calculator: true
 brutto: 44000
 fag: Sygeplejerske
-h1: Sygeplejerske løn 2026 – lønberegner
+h1: Sygeplejerske løn 2027 – lønberegner
 crumb: Sygeplejerske
 image: /img/loenberegner-sygeplejerske.webp
 image_alt: Sygeplejerske i blåt arbejdstøj skubber en kuvøse ned ad en lys hospitalsgang
@@ -16,9 +16,9 @@ image_credit: Hush Naidoo Jade Photography
 image_credit_url: https://unsplash.com/@hush52
 image_source: https://unsplash.com/photos/ZCO_5Y29s8k
 ---
-Hvad er **lønnen for en sygeplejerske** i 2026? Offentligt ansatte sygeplejersker havde en **medianløn på ca. 50.170 kr. om måneden** inkl. pension, og som **nyuddannet** starter du på ca. **29.760–32.570 kr.** om måneden før skat og uden pension, afhængigt af om du er ansat i en region eller en kommune, og hvor i landet du arbejder.
+Hvad er **lønnen for en sygeplejerske** i 2027? Offentligt ansatte sygeplejersker havde en **medianløn på ca. 50.170 kr. om måneden** inkl. pension, og som **nyuddannet** starter du på ca. **29.760–32.570 kr.** om måneden før skat og uden pension, afhængigt af om du er ansat i en region eller en kommune, og hvor i landet du arbejder.
 
-Med **lønberegneren** ovenfor kan du se, hvad du får udbetalt efter skat. Den er udfyldt med **44.000 kr. om måneden**, omtrent medianlønnen uden pension. Skriv din egen løn, dine timer og din kommune, så får du dit eget tal med satserne for 2026. Herunder finder du startløn, løntrin, timeløn og løn efter skat.
+Med **lønberegneren** ovenfor kan du se, hvad du får udbetalt efter skat. Den er udfyldt med **44.000 kr. om måneden**, omtrent medianlønnen uden pension. Skriv din egen løn, dine timer og din kommune, så får du dit eget tal med satserne for 2027. Herunder finder du startløn, løntrin, timeløn og løn efter skat.
 
 ## Hvad tjener en sygeplejerske?
 
@@ -134,14 +134,14 @@ Hvad giver lønnen udbetalt? Tabellen er regnet med [lønberegneren](/) for nogl
 
 | Eksempel | Løn uden pension | Ca. udbetalt pr. måned |
 |---|---|---|
-| Nyuddannet, region, hovedstad | 30.795 kr. | 20.815 kr. |
-| Nyuddannet, kommune, hovedstad | 32.574 kr. | 21.926 kr. |
-| 10+ års erfaring, region, hovedstad | 38.757 kr. | 25.784 kr. |
-| Nedre kvartil (Danmarks Statistik) | 39.796 kr. | 26.433 kr. |
-| Median (Danmarks Statistik) | 43.979 kr. | 28.969 kr. |
-| Øvre kvartil (Danmarks Statistik) | 49.409 kr. | 32.196 kr. |
+| Nyuddannet, region, hovedstad | 30.795 kr. | 20.864 kr. |
+| Nyuddannet, kommune, hovedstad | 32.574 kr. | 21.975 kr. |
+| 10+ års erfaring, region, hovedstad | 38.757 kr. | 25.834 kr. |
+| Nedre kvartil (Danmarks Statistik) | 39.796 kr. | 26.482 kr. |
+| Median (Danmarks Statistik) | 43.979 kr. | 29.055 kr. |
+| Øvre kvartil (Danmarks Statistik) | 49.409 kr. | 32.282 kr. |
 
-*Kilde: Løn fra Dansk Sygeplejeråds løntabeller pr. 1. oktober 2026 og Danmarks Statistik (LONSOFFR 2025). Udbetalt er beregnet med lønberegneren: satserne for 2026, fuld tid (37 timer), kommuneskat i København (23,39 %), ingen kirkeskat, ingen yderligere egen pension og ingen andre fradrag.*
+*Kilde: Løn fra Dansk Sygeplejeråds løntabeller pr. 1. oktober 2026 og Danmarks Statistik (LONSOFFR 2025). Udbetalt er beregnet med lønberegneren: satserne for 2027, fuld tid (37 timer), kommuneskat i København (23,39 %), ingen kirkeskat, ingen yderligere egen pension og ingen andre fradrag.*
 
 Bor du i en kommune med højere kommuneskat, bliver udbetalingen lidt lavere – med 26,30 % i kommuneskat er den ca. 570–1.030 kr. lavere om måneden ved disse lønninger. Vælg din egen kommune i beregneren øverst.
 
@@ -175,11 +175,11 @@ Timelønnen er månedslønnen uden pension delt med 160,33 timer. For en nyuddan
 
 ### Hvad får en sygeplejerske udbetalt efter skat?
 
-En nyuddannet sygeplejerske på et hospital i hovedstadsområdet (30.795 kr. uden pension) får ca. 20.815 kr. udbetalt i København uden kirkeskat. Med medianlønnen uden pension på ca. 44.000 kr. er det ca. 28.969 kr. Skriv dine egne tal i lønberegneren.
+En nyuddannet sygeplejerske på et hospital i hovedstadsområdet (30.795 kr. uden pension) får ca. 20.864 kr. udbetalt i København uden kirkeskat. Med medianlønnen uden pension på ca. 44.000 kr. er det ca. 29.055 kr. Skriv dine egne tal i lønberegneren.
 
 ## Se også
 
 - [Lønberegner for dit fag](/loenberegner-fag/) – alle fagsider
-- [Sundhedsplejerske løn 2026](/loenberegner-sundhedsplejerske/) – startløn og løntrin i kommunen
+- [Sundhedsplejerske løn 2027](/loenberegner-sundhedsplejerske/) – startløn og løntrin i kommunen
 - [Lønberegner for læger](/loenberegner-laege/) · [ergoterapeuter](/loenberegner-ergoterapeut/) · [fysioterapeuter](/loenberegner-fysioterapeut/) · [pædagoger](/loenberegner-paedagog/)
 - [Gennemsnitsløn i Danmark](/gennemsnitsloen-danmark/) · [Nettoløn – brutto til netto](/brutto-netto-loen/)

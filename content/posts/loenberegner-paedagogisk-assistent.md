@@ -1,14 +1,14 @@
 ---
-title: Pædagogisk assistent løn 2026 – hvad tjener man?
-description: Pædagogisk assistent løn 2026: grundløn ca. 28.230–29.800 kr., løntrin efter 3, 6 og 8 år, timeløn, løn efter skat og forskel til pædagogmedhjælper.
+title: Pædagogisk assistent løn 2027 – hvad tjener man?
+description: Pædagogisk assistent løn 2027: grundløn ca. 28.230–29.800 kr., løntrin efter 3, 6 og 8 år, timeløn, løn efter skat og forskel til pædagogmedhjælper.
 date: 2026-12-27
-updated: 2026-12-29
+updated: 2026-12-31
 category: loen
 sponsored: false
 calculator: true
 brutto: 29800
 fag: Pædagogisk assistent
-h1: Pædagogisk assistent løn 2026 – lønberegner
+h1: Pædagogisk assistent løn 2027 – lønberegner
 crumb: Pædagogisk assistent
 image: /img/loenberegner-paedagogisk-assistent.webp
 image_alt: Børnehænder tager farvekridt fra en æske
@@ -16,9 +16,9 @@ image_credit: Tina Floersch
 image_credit_url: https://unsplash.com/@tinafloersch
 image_source: https://unsplash.com/photos/CcbnSarTldQ
 ---
-Hvad er **lønnen for en pædagogisk assistent** i 2026? Som uddannet pædagogisk assistent (PAU) i en kommunal daginstitution, SFO eller skole starter du på en **grundløn på ca. 28.230–29.800 kr. om måneden** før skat ved fuld tid, afhængigt af hvor i landet du arbejder. Efter 8 år er grundlønnen ca. 31.120–32.540 kr., og pensionen på 13,75 % kommer oveni.
+Hvad er **lønnen for en pædagogisk assistent** i 2027? Som uddannet pædagogisk assistent (PAU) i en kommunal daginstitution, SFO eller skole starter du på en **grundløn på ca. 28.230–29.800 kr. om måneden** før skat ved fuld tid, afhængigt af hvor i landet du arbejder. Efter 8 år er grundlønnen ca. 31.120–32.540 kr., og pensionen på 13,75 % kommer oveni.
 
-Med **lønberegneren** ovenfor kan du se, hvad du får udbetalt efter skat. Den er udfyldt med **29.800 kr. om måneden** – startlønnen i hovedstadsområdet. Skriv din egen løn, dine timer og din kommune, så får du dit eget tal med satserne for 2026.
+Med **lønberegneren** ovenfor kan du se, hvad du får udbetalt efter skat. Den er udfyldt med **29.800 kr. om måneden** – startlønnen i hovedstadsområdet. Skriv din egen løn, dine timer og din kommune, så får du dit eget tal med satserne for 2027.
 
 ## Hvad tjener en pædagogisk assistent?
 
@@ -61,12 +61,12 @@ Tabellen er regnet med [lønberegneren](/) for nogle typiske lønninger:
 
 | Eksempel | Løn før skat | Ca. udbetalt pr. måned |
 |---|---|---|
-| Grundløn, område 0 | 28.230 kr. | 19.214 kr. |
-| Grundløn, område 4 | 29.798 kr. | 20.193 kr. |
-| Efter 6 år, område 4 | 32.097 kr. | 21.628 kr. |
-| Efter 8 år, område 4 | 32.538 kr. | 21.903 kr. |
+| Grundløn, område 0 | 28.230 kr. | 19.263 kr. |
+| Grundløn, område 4 | 29.798 kr. | 20.242 kr. |
+| Efter 6 år, område 4 | 32.097 kr. | 21.677 kr. |
+| Efter 8 år, område 4 | 32.538 kr. | 21.952 kr. |
 
-*Kilde: Løn fra FOA's Lønmagasin pr. 1. oktober 2026. Udbetalt er beregnet med lønberegneren: satserne for 2026, fuld tid (37 timer), kommuneskat i København (23,39 %), ingen kirkeskat, ingen egen pension og ingen andre fradrag.*
+*Kilde: Løn fra FOA's Lønmagasin pr. 1. oktober 2026. Udbetalt er beregnet med lønberegneren: satserne for 2027, fuld tid (37 timer), kommuneskat i København (23,39 %), ingen kirkeskat, ingen egen pension og ingen andre fradrag.*
 
 Med 26,30 % i kommuneskat bliver udbetalingen ca. 550–610 kr. lavere om måneden ved disse lønninger.
 
@@ -76,12 +76,12 @@ Lønnen i tabellerne er for **37 timer om ugen** (fuld tid). Arbejder du på del
 
 | Timer pr. uge | Grundløn, område 0 | Grundløn, område 4 | Efter 8 år, område 4 | Udbetalt (grundløn, område 4) |
 |---|---|---|---|---|
-| 37 timer (fuld tid) | 28.230 kr. | 29.798 kr. | 32.538 kr. | ca. 20.193 kr. |
-| 32 timer | 24.415 kr. | 25.771 kr. | 28.141 kr. | ca. 17.679 kr. |
-| 30 timer | 22.889 kr. | 24.160 kr. | 26.382 kr. | ca. 16.661 kr. |
-| 25 timer | 19.074 kr. | 20.134 kr. | 21.985 kr. | ca. 14.126 kr. |
+| 37 timer (fuld tid) | 28.230 kr. | 29.798 kr. | 32.538 kr. | ca. 20.242 kr. |
+| 32 timer | 24.415 kr. | 25.771 kr. | 28.141 kr. | ca. 17.724 kr. |
+| 30 timer | 22.889 kr. | 24.160 kr. | 26.382 kr. | ca. 16.702 kr. |
+| 25 timer | 19.074 kr. | 20.134 kr. | 21.985 kr. | ca. 14.168 kr. |
 
-*Kilde: FOA, Lønmagasin for kommunalt ansatte pr. 1. oktober 2026 (deltid: fuldtidsløn ÷ 37 × timetal). Løn før skat og uden pension. Udbetalt er beregnet med [lønberegneren](/): satserne for 2026, København (23,39 %), ingen kirkeskat, ATP efter timetal og ingen andre fradrag.*
+*Kilde: FOA, Lønmagasin for kommunalt ansatte pr. 1. oktober 2026 (deltid: fuldtidsløn ÷ 37 × timetal). Løn før skat og uden pension. Udbetalt er beregnet med [lønberegneren](/): satserne for 2027, København (23,39 %), ingen kirkeskat, ATP efter timetal og ingen andre fradrag.*
 
 Pensionen på 13,75 % beregnes også af deltidslønnen. Skriv dit eget timetal i feltet "Timer pr. uge" i beregneren øverst for at se din udbetaling.
 
@@ -111,7 +111,7 @@ En pædagogisk assistent i en kommunal daginstitution starter på ca. 28.230–2
 
 ### Hvad får en pædagogisk assistent udbetalt efter skat?
 
-Med startlønnen i område 4 (ca. 29.798 kr.) får en pædagogisk assistent ca. 20.193 kr. udbetalt om måneden i København uden kirkeskat. Efter 8 år er det ca. 21.903 kr.
+Med startlønnen i område 4 (ca. 29.798 kr.) får en pædagogisk assistent ca. 20.242 kr. udbetalt om måneden i København uden kirkeskat. Efter 8 år er det ca. 21.952 kr.
 
 ### Hvad er timelønnen for en pædagogisk assistent?
 

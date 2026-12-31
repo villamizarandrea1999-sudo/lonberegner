@@ -1,14 +1,14 @@
 ---
-title: Ergoterapeut løn 2026 – hvad tjener en ergoterapeut?
-description: Ergoterapeut løn 2026: medianløn ca. 46.800 kr. inkl. pension, startløn ca. 29.980 kr., løntrin i kommune og region, timeløn og løn efter skat.
-updated: 2026-12-29
+title: Ergoterapeut løn 2027 – hvad tjener en ergoterapeut?
+description: Ergoterapeut løn 2027: medianløn ca. 46.800 kr. inkl. pension, startløn ca. 29.980 kr., løntrin i kommune og region, timeløn og løn efter skat.
+updated: 2026-12-31
 date: 2026-12-06
 category: loen
 sponsored: false
 calculator: true
 brutto: 39400
 fag: Ergoterapeut
-h1: Ergoterapeut løn 2026 – lønberegner
+h1: Ergoterapeut løn 2027 – lønberegner
 crumb: Ergoterapeut
 image: /img/loenberegner-ergoterapeut.webp
 image_alt: Terapeut støtter en persons arm og hånd under en øvelse, sort-hvid
@@ -16,11 +16,13 @@ image_credit: Raspopova Marina
 image_credit_url: https://unsplash.com/@raspopovamarisha
 image_source: https://unsplash.com/photos/O29FNlHuKk8
 ---
-Hvad er **lønnen for en ergoterapeut** i 2026? Offentligt ansatte ergoterapeuter havde en **medianløn på ca. 46.800 kr. om måneden** inkl. pension, og som **nyuddannet** i en kommune starter du på ca. **29.980–31.480 kr.** om måneden før skat og uden pension, afhængigt af hvor i landet du arbejder.
+Hvad er **lønnen for en ergoterapeut** i 2027? Offentligt ansatte ergoterapeuter havde en **medianløn på ca. 46.800 kr. om måneden** inkl. pension, og som **nyuddannet** i en kommune starter du på ca. **29.980–31.480 kr.** om måneden før skat og uden pension, afhængigt af hvor i landet du arbejder.
 
-Med **lønberegneren for ergoterapeuter** ovenfor kan du se, hvad du får udbetalt efter skat. Den er udfyldt med **39.400 kr. om måneden** – omtrent medianlønnen uden pension. Skriv din egen løn, dine timer og din kommune, så får du dit eget tal med satserne for 2026. Herunder finder du startløn, løntrin, timeløn og løn efter skat.
+Med **lønberegneren for ergoterapeuter** ovenfor kan du se, hvad du får udbetalt efter skat. Den er udfyldt med **39.400 kr. om måneden** – omtrent medianlønnen uden pension. Skriv din egen løn, dine timer og din kommune, så får du dit eget tal med satserne for 2027. Herunder finder du startløn, løntrin, timeløn og løn efter skat.
 
 ## Hvad tjener en ergoterapeut?
+
+**Hvad tjener en ergoterapeut?** En offentligt ansat ergoterapeut tjener typisk ca. **46.800 kr. om måneden** inkl. pension (medianløn 2025) – ca. 39.400 kr. uden pension. Det giver ca. **26.232 kr. udbetalt** efter skat i 2027 (København, uden kirkeskat). Som nyuddannet starter du på ca. 29.980–31.480 kr.
 
 Ifølge Danmarks Statistik tjente offentligt ansatte ergoterapeuter i gennemsnit **46.883 kr. om måneden** i 2025, og **medianlønnen var ca. 46.800 kr.** Tallene er for fuld tid (37 timer om ugen) og inklusive pension og tillæg, men uden overtid.
 
@@ -91,15 +93,15 @@ Tabellerne ovenfor gælder for ergoterapeuter i **kommuner og regioner**, og Dan
 
 | Eksempel | Løn inkl. pension | Løn uden pension | Ca. udbetalt pr. måned |
 |---|---|---|---|
-| Nyuddannet, kommune, område 0 (overenskomst) | – | 29.981 kr. | 20.307 kr. |
-| Nyuddannet, kommune, område 4 (overenskomst) | – | 31.475 kr. | 21.240 kr. |
-| 10+ år, kommune, område 4 (overenskomst) | – | 36.767 kr. | 24.542 kr. |
-| Nedre kvartil (25 % tjener mindre) | 43.560 kr. | 36.666 kr. | 24.479 kr. |
-| Median | 46.802 kr. | 39.395 kr. | 26.183 kr. |
-| Øvre kvartil (25 % tjener mere) | 49.972 kr. | 42.063 kr. | 27.830 kr. |
-| Ledere og koordinerende funktioner (median) | 61.378 kr. | 51.388 kr. | 33.372 kr. |
+| Nyuddannet, kommune, område 0 (overenskomst) | – | 29.981 kr. | 20.356 kr. |
+| Nyuddannet, kommune, område 4 (overenskomst) | – | 31.475 kr. | 21.289 kr. |
+| 10+ år, kommune, område 4 (overenskomst) | – | 36.767 kr. | 24.592 kr. |
+| Nedre kvartil (25 % tjener mindre) | 43.560 kr. | 36.666 kr. | 24.529 kr. |
+| Median | 46.802 kr. | 39.395 kr. | 26.232 kr. |
+| Øvre kvartil (25 % tjener mere) | 49.972 kr. | 42.063 kr. | 27.897 kr. |
+| Ledere og koordinerende funktioner (median) | 61.378 kr. | 51.388 kr. | 33.458 kr. |
 
-*Kilde: KL, overenskomst 70.21 og Sundhedskartellets satser pr. 1. oktober 2026 (nyuddannet og 10+ år); Danmarks Statistik, LONSOFFR 2025 (kvartiler og median). Løn uden pension = Danmarks Statistiks tal minus gruppens gennemsnitlige pensionsandel (15,8 %, for ledere 16,3 %). Udbetalt er beregnet med [lønberegneren](/): satserne for 2026, fuld tid (37 timer), kommuneskat i København (23,39 %), ingen kirkeskat, ingen yderligere egen pension og ingen andre fradrag.*
+*Kilde: KL, overenskomst 70.21 og Sundhedskartellets satser pr. 1. oktober 2026 (nyuddannet og 10+ år); Danmarks Statistik, LONSOFFR 2025 (kvartiler og median). Løn uden pension = Danmarks Statistiks tal minus gruppens gennemsnitlige pensionsandel (15,8 %, for ledere 16,3 %). Udbetalt er beregnet med [lønberegneren](/): satserne for 2027, fuld tid (37 timer), kommuneskat i København (23,39 %), ingen kirkeskat, ingen yderligere egen pension og ingen andre fradrag.*
 
 Med 26,30 % i kommuneskat i stedet for Københavns 23,39 % bliver udbetalingen ca. 550–1.080 kr. lavere om måneden ved disse lønninger.
 
@@ -115,9 +117,9 @@ Ergoterapeuter er organiseret i **Ergoterapeutforeningen (ETF)**, som er med i *
 
 ## Ofte stillede spørgsmål om ergoterapeuters løn
 
-### Hvad tjener en ergoterapeut om måneden?
+### Hvad tjener en ergoterapeut?
 
-Offentligt ansatte ergoterapeuter havde i 2025 en medianløn på ca. 46.800 kr. om måneden inkl. pension ved fuld tid ifølge Danmarks Statistik. Gennemsnittet var 46.883 kr. Uden pension svarer medianen til ca. 39.395 kr.
+Offentligt ansatte ergoterapeuter havde i 2025 en medianløn på ca. 46.800 kr. om måneden inkl. pension ved fuld tid ifølge Danmarks Statistik. Gennemsnittet var 46.883 kr. Uden pension svarer medianen til ca. 39.395 kr., og efter skat får du ca. 26.232 kr. udbetalt om måneden (2027, København, uden kirkeskat).
 
 ### Hvad tjener en nyuddannet ergoterapeut?
 
@@ -129,7 +131,7 @@ I kommunerne er grundlønnen løntrin 4 + 3.100 kr. de første 4 år, derefter l
 
 ### Hvad får en ergoterapeut udbetalt efter skat?
 
-Med ca. 39.400 kr. om måneden uden pension får en ergoterapeut ca. 26.183 kr. udbetalt i København uden kirkeskat. Beløbet afhænger af kommune, kirkeskat, tillæg og fradrag.
+Med ca. 39.400 kr. om måneden uden pension får en ergoterapeut ca. 26.232 kr. udbetalt i København uden kirkeskat. Beløbet afhænger af kommune, kirkeskat, tillæg og fradrag.
 
 ### Hvor meget tjener en ergoterapeut i timen?
 

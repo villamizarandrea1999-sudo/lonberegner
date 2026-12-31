@@ -32,9 +32,11 @@
     } catch (e) { /* ignorer */ }
 
     function render() {
+      var aar = $("tp-aar") ? Number($("tp-aar").value) : L.RATES.year;
+      var R = L.satser ? L.satser(aar).R : L.RATES;
       var r = L.calc({ brutto: num($("tp-lon").value), periode: $("tp-periode").value, kommune: sel.value,
-        kirke: $("tp-kirke").checked, fradrag: num($("tp-fradrag").value), pension: 0 });
-      var e = estimate(r, L.RATES), tp = e.traekprocent, mf = e.maanedsfradrag;
+        kirke: $("tp-kirke").checked, fradrag: num($("tp-fradrag").value), pension: 0, aar: aar });
+      var e = estimate(r, R), tp = e.traekprocent, mf = e.maanedsfradrag;
       $("tp-pct").textContent = pct(tp);
       $("tp-list").innerHTML =
         "<div><dt>Månedsfradrag ca.</dt><dd>" + kr(mf) + "</dd></div>" +
@@ -46,7 +48,7 @@
         "<div><dt>Udbetalt pr. måned ca.</dt><dd>" + kr(r.nettoMd) + "</dd></div>";
       $("tp-sub").textContent = r.mellemskat > 0
         ? "Du betaler mellemskat – Skattestyrelsens skattekort kan derfor se anderledes ud end skønnet."
-        : "Kommuneskat " + pct(r.kommunePct) + (r.kirkePct ? " + kirkeskat " + pct(r.kirkePct) : "") + " + bundskat " + pct(L.RATES.bundskat * 100);
+        : "Kommuneskat " + pct(r.kommunePct) + (r.kirkePct ? " + kirkeskat " + pct(r.kirkePct) : "") + " + bundskat " + pct(R.bundskat * 100);
     }
     $("tp-form").addEventListener("input", render);
     $("tp-form").addEventListener("change", render);

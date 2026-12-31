@@ -1,7 +1,7 @@
 ---
 title: Gennemsnitsløn i Danmark 2026 – før og efter skat
-description: Gennemsnitsløn i Danmark: 53.916 kr. om måneden og medianløn 48.700 kr. før skat (2025) – ca. 34.875 kr. efter skat. Lønniveau efter sektor og job.
-updated: 2026-12-29
+description: Gennemsnitsløn i Danmark: 53.916 kr. om måneden og medianløn 48.700 kr. før skat (2025) – ca. 34.961 kr. efter skat. Lønniveau efter sektor og job.
+updated: 2026-12-31
 date: 2026-12-02
 category: loen
 sponsored: false
@@ -19,17 +19,17 @@ Herunder kan du se gennemsnitslønnen fordelt på sektor, region og jobtype, for
 
 ## Hvad er en gennemsnitlig løn i Danmark?
 
-En gennemsnitlig løn i Danmark er **53.916 kr. om måneden før skat** (2025, inkl. pension), og den typiske løn – **medianlønnen** – er **48.700 kr.**; regnet som bruttoløn uden pension svarer gennemsnitslønnen til ca. **34.875 kr. efter skat**.
+En gennemsnitlig løn i Danmark er **53.916 kr. om måneden før skat** (2025, inkl. pension), og den typiske løn – **medianlønnen** – er **48.700 kr.**; regnet som bruttoløn uden pension svarer gennemsnitslønnen til ca. **34.961 kr. efter skat**.
 
 ## Gennemsnitsløn og medianløn 2023–2025
 
-| År | Gennemsnitsløn pr. måned før skat | Medianløn pr. måned før skat | Ca. udbetalt efter skat (beregnet med 2026-satser) |
+| År | Gennemsnitsløn pr. måned før skat | Medianløn pr. måned før skat | Ca. udbetalt efter skat (beregnet med 2027-satser) |
 |---|---|---|---|
 | 2023 | 48.572 kr. | – ¹ | – |
 | 2024 | 51.675 kr. | – ¹ | – |
-| 2025 | 53.916 kr. | 48.700 kr. | 34.875 kr. (gennemsnit) · 31.775 kr. (median) |
+| 2025 | 53.916 kr. | 48.700 kr. | 34.961 kr. (gennemsnit) · 31.861 kr. (median) |
 
-*Kilde: Danmarks Statistik, Lønstruktur 2023 (NYT nr. 283, 30. september 2024, rettet 28. november 2024), Lønstruktur 2024 (NYT nr. 279, 29. september 2025) og Lønstruktur 2025 (NYT 29. september 2026). Standardberegnet månedsfortjeneste inkl. pension og bonus. ¹ Medianen for hele arbejdsmarkedet står ikke i udgivelserne for 2023 og 2024. Efter skat er kun beregnet for 2025, med [lønberegneren](/) som bruttoløn uden pension: satserne for 2026, København, ingen kirkeskat, fuldt ATP. Da tallene indeholder pension, er den faktiske udbetaling lavere – se afsnittet om løn efter skat.*
+*Kilde: Danmarks Statistik, Lønstruktur 2023 (NYT nr. 283, 30. september 2024, rettet 28. november 2024), Lønstruktur 2024 (NYT nr. 279, 29. september 2025) og Lønstruktur 2025 (NYT 29. september 2026). Standardberegnet månedsfortjeneste inkl. pension og bonus. ¹ Medianen for hele arbejdsmarkedet står ikke i udgivelserne for 2023 og 2024. Efter skat er kun beregnet for 2025, med [lønberegneren](/) som bruttoløn uden pension: satserne for 2027, København, ingen kirkeskat, fuldt ATP. Da tallene indeholder pension, er den faktiske udbetaling lavere – se afsnittet om løn efter skat.*
 
 Gennemsnitslønnen steg **11,0 % fra 2023 til 2025** – fra 48.572 kr. til 53.916 kr. om måneden. Fra 2023 til 2024 var stigningen 6,4 %, og fra 2024 til 2025 4,3 %. I 2023 tjente halvdelen af lønmodtagerne mellem 35.696 kr. og 54.964 kr. om måneden.
 
@@ -113,10 +113,10 @@ Hvad giver gennemsnitslønnen udbetalt? Tabellen er regnet med vores [lønberegn
 
 | Løn før skat (pr. måned) | Udbetalt efter skat (pr. måned) | Skat inkl. AM-bidrag |
 |---|---|---|
-| 53.916 kr. (gennemsnit) | ca. 34.875 kr. | 35,1 % |
-| 48.700 kr. (median) | ca. 31.775 kr. | 34,6 % |
-| 46.320 kr. (kommunerne) | ca. 30.360 kr. | 34,2 % |
-| 56.053 kr. (privat sektor) | ca. 36.145 kr. | 35,3 % |
+| 53.916 kr. (gennemsnit) | ca. 34.961 kr. | 35,0 % |
+| 48.700 kr. (median) | ca. 31.861 kr. | 34,4 % |
+| 46.320 kr. (kommunerne) | ca. 30.446 kr. | 34,1 % |
+| 56.053 kr. (privat sektor) | ca. 36.231 kr. | 35,2 % |
 
 Skriv din egen løn, pension og kommune i [lønberegneren](/) for at få dit præcise tal. Se også, hvordan skatten fordeler sig, i [skatteberegneren](/skatteberegner/).
 
@@ -132,7 +132,7 @@ Ifølge Danmarks Statistik var den gennemsnitlige månedsløn 53.916 kr. i 2025,
 
 ### Er 40.000 kr. en god løn?
 
-40.000 kr. om måneden ligger under både gennemsnitslønnen (53.916 kr.) og medianlønnen (48.700 kr.) i 2025. Husk dog, at Danmarks Statistiks tal indeholder pension, så sammenlign med din løn inklusive pension. Med 40.000 kr. i bruttoløn får du ca. 26.560 kr. udbetalt i København uden kirkeskat og pension.
+40.000 kr. om måneden ligger under både gennemsnitslønnen (53.916 kr.) og medianlønnen (48.700 kr.) i 2025. Husk dog, at Danmarks Statistiks tal indeholder pension, så sammenlign med din løn inklusive pension. Med 40.000 kr. i bruttoløn får du ca. 26.609 kr. udbetalt i København uden kirkeskat og pension.
 
 ### Hvad er medianlønnen i Danmark?
 
@@ -144,6 +144,6 @@ Regnet ud fra Danmarks Statistiks månedsløn og 160,33 timer om måneden svarer
 
 ### Hvad er gennemsnitslønnen i Danmark efter skat?
 
-Regnet som bruttoløn uden pension i København uden kirkeskat giver 53.916 kr. om måneden ca. 34.875 kr. udbetalt. Da tallet indeholder pension, vil den faktiske udbetaling være lavere.
+Regnet som bruttoløn uden pension i København uden kirkeskat giver 53.916 kr. om måneden ca. 34.961 kr. udbetalt. Da tallet indeholder pension, vil den faktiske udbetaling være lavere.
 
 *Kilde: Danmarks Statistik, NYT nr. 251 "Lønstruktur 2025", 29. september 2026 (statistikbanken.dk/lons20 og lons30).*

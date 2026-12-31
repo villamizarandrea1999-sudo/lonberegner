@@ -75,7 +75,8 @@
     function render() {
       var f = FAG[Number(fagSel.value) || 0];
       var lon = num($("lt-lon").value);
-      var r = L.calc({ brutto: lon, kommune: komSel.value, kirke: $("lt-kirke").checked, pension: 0 });
+      var aar = $("lt-aar") ? $("lt-aar").value : L.RATES.year;
+      var r = L.calc({ brutto: lon, kommune: komSel.value, kirke: $("lt-kirke").checked, pension: 0, aar: aar });
       var v = verdict(f, lon);
       var box = $("lt-verdict");
       box.textContent = lon > 0 ? v[1] : "Skriv din løn";
@@ -91,7 +92,7 @@
         rows += "<div><dt>Medianløn uden pension</dt><dd>" + kr(f.m) + "</dd></div>";
         if (f.q1) rows += "<div><dt>Halvdelen tjener mellem</dt><dd>" + kr(f.q1) + " – " + kr(f.q3) + "</dd></div>";
         rows += "<div><dt>Medianløn inkl. pension</dt><dd>" + kr(f.mi) + "</dd></div>";
-        rows += "<div><dt>Medianløn efter skat ca.</dt><dd>" + kr(L.calc({ brutto: f.m, kommune: komSel.value, kirke: $("lt-kirke").checked, pension: 0 }).nettoMd) + "</dd></div>";
+        rows += "<div><dt>Medianløn efter skat ca.</dt><dd>" + kr(L.calc({ brutto: f.m, kommune: komSel.value, kirke: $("lt-kirke").checked, pension: 0, aar: aar }).nettoMd) + "</dd></div>";
       }
       $("lt-list").innerHTML = rows;
       $("lt-src").innerHTML = "Kilde: " + f.s + "." + (f.u ? ' <a href="' + f.u + '">Se mere om løn som ' + f.n.replace(/ \(.*\)$/, "").toLowerCase() + " →</a>" : "");

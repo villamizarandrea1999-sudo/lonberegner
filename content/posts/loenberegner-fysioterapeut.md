@@ -1,14 +1,14 @@
 ---
-title: Fysioterapeut løn 2026 – hvad tjener en fysioterapeut?
-description: Fysioterapeut løn 2026: medianløn ca. 46.050 kr. inkl. pension, startløn ca. 29.980 kr., løntrin, timeløn, privat praksis og løn efter skat.
-updated: 2026-12-29
+title: Fysioterapeut løn 2027 – hvad tjener en fysioterapeut?
+description: Fysioterapeut løn 2027: medianløn ca. 46.050 kr. inkl. pension, startløn ca. 29.980 kr., løntrin, timeløn, privat praksis og løn efter skat.
+updated: 2026-12-31
 date: 2026-12-06
 category: loen
 sponsored: false
 calculator: true
 brutto: 38800
 fag: Fysioterapeut
-h1: Fysioterapeut løn 2026 – lønberegner
+h1: Fysioterapeut løn 2027 – lønberegner
 crumb: Fysioterapeut
 image: /img/loenberegner-fysioterapeut.webp
 image_alt: Tomt behandlingsrum med briks og store vinduer
@@ -16,9 +16,9 @@ image_credit: Nightingale Home nurse
 image_credit_url: https://unsplash.com/@nightingaledxb
 image_source: https://unsplash.com/photos/4e017fuMeXE
 ---
-Hvad er **lønnen for en fysioterapeut** i 2026? Offentligt ansatte fysioterapeuter havde en **medianløn på ca. 46.050 kr. om måneden** inkl. pension, og som **nyuddannet** i en kommune starter du på ca. **29.980–31.480 kr.** om måneden før skat og uden pension, afhængigt af hvor i landet du arbejder.
+Hvad er **lønnen for en fysioterapeut** i 2027? Offentligt ansatte fysioterapeuter havde en **medianløn på ca. 46.050 kr. om måneden** inkl. pension, og som **nyuddannet** i en kommune starter du på ca. **29.980–31.480 kr.** om måneden før skat og uden pension, afhængigt af hvor i landet du arbejder.
 
-Med **lønberegneren for fysioterapeuter** ovenfor kan du se, hvad du får udbetalt efter skat. Den er udfyldt med **38.800 kr. om måneden** – omtrent medianlønnen uden pension. Skriv din egen løn, dine timer og din kommune, så får du dit eget tal med satserne for 2026. Herunder finder du startløn, løntrin, timeløn og løn efter skat.
+Med **lønberegneren for fysioterapeuter** ovenfor kan du se, hvad du får udbetalt efter skat. Den er udfyldt med **38.800 kr. om måneden** – omtrent medianlønnen uden pension. Skriv din egen løn, dine timer og din kommune, så får du dit eget tal med satserne for 2027. Herunder finder du startløn, løntrin, timeløn og løn efter skat.
 
 ## Hvad tjener en fysioterapeut?
 
@@ -81,15 +81,15 @@ Brug de offentlige løntrin som pejlemærke, når du forhandler, og sammenlign p
 
 | Eksempel | Løn inkl. pension | Løn uden pension | Ca. udbetalt pr. måned |
 |---|---|---|---|
-| Nyuddannet, kommune, område 0 (overenskomst) | – | 29.981 kr. | 20.307 kr. |
-| Nyuddannet, kommune, område 4 (overenskomst) | – | 31.475 kr. | 21.240 kr. |
-| 10+ år, kommune, område 4 (overenskomst) | – | 36.767 kr. | 24.542 kr. |
-| Nedre kvartil (25 % tjener mindre) | 43.268 kr. | 36.462 kr. | 24.352 kr. |
-| Median | 46.047 kr. | 38.804 kr. | 25.814 kr. |
-| Øvre kvartil (25 % tjener mere) | 49.136 kr. | 41.407 kr. | 27.439 kr. |
-| Ledere og koordinerende funktioner (median) | 62.004 kr. | 51.941 kr. | 33.701 kr. |
+| Nyuddannet, kommune, område 0 (overenskomst) | – | 29.981 kr. | 20.356 kr. |
+| Nyuddannet, kommune, område 4 (overenskomst) | – | 31.475 kr. | 21.289 kr. |
+| 10+ år, kommune, område 4 (overenskomst) | – | 36.767 kr. | 24.592 kr. |
+| Nedre kvartil (25 % tjener mindre) | 43.268 kr. | 36.462 kr. | 24.401 kr. |
+| Median | 46.047 kr. | 38.804 kr. | 25.863 kr. |
+| Øvre kvartil (25 % tjener mere) | 49.136 kr. | 41.407 kr. | 27.488 kr. |
+| Ledere og koordinerende funktioner (median) | 62.004 kr. | 51.941 kr. | 33.787 kr. |
 
-*Kilde: KL, overenskomst 70.21 og Sundhedskartellets satser pr. 1. oktober 2026 (nyuddannet og 10+ år); Danmarks Statistik, LONSOFFR 2025 (kvartiler og median). Løn uden pension = Danmarks Statistiks tal minus gruppens gennemsnitlige pensionsandel (15,7 %, for ledere 16,2 %). Udbetalt er beregnet med [lønberegneren](/): satserne for 2026, fuld tid (37 timer), kommuneskat i København (23,39 %), ingen kirkeskat, ingen yderligere egen pension og ingen andre fradrag.*
+*Kilde: KL, overenskomst 70.21 og Sundhedskartellets satser pr. 1. oktober 2026 (nyuddannet og 10+ år); Danmarks Statistik, LONSOFFR 2025 (kvartiler og median). Løn uden pension = Danmarks Statistiks tal minus gruppens gennemsnitlige pensionsandel (15,7 %, for ledere 16,2 %). Udbetalt er beregnet med [lønberegneren](/): satserne for 2027, fuld tid (37 timer), kommuneskat i København (23,39 %), ingen kirkeskat, ingen yderligere egen pension og ingen andre fradrag.*
 
 Med 26,30 % i kommuneskat i stedet for Københavns 23,39 % bliver udbetalingen ca. 550–1.100 kr. lavere om måneden ved disse lønninger.
 
@@ -119,7 +119,7 @@ I kommunerne er grundlønnen løntrin 4 + 3.100 kr. de første 4 år, derefter l
 
 ### Hvad får en fysioterapeut udbetalt efter skat?
 
-Med ca. 38.800 kr. om måneden uden pension får en fysioterapeut ca. 25.814 kr. udbetalt i København uden kirkeskat. Beløbet afhænger af kommune, kirkeskat, tillæg og fradrag.
+Med ca. 38.800 kr. om måneden uden pension får en fysioterapeut ca. 25.863 kr. udbetalt i København uden kirkeskat. Beløbet afhænger af kommune, kirkeskat, tillæg og fradrag.
 
 ### Hvor meget tjener en fysioterapeut i timen?
 

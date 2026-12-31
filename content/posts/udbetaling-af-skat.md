@@ -1,7 +1,7 @@
 ---
 title: Penge tilbage i skat 2026 – hvornår udbetales det i 2027?
 description: Penge tilbage i skat for 2026: årsopgørelsen kommer i marts 2027, og overskydende skat udbetales fra april 2027. Se tidsplan og frister.
-updated: 2026-12-29
+updated: 2026-12-31
 date: 2026-12-02
 category: skat
 sponsored: false
@@ -73,6 +73,8 @@ Overskydende skat bliver altid udbetalt til din **NemKonto** – du skal ikke se
 
 Er beløbet 200 kr. eller derunder, og lykkes udbetalingen til din NemKonto ikke, bortfalder pengene efter 3 måneder. Sørg derfor for, at din NemKonto er opdateret.
 
+Overskydende skat kommer altså ikke sammen med din løn. Hvornår lønnen kommer ind på kontoen i 2027, kan du se i oversigten over [lønningsdage 2027](/loenningsdag-2027/).
+
 ## Hvorfor tager udbetalingen længere tid?
 
 Ifølge Skattestyrelsen kan udbetalingen tage længere tid, hvis:
@@ -91,7 +93,7 @@ Det står på din årsopgørelse i TastSelv, når den kommer i marts 2027. Belø
 
 Du får typisk penge tilbage, hvis du har haft flere fradrag eller en lavere indkomst, end din [forskudsopgørelse](/forskudsopgoerelse/) regnede med – eller hvis din trækprocent har været for høj. Omvendt skal du betale restskat, hvis du har tjent mere eller haft færre fradrag end forventet. Se, hvordan trækket bliver beregnet, i [trækprocent og månedsfradrag](/traekprocent-og-maanedsfradrag/).
 
-**Regneeksempel:** Du tjener 40.000 kr. om måneden, bor i København og er ikke medlem af folkekirken. Du har haft 5.000 kr. i fagforeningskontingent eller kørselsfradrag, som ikke stod i din forskudsopgørelse. Et sådant fradrag sparer dig for kommuneskat (23,39 %) – så du får ca. **1.170 kr. tilbage i skat**, når fradraget kommer med på årsopgørelsen (2026-satser, beregnet med [lønberegneren](/)). I en kommune med højere kommuneskat eller med kirkeskat er beløbet lidt højere.
+**Regneeksempel:** Du tjener 40.000 kr. om måneden, bor i København og er ikke medlem af folkekirken. Du har haft 5.000 kr. i fagforeningskontingent eller kørselsfradrag, som ikke stod i din forskudsopgørelse. Et sådant fradrag sparer dig for kommuneskat (23,39 %) – så du får ca. **1.170 kr. tilbage i skat**, når fradraget kommer med på årsopgørelsen (2027-satser, beregnet med [lønberegneren](/)). I en kommune med højere kommuneskat eller med kirkeskat er beløbet lidt højere.
 
 Vil du undgå at få penge tilbage – eller at skulle betale restskat – så tjek dit månedsfradrag og din trækprocent i [trækprocent-beregneren](/traekprocent-og-maanedsfradrag/#beregn-din-traekprocent).
 
@@ -109,6 +111,10 @@ Betaler du ikke selv, bliver restskatten op til **25.368 kr. inkl. tillæg** reg
 Den bedste måde at undgå restskat på er at holde din forskudsopgørelse opdateret i løbet af året – fx når du får ny løn, nyt job eller dagpenge.
 
 ## Ofte stillede spørgsmål om udbetaling af skat
+
+### Hvornår får jeg penge tilbage i skat i 2027?
+
+Penge tilbage i skat for 2026 bliver udbetalt til din NemKonto i april 2027, efter at årsopgørelsen er kommet i marts 2027. Skattestyrelsen har endnu ikke offentliggjort de præcise datoer. Sidste år (for indkomståret 2025) kom årsopgørelsen 23. marts 2026, og udbetalingerne begyndte 24. april 2026 – vi opdaterer svaret, når datoerne for 2027 er kendt.
 
 ### Hvornår bliver overskydende skat udbetalt?
 

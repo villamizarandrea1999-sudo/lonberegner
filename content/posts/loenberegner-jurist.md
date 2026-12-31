@@ -1,24 +1,24 @@
 ---
-title: Jurist løn 2026 – hvad tjener en jurist?
-description: Jurist løn 2026: startløn som nyuddannet jurist i staten ca. 34.160 kr. plus pension, advokaters medianløn ca. 78.540 kr. og jurist løn efter skat.
+title: Jurist løn 2027 – hvad tjener en jurist?
+description: Jurist løn 2027: startløn som nyuddannet jurist i staten ca. 34.160 kr. plus pension, advokaters medianløn ca. 78.540 kr. og jurist løn efter skat.
 date: 2026-12-27
 category: loen
 sponsored: false
 calculator: true
 brutto: 34158
 fag: Jurist
-h1: Jurist løn 2026 – lønberegner
+h1: Jurist løn 2027 – lønberegner
 crumb: Jurist
 image: /img/loenberegner-jurist.webp
 image_alt: Række af ens indbundne lovsamlinger på en mørk hylde
 image_credit: Nasser Eledroos
 image_credit_url: https://unsplash.com/@nasser_
 image_source: https://unsplash.com/photos/20fmGtxKs_I
-updated: 2026-12-29
+updated: 2026-12-31
 ---
-Hvad er **lønnen for en jurist** i 2026? Som **nyuddannet jurist i staten** – fx anklagerfuldmægtig i anklagemyndigheden – starter du på ca. **34.160 kr. om måneden** før skat plus 18,07 % i pension (ca. 40.110 kr. inkl. pension). Advokater i alle sektorer havde en **medianløn på ca. 78.540 kr.** om måneden inkl. pension i 2025.
+Hvad er **lønnen for en jurist** i 2027? Som **nyuddannet jurist i staten** – fx anklagerfuldmægtig i anklagemyndigheden – starter du på ca. **34.160 kr. om måneden** før skat plus 18,07 % i pension (ca. 40.110 kr. inkl. pension). Advokater i alle sektorer havde en **medianløn på ca. 78.540 kr.** om måneden inkl. pension i 2025.
 
-Med **lønberegneren** ovenfor kan du se, hvad du får udbetalt efter skat. Den er udfyldt med **34.158 kr. om måneden** – startlønnen for en nyuddannet anklagerfuldmægtig uden pension. Skriv din egen løn, dine timer og din kommune, så får du dit eget tal med satserne for 2026.
+Med **lønberegneren** ovenfor kan du se, hvad du får udbetalt efter skat. Den er udfyldt med **34.158 kr. om måneden** – startlønnen for en nyuddannet anklagerfuldmægtig uden pension. Skriv din egen løn, dine timer og din kommune, så får du dit eget tal med satserne for 2027.
 
 ## Hvad tjener en jurist?
 
@@ -26,10 +26,10 @@ Lønnen for jurister spænder bredt: fra startlønnen i det offentlige til advok
 
 | Jurist | Løn inkl. pension | Løn uden pension | Ca. udbetalt pr. måned |
 |---|---|---|---|
-| Nyuddannet anklagerfuldmægtig (staten, 2026) | 40.113 kr. | 34.158 kr. | 22.914 kr. |
-| Advokat, medianløn (alle sektorer, 2025) | 78.542 kr. | 69.749 kr. | 43.486 kr. |
+| Nyuddannet anklagerfuldmægtig (staten, 2026) | 40.113 kr. | 34.158 kr. | 22.963 kr. |
+| Advokat, medianløn (alle sektorer, 2025) | 78.542 kr. | 69.749 kr. | 43.689 kr. |
 
-*Kilde: Anklagemyndigheden, "Løn og ansættelsesvilkår for jurister" (lønniveau pr. 1. august 2026: basisløntrin 4 på 30.264,08 kr. og rådighedstillæg på 3.893,88 kr. om måneden; pension 18,07 % af basislønnen og 12,5 % af rådighedstillægget). Danmarks Statistik, [Statistikbanken tabel LONS20](https://www.statistikbanken.dk/LONS20) – advokatarbejde, alle sektorer, 2025 (median af den standardberegnede timefortjeneste × 160,33 timer; uden pension = minus gruppens gennemsnitlige pensionsandel). Udbetalt er beregnet med [lønberegneren](/): satserne for 2026, fuld tid, København (23,39 %), ingen kirkeskat og ingen andre fradrag.*
+*Kilde: Anklagemyndigheden, "Løn og ansættelsesvilkår for jurister" (lønniveau pr. 1. august 2026: basisløntrin 4 på 30.264,08 kr. og rådighedstillæg på 3.893,88 kr. om måneden; pension 18,07 % af basislønnen og 12,5 % af rådighedstillægget). Danmarks Statistik, [Statistikbanken tabel LONS20](https://www.statistikbanken.dk/LONS20) – advokatarbejde, alle sektorer, 2025 (median af den standardberegnede timefortjeneste × 160,33 timer; uden pension = minus gruppens gennemsnitlige pensionsandel). Udbetalt er beregnet med [lønberegneren](/): satserne for 2027, fuld tid, København (23,39 %), ingen kirkeskat og ingen andre fradrag.*
 
 Den mest detaljerede lønstatistik for jurister kommer fra **Djøf**, der hvert år laver lønstatistik for privat- og offentligt ansatte medlemmer – fordelt på stilling, anciennitet, branche og kandidatår. Statistikken er kun tilgængelig for medlemmer, når de logger ind, så vi gengiver ikke tallene her.
 
@@ -72,12 +72,12 @@ For **dommerfuldmægtige** og **erhvervsjurister** har vi ikke fundet en offentl
 
 | Eksempel | Løn uden pension | Ca. udbetalt pr. måned |
 |---|---|---|
-| Nyuddannet anklagerfuldmægtig | 34.158 kr. | 22.914 kr. |
-| Advokat, medianløn | 69.749 kr. | 43.486 kr. |
+| Nyuddannet anklagerfuldmægtig | 34.158 kr. | 22.963 kr. |
+| Advokat, medianløn | 69.749 kr. | 43.689 kr. |
 
-*Kilde: Anklagemyndigheden (pr. 1. august 2026) og Danmarks Statistik, LONS20 2025. Udbetalt er beregnet med lønberegneren: satserne for 2026, fuld tid, København (23,39 %), ingen kirkeskat, ingen yderligere egen pension og ingen andre fradrag.*
+*Kilde: Anklagemyndigheden (pr. 1. august 2026) og Danmarks Statistik, LONS20 2025. Udbetalt er beregnet med lønberegneren: satserne for 2027, fuld tid, København (23,39 %), ingen kirkeskat, ingen yderligere egen pension og ingen andre fradrag.*
 
-Ved advokaters medianløn betaler du mellemskat (over ca. 58.200 kr. om måneden) og ligger tæt på grænsen for topskat (ca. 70.600 kr.) – læs mere i [mellemskat og topskat 2026](/mellemskat-topskat-2026/) og [hvor meget betaler man i skat?](/hvor-meget-betaler-man-i-skat/)
+Ved advokaters medianløn betaler du mellemskat (over ca. 59.900 kr. om måneden) og ligger tæt på grænsen for topskat (ca. 72.600 kr.) – læs mere i [mellemskat og topskat 2027](/mellemskat-topskat/) og [hvor meget betaler man i skat?](/hvor-meget-betaler-man-i-skat/)
 
 ## Djøf, lønstatistik og lønberegner
 

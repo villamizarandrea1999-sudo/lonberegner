@@ -7,10 +7,13 @@ Tjekker den byggede side i dist/:
   2. Tabeller: hvert "udbetalt"/"netto"-tal skal kunne genskabes med calc() (±5 kr.) ud fra et andet tal i rækken
      og de gængse antagelser (kommune, kirkeskat, 0/4 % pension, timer).
   3. Tekst: sætninger med "udbetalt"/"efter skat", hvis tal ikke kan genskabes, listes til manuel kontrol.
-  4. Satser 2026: tal, der står ved personfradrag, bundskat, beskæftigelsesfradrag osv., skal svare til RATES.
+  4. Satser (indeværende skatteår = RATES.year, fx 2027): tal, der står ved personfradrag, bundskat,
+     beskæftigelsesfradrag osv., skal svare til RATES. Det forrige års grænser (RATES_<år-1>) må kun stå, hvor året
+     eller "før"/"fra … til" står lige ved – ellers FEJL. RATES.year må ikke være ældre end kalenderåret.
   5. Kommuneskat: "Kommune (xx,xx %)" og kommunetabeller skal svare til KOMMUNER.
 Afslutter med kode 1, hvis der er fejl (FEJL), ellers 0. "TJEK" er punkter til manuel gennemgang.
 """
+import datetime
 import html
 import json
 import re
@@ -36,8 +39,9 @@ def node_json(code):
     return json.loads(subprocess.run(["node", "-e", code], capture_output=True, text=True, encoding="utf-8", cwd=ROOT, check=True).stdout)
 
 
-api = node_json("const a=require('./static/tools/lonberegner.js');console.log(JSON.stringify({R:a.RATES,K:a.KOMMUNER}))")
-RATES, KOMMUNER = api["R"], api["K"]
+api = node_json("const a=require('./static/tools/lonberegner.js');"
+                "console.log(JSON.stringify({R:a.RATES,K:a.KOMMUNER,P:(a.SATSER[a.RATES.year-1]||{}).R||null}))")
+RATES, KOMMUNER, PREV = api["R"], api["K"], api["P"]
 KOM = {k[0]: (k[1], k[2]) for k in KOMMUNER}
 
 # ---------- calc() i batch via Node ----------
@@ -255,7 +259,7 @@ RATE_TERMS = {
     r"AM-bidrag": [pct(RATES["am"])],
     r"skatteloft": [pct(RATES["skatteloft"])],
 }
-# Kendte 2025-værdier, som ikke må stå som 2026-satser
+# Kendte 2025-værdier, som ikke må stå som aktuelle satser
 OLD_2025 = {"51.600": "personfradrag 2025", "611.800": "topskattegrænse 2025", "55.600": "beskæftigelsesfradrag max 2025",
             "12,30 %": "beskæftigelsesfradrag 2025", "2.900": "jobfradrag max 2025", "224.500": "jobfradrag grænse 2025"}
 
@@ -274,9 +278,26 @@ def check_rates():
                 for v in [m.group(1).replace(" %", "")]:
                     if v not in ok and not any(v in str(x) for x in ok):
                         tjek(f"Satser {path}: '{m.group(0)}' efterfulgt af {v} (forventet {', '.join(ok)}): …{txt[m.start():m.end() + 45].strip()}…")
-    js = (ROOT / "static/tools/lonberegner.js").read_text(encoding="utf-8")
-    if "year: 2026" not in js:
-        fejl("RATES.year er ikke 2026")
+    if RATES["year"] < datetime.date.today().year:
+        fejl(f"RATES.year er {RATES['year']}, men kalenderåret er {datetime.date.today().year} – opdater satserne")
+    check_prev_year()
+
+
+# Det forrige års grænser må ikke stå som aktuelle (fx personfradrag 54.100 i 2027)
+def check_prev_year():
+    if not PREV:
+        return
+    py, cy = str(int(PREV["year"])), str(int(RATES["year"]))
+    keys = ["personfradrag", "mellemGraense", "topGraense", "toptopGraense", "beskFradragMax", "jobFradragGraense"]
+    old = {fmt(PREV[k]): k for k in keys if PREV[k] != RATES[k]}
+    for path, s in PAGES.items():
+        txt = strip(main_html(s))
+        for v, k in old.items():
+            for m in re.finditer(rf"(?<![\d.]){re.escape(v)}(?![\d])", txt):
+                ctx = txt[max(0, m.start() - 120):m.end() + 60]
+                if py in ctx or re.search(r"\bfør\b|\bfra\b[^.]{0,40}\btil\b|tidligere|sidste år", ctx):
+                    continue
+                fejl(f"Satser {path}: {v} ({k} {py}) står uden årstal – aktuelt ({cy}) er {fmt(RATES[k])}: …{ctx.strip()[:150]}…")
 
 
 # ---------- 5. Kommuneskat ----------

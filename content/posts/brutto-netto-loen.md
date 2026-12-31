@@ -1,8 +1,8 @@
 ---
-title: Nettoløn 2026 – fra brutto til netto (beregner)
-description: Nettoløn 2026: beregn din løn fra brutto til netto efter AM-bidrag, skat, pension og ATP – med tabel over bruttoløn og nettoløn fra 20.000–80.000 kr.
+title: Nettoløn 2027 – fra brutto til netto (beregner)
+description: Nettoløn 2027: beregn din løn fra brutto til netto efter AM-bidrag, skat, pension og ATP – med tabel over bruttoløn og nettoløn fra 20.000–80.000 kr.
 date: 2026-12-02
-updated: 2026-12-29
+updated: 2026-12-31
 category: loen
 sponsored: false
 calculator: true
@@ -14,7 +14,7 @@ image_credit: Joachim Schnürle
 image_credit_url: https://unsplash.com/@joa70
 image_source: https://unsplash.com/photos/aPJZrW3kAuU
 ---
-**Nettoløn** er det beløb, du får udbetalt på din konto, når du går fra brutto til netto – altså når pension, ATP, AM-bidrag og skat er trukket fra. Med en bruttoløn på 40.000 kr. om måneden er nettolønnen fx ca. 26.560 kr. i København (uden kirkeskat og pension).
+**Nettoløn** er det beløb, du får udbetalt på din konto, når du går fra brutto til netto – altså når pension, ATP, AM-bidrag og skat er trukket fra. Med en bruttoløn på 40.000 kr. om måneden er nettolønnen fx ca. 26.609 kr. i København (uden kirkeskat og pension).
 
 **Bruttoløn** er din løn før skat og fradrag. Skriv din egen bruttoløn i nettoløn-beregneren ovenfor, så ser du din nettoløn og alle træk linje for linje – eller find dit beløb i tabellen over bruttoløn og nettoløn længere nede.
 
@@ -39,28 +39,28 @@ Sådan ser vejen fra bruttoløn til nettoløn ud for 40.000 kr. om måneden i K�
 | Kommuneskat (23,39 %) | −5.937 kr. |
 | Kirkeskat (0,80 %) | −203 kr. |
 | Bundskat (12,01 %) | −3.691 kr. |
-| **Nettoløn (udbetalt)** | **25.406 kr.** |
+| **Nettoløn (udbetalt)** | **25.457 kr.** |
 
 Rækkefølgen er vigtig: Pension og ATP trækkes først, så du ikke betaler [AM-bidrag](/am-bidrag/) af dem. Derefter beregnes skatten af resten, efter at personfradrag, beskæftigelsesfradrag og jobfradrag er trukket fra. Den skat, der trækkes hver måned, styres af din [trækprocent og dit månedsfradrag](/traekprocent-og-maanedsfradrag/).
 
-## Tabel: bruttoløn og nettoløn 2026
+## Tabel: bruttoløn og nettoløn 2027
 
 Tabellen viser nettolønnen pr. måned for forskellige bruttolønninger. Alle eksempler er regnet med kommuneskat i København (23,39 %) og fuldt ATP-bidrag.
 
 | Bruttoløn pr. måned | Nettoløn uden pension | Nettoløn med 4 % pension | Nettoløn med kirkeskat (uden pension) |
 |---|---|---|---|
-| 20.000 kr. | 14.020 kr. | 13.545 kr. | 13.930 kr. |
-| 25.000 kr. | 17.194 kr. | 16.599 kr. | 17.074 kr. |
-| 30.000 kr. | 20.319 kr. | 19.606 kr. | 20.167 kr. |
-| 35.000 kr. | 23.440 kr. | 22.608 kr. | 23.256 kr. |
-| 40.000 kr. | 26.560 kr. | 25.609 kr. | 26.345 kr. |
-| 45.000 kr. | 29.576 kr. | 28.506 kr. | 29.326 kr. |
-| 50.000 kr. | 32.547 kr. | 31.359 kr. | 32.260 kr. |
-| 60.000 kr. | 38.365 kr. | 37.064 kr. | 38.004 kr. |
-| 70.000 kr. | 43.618 kr. | 42.147 kr. | 43.184 kr. |
-| 80.000 kr. | 48.220 kr. | 46.760 kr. | 47.712 kr. |
+| 20.000 kr. | 14.064 kr. | 13.589 kr. | 13.975 kr. |
+| 25.000 kr. | 17.235 kr. | 16.640 kr. | 17.116 kr. |
+| 30.000 kr. | 20.368 kr. | 19.655 kr. | 20.218 kr. |
+| 35.000 kr. | 23.489 kr. | 22.657 kr. | 23.307 kr. |
+| 40.000 kr. | 26.609 kr. | 25.659 kr. | 26.396 kr. |
+| 45.000 kr. | 29.662 kr. | 28.592 kr. | 29.414 kr. |
+| 50.000 kr. | 32.634 kr. | 31.445 kr. | 32.349 kr. |
+| 60.000 kr. | 38.568 kr. | 37.150 kr. | 38.210 kr. |
+| 70.000 kr. | 43.821 kr. | 42.350 kr. | 43.389 kr. |
+| 80.000 kr. | 48.564 kr. | 47.104 kr. | 48.059 kr. |
 
-Nettolønnen udgør ca. 70 % af bruttolønnen ved 20.000 kr. og ca. 60 % ved 80.000 kr. (uden pension). Andelen falder, fordi personfradraget fylder mindre ved højere løn, og fordi [mellemskat og topskat](/mellemskat-topskat-2026/) kommer oven i over ca. 58.200 og 70.600 kr. om måneden. Bor du i en anden kommune, kan du se satsen i [kommuneskat 2026](/kommuneskat-2026/).
+Nettolønnen udgør ca. 70 % af bruttolønnen ved 20.000 kr. og ca. 60 % ved 80.000 kr. (uden pension). Andelen falder, fordi personfradraget fylder mindre ved højere løn, og fordi [mellemskat og topskat](/mellemskat-topskat/) kommer oven i over ca. 59.900 og 72.600 kr. om måneden. Bor du i en anden kommune, kan du se satsen i [kommuneskat 2027](/kommuneskat/).
 
 ## Nettoindkomst vs. nettoløn
 
@@ -70,13 +70,13 @@ Pas på med ordene i skattesystemet: På din forskudsopgørelse og årsopgørels
 
 ## Brutto indkomst og nettoløn i lønforhandling
 
-Når du forhandler løn, taler du om **bruttoløn** (brutto indkomst før skat). Vil du vide, hvad en lønstigning giver i nettoløn, så skriv både den gamle og den nye bruttoløn i beregneren og sammenlign. Med satserne for 2026 får du ca. 59–62 kr. ud af hver 100 kr. i lønstigning ved månedslønninger mellem 30.000 og 58.000 kr. (København, uden kirkeskat og pension) – og ca. 53 kr., når du kommer over grænsen for mellemskat.
+Når du forhandler løn, taler du om **bruttoløn** (brutto indkomst før skat). Vil du vide, hvad en lønstigning giver i nettoløn, så skriv både den gamle og den nye bruttoløn i beregneren og sammenlign. Med satserne for 2027 får du ca. 59–62 kr. ud af hver 100 kr. i lønstigning ved månedslønninger mellem 30.000 og 59.800 kr. (København, uden kirkeskat og pension) – og ca. 53 kr., når du kommer over grænsen for mellemskat.
 
 ## Er nettoløn inklusive pension?
 
 Nej. Din egen pensionsindbetaling via arbejdsgiveren trækkes fra bruttolønnen, før nettolønnen beregnes – pengene står på din pensionsopsparing, ikke på din lønkonto.
 
-Pension koster dog mindre i nettoløn, end man skulle tro. Med 40.000 kr. om måneden koster 4 % i egen pension (1.600 kr.) kun ca. 951 kr. i nettoløn (26.560 kr. mod 25.609 kr. i tabellen), fordi du hverken betaler AM-bidrag eller skat af det beløb, der går til pension.
+Pension koster dog mindre i nettoløn, end man skulle tro. Med 40.000 kr. om måneden koster 4 % i egen pension (1.600 kr.) kun ca. 951 kr. i nettoløn (26.609 kr. mod 25.659 kr. i tabellen), fordi du hverken betaler AM-bidrag eller skat af det beløb, der går til pension.
 
 ## Bruttoløn eller nettoløn – hvad skal du bruge hvornår?
 
@@ -100,7 +100,7 @@ Din egen pensionsandel er en del af bruttolønnen og bliver trukket, før nettol
 
 ### Hvad er 40.000 kr. om måneden efter skat?
 
-Med en bruttoløn på 40.000 kr. om måneden får du ca. 26.560 kr. udbetalt i København uden kirkeskat og pension. Med 4 % egen pension er det ca. 25.609 kr.
+Med en bruttoløn på 40.000 kr. om måneden får du ca. 26.609 kr. udbetalt i København uden kirkeskat og pension. Med 4 % egen pension er det ca. 25.659 kr.
 
 ### Hvad er forskellen på bruttoløn og nettoløn?
 
@@ -112,10 +112,11 @@ Nej. Din egen pensionsindbetaling trækkes fra, før nettolønnen beregnes. Til 
 
 ### Hvor mange procent af bruttolønnen får man udbetalt?
 
-Med de satser, der gælder i 2026, får du ca. 60–70 % af bruttolønnen udbetalt ved månedslønninger mellem 20.000 og 80.000 kr. (København, uden kirkeskat og pension). Jo højere løn, jo lavere andel.
+Med de satser, der gælder i 2027, får du ca. 60–70 % af bruttolønnen udbetalt ved månedslønninger mellem 20.000 og 80.000 kr. (København, uden kirkeskat og pension). Jo højere løn, jo lavere andel.
 
 ## Se også
 
-- [Hvor meget betaler man i skat?](/hvor-meget-betaler-man-i-skat/) – skatteprocent 2026
+- [Hvor meget betaler man i skat?](/hvor-meget-betaler-man-i-skat/) – skatteprocent 2027
 - [Timeløn til månedsløn](/timeloen-til-maanedsloen/) – omregn timeløn og se løn efter skat
+- [Lønningsdag 2027](/loenningsdag-2027/) – hvornår kommer nettolønnen ind på kontoen?
 - [Lønberegner for dit fag](/loenberegner-fag/) – typisk løn for sygeplejersker, læger, pædagoger m.fl.

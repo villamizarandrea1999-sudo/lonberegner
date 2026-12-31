@@ -163,6 +163,7 @@ h1,h2,h3,.card-title{font-family:var(--head);font-weight:700;line-height:1.15}
 .toc ol{margin:10px 0 0;padding-left:22px;font-size:.92rem}
 .toc a{color:var(--ink)}
 .prose{font-size:1.02rem;overflow-wrap:break-word}
+.prose pre{max-width:100%;overflow-x:auto;white-space:pre-wrap;word-break:break-all;padding:10px 12px;background:var(--paper);border:1px solid var(--line);font-size:.85rem}
 .prose h2{font-size:clamp(1.5rem,4vw,2rem);margin:2em 0 .5em;padding-top:.4em;border-top:3px solid var(--ink);scroll-margin-top:60px}
 .prose h3{font-size:1.25rem;margin:1.6em 0 .4em}
 .prose p,.prose ul,.prose ol{margin:0 0 1.1em}

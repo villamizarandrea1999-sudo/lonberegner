@@ -1,22 +1,22 @@
 ---
-title: ATP-bidrag 2026 – satser for månedslønnede
-description: ATP-bidrag 2026 for månedslønnede: 99 kr. for dig og 198 kr. for arbejdsgiveren ved fuldtid. Se satserne for alle timetal og hvordan ATP påvirker din løn.
+title: ATP-bidrag 2027 – satser for månedslønnede
+description: ATP-bidrag 2027 for månedslønnede: 99 kr. for dig og 198 kr. for arbejdsgiveren ved fuldtid. Se satserne for alle timetal og hvordan ATP påvirker din løn.
 date: 2026-11-23
 category: pension
 sponsored: false
-crumb: ATP-bidrag 2026
+crumb: ATP-bidrag 2027
 image: /img/atp-bidrag-2026.webp
 image_alt: Ældre par sidder på en bænk og ser ud over vandet, set bagfra
 image_credit: Matt Bennett
 image_credit_url: https://unsplash.com/@mbennettphoto
 image_source: https://unsplash.com/photos/78hTqvjYMS4
-updated: 2026-12-29
+updated: 2026-12-31
 ---
-Er du månedslønnet og arbejder fuldtid, er dit **ATP-bidrag i 2026 297 kr. om måneden**. Du betaler selv **99 kr.**, og din arbejdsgiver betaler **198 kr.** Arbejder du færre timer, bliver bidraget mindre – og under 39 timer om måneden betales der ikke ATP.
+Er du månedslønnet og arbejder fuldtid, er dit **ATP-bidrag i 2027 297 kr. om måneden**. Du betaler selv **99 kr.**, og din arbejdsgiver betaler **198 kr.** Arbejder du færre timer, bliver bidraget mindre – og under 39 timer om måneden betales der ikke ATP.
 
 Herunder kan du se satserne for alle timetal, hvordan ATP-bidraget trækkes i din løn, og hvad det betyder for din udbetaling. Vil du se din egen løn efter skat, så brug [lønberegneren](/).
 
-## ATP-bidrag 2026 for månedslønnede
+## ATP-bidrag 2027 for månedslønnede
 
 ATP-bidraget afhænger af, hvor mange timer du arbejder om måneden. Du betaler en tredjedel, og arbejdsgiveren betaler to tredjedele.
 
@@ -27,7 +27,7 @@ ATP-bidraget afhænger af, hvor mange timer du arbejder om måneden. Du betaler 
 | 39–77 timer | 33 kr. | 66 kr. | 99 kr. |
 | Under 39 timer | 0 kr. | 0 kr. | 0 kr. |
 
-Satserne er ATP's A-bidrag for månedslønnede i 2026 (kilde: borger.dk, ATP-satser for 2026 i privat virksomhed). Arbejder du fuldtid, ligger du i det øverste trin, og din egen andel er 99 kr. om måneden – 1.188 kr. om året.
+Satserne er ATP's A-bidrag for månedslønnede i 2027 – uændrede fra 2026 (kilde: [borger.dk, ATP-satser for 2027 i privat virksomhed](https://www.borger.dk/pension-og-efterloen/ATP-Livslang-pension-oversigt/atp-bidraget/atp-satser-for-privat-virksomhed)). Arbejder du fuldtid, ligger du i det øverste trin, og din egen andel er 99 kr. om måneden – 1.188 kr. om året.
 
 ## Hvad er ATP?
 
@@ -63,7 +63,7 @@ Timer pr. uge er afrundet; grænserne gælder timer pr. måned. Har du timeløn,
 
 ## Ofte stillede spørgsmål om ATP-bidrag
 
-### Hvor meget er ATP-bidraget i 2026?
+### Hvor meget er ATP-bidraget i 2027?
 
 For månedslønnede på fuldtid (117 timer eller mere om måneden) er ATP-bidraget 297 kr. om måneden. Du betaler selv 99 kr., og arbejdsgiveren betaler 198 kr.
 

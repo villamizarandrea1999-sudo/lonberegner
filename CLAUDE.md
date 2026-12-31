@@ -19,7 +19,10 @@ long-tail searches and internal links back to `/`.
 - `python build.py` → `dist/`. Pushing to main triggers GitHub Actions (build + deploy). A daily
   rebuild (05:00 UTC) publishes future-dated articles.
 - Preview locally: `python -m http.server 8000 --directory dist` (root-relative links don't work from file://).
-- Calculator: `static/tools/lonberegner.js`, vanilla JS. `RATES` and `KOMMUNER` at the top of the file.
+- Calculator: `static/tools/lonberegner.js`, vanilla JS. `RATES`/`KOMMUNER` (current tax year, 2027) and
+  `RATES_2026`/`KOMMUNER_2026` (previous year) at the top; `SATSER[year]` + `satser(aar)` pick the year.
+  `calc({..., aar})` defaults to the current year; every calculator form has a "Skatteår" select
+  (`aar_select()` in build.py: current year + previous year for the årsopgørelse). dagpenge.js has its own `SATS[year]`.
   The engine `calc()` is DOM-free and exported with `module.exports` (testable in Node).
   build.py reads `KOMMUNER` from that file for the dropdown and for `{{kommuner_tabel}}` in Markdown –
   there is only one place to update the municipality rates.
@@ -65,6 +68,8 @@ Official sources (verified 2 Dec 2026; the first three need a real browser – t
 - Årsopgørelse dates: https://skat.dk/borger/aarsopgoerelse/aarsopgoerelsen
 - Gennemsnitsløn: Danmarks Statistik "Lønstruktur" NYT (each September)
 
+0. In lonberegner.js: rename `RATES`/`KOMMUNER` to `RATES_<old year>`/`KOMMUNER_<old year>`, drop the oldest year,
+   add the new year as `RATES`/`KOMMUNER` and update `SATSER`. Add the new year to `SATS` in dagpenge.js (STAR VEJ).
 1. `RATES` in `static/tools/lonberegner.js`: AM-bidrag, personfradrag, bundskat, mellemskat/topskat/
    toptopskat rates and limits, skatteloft, beskæftigelsesfradrag (rate + max), jobfradrag
    (rate, limit, max), ATP.
@@ -72,7 +77,7 @@ Official sources (verified 2 Dec 2026; the first three need a real browser – t
 3. Year in titles/texts: homepage title + description in `SITE`, calculator texts ("2026"),
    tagline in build.py, home.md, articles with the year in slug/title (add `updated:`).
 4. Re-run the Node test and update all example tables in the articles.
-   Static tables to recompute with calc(): kommune ranking on /kommuneskat-2026/, trækprocent table,
+   Static tables to recompute with calc(): kommune ranking on /kommuneskat/, trækprocent table,
    homepage "Løn efter skat 2026 – tabel" incl. the full 15.000–100.000 table (content/home.md, shown
    under the calculator), /loenberegner-fag/ (22 fag), fag pages, timeløn, brutto-netto, am-bidrag.
 
@@ -86,8 +91,14 @@ Run `node tests/calc.test.js` (must print OK) and `python scripts/check_consiste
 rates and kommune rates everywhere; "TJEK" lines are for manual review). /dagpenge-efter-skat/ uses
 `calcYdelse()` (no AM-bidrag, no beskæftigelses-/jobfradrag, own ATP 1,42 kr./time not deductible) and
 static/tools/dagpenge.js – satser from STAR's yearly "Vejledning om satser … arbejdsløshedsforsikringens
-område" (VEJ 10230 for 2026); its numbers are tested in tests/calc.test.js, not by the check script. Current test (2026, København, no church tax, no pension, full ATP):
-30.000 → ca. 20.319 kr./md.; 40.000 → 26.560; 80.000 → 48.220; 100.000 → 57.346.
+område" (VEJ 10348 for 2027, VEJ 10230 for 2026); its numbers are tested in tests/calc.test.js, not by the check script. Current test (2027, København, no church tax, no pension, full ATP):
+30.000 → ca. 20.368 kr./md.; 40.000 → 26.609; 80.000 → 48.564; 100.000 → 57.691 (2026 with `aar: 2026`: 20.319 / 26.560 / 48.220 / 57.346).
+Slugs carry no year (/kommuneskat/, /mellemskat-topskat/, /atp-bidrag/); old URLs are meta-refresh redirect pages from
+`REDIRECTS` in build.py (not in the sitemap). check_consistency.py fails if `RATES.year` is behind today's year or a
+previous-year limit appears without a year/"før"/"sidste år" next to it.
+Paydays: `loenningsdage(year)` in build.py = last banking day per month (holidays from the Easter date + Nationalbanken's
+banklukkedage); `{{loenningsdage_2027}}`, `{{banklukkedage_2027}}`; checked against `STATENS_LOENDAGE` (Økonomistyrelsen
+kørselsplan) – add the next year's list each December and a /loenningsdag-<year>/ page.
 ```
 node -e "const {calc}=require('./static/tools/lonberegner.js');for(const b of [30000,40000,80000,100000])console.log(b,Math.round(calc({brutto:b}).nettoMd))"
 ```
@@ -119,21 +130,26 @@ official sources only (skat.dk, sktst.dk, borger.dk, dst.dk); verify before publ
 - Homepage owns the "lønberegner" cluster (hvad får jeg udbetalt, løn efter skat, hvor meget får jeg
   udbetalt, beregn løn, nettoløn beregner …). Never create separate pages for these.
 
-Done: /mellemskat-topskat-2026/ · /kommuneskat-2026/ · /am-bidrag/ · /atp-bidrag-2026/ ·
+Done: /mellemskat-topskat/ · /kommuneskat/ · /am-bidrag/ · /atp-bidrag/ ·
 /skatteberegner/ (tool) · /traekprocent-og-maanedsfradrag/ · /forskudsopgoerelse/ · /udbetaling-af-skat/ ·
 /gennemsnitsloen-danmark/ (DST Lønstruktur 2025; update each September) · /brutto-netto-loen/ (tool) ·
 /timeloen-til-maanedsloen/ (tool) · /loenberegner-fag/ hub + sygeplejerske, laege, ergoterapeut, paedagog,
 fysioterapeut (DST LONSOFFR 2025) + paedagogmedhjaelper, paedagogisk-assistent, sosu-assistent, sosu-hjaelper (Dec 27: overenskomst tables pr. 1.10.2026 from FOA Lønmagasin, KL 60.01/70.21, Sundhedskartellet satser; tillæg in 31.3.2000-niveau × 1,662017)
 · /loenberegner-jurist/ · /hvor-meget-betaler-man-i-skat/ · /loentjek/ (tool, static/tools/loentjek.js –
 keep its data in sync with the fag pages) · IndexNow (see below) · Dec 28: trækprocent-beregner (static/tools/traekprocent.js,
-{{traekprocent_beregner}}), skattekalender on /udbetaling-af-skat/, kommune ranking #ranking on /kommuneskat-2026/
+{{traekprocent_beregner}}), skattekalender on /udbetaling-af-skat/, kommune ranking #ranking on /kommuneskat/
 (static HTML table – recompute with calc() in January), homepage full table 15.000–100.000 (static, ids #40000 …)
 (update /udbetaling-af-skat/ with the 2027 dates for årsopgørelse 2026 when skat.dk publishes them) ·
 Dec 29: content audit + scripts/check_consistency.py, trækprocent-beregner shows ATP/AM lines (+ test),
 own local photo for every article (27), /loenberegner-sundhedsplejerske/ (DSR/Sundhedskartellet satser
 1.10.2026), /dagpenge-efter-skat/ (tool, dagpenge + barselsdagpenge), /loenberegner-handicaphjaelper/
 (Dansk Erhverv/FOA "BPA Løn Beregner oktober 2026", update when a new version is published),
-hjemmehjælper section on SOSU-hjælper.
+hjemmehjælper section on SOSU-hjælper. ·
+Dec 31: whole site moved to 2027 rates (skat.dk/hjaelp/satser, svmn.dk 2027, borger.dk ATP 2027, STAR VEJ 10348 dagpenge,
+VEJ 10379 barselsdagpenge) with a 2027/2026 year select, year-less slugs + redirects, homepage H2 "Hvad er nyt i 2027?",
+/loenningsdag-2027/ (computed paydays), "Yngre læger løn" moved up, ergoterapeut direct answer, udbetaling FAQ 2027,
+"Link til os" on /om-os/#link-til-os + footer link. Skipped: økonom (DST API down), ressourcepædagog (no central
+official figure), 14-dages løn (no source).
 
 Next, in priority order:
 1. "X kr. efter skat" pages, e.g. /loen/30000-efter-skat/ for 20.000, 23.000–28.000, 30.000, 32.000,

@@ -1,14 +1,14 @@
 ---
-title: Pædagog løn 2026 – hvad tjener en pædagog?
-description: Pædagog løn 2026: medianløn ca. 44.860 kr. inkl. pension, startløn som nyuddannet, løntrin og grundløn, timeløn og pædagog løn efter skat.
-updated: 2026-12-29
+title: Pædagog løn 2027 – hvad tjener en pædagog?
+description: Pædagog løn 2027: medianløn ca. 44.860 kr. inkl. pension, startløn som nyuddannet, løntrin og grundløn, timeløn og pædagog løn efter skat.
+updated: 2026-12-31
 date: 2026-12-06
 category: loen
 sponsored: false
 calculator: true
 brutto: 38600
 fag: Pædagog
-h1: Pædagog løn 2026 – lønberegner
+h1: Pædagog løn 2027 – lønberegner
 crumb: Pædagog
 image: /img/loenberegner-paedagog.webp
 image_alt: Tomt legerum i daginstitution med små hvide borde og stole
@@ -16,9 +16,9 @@ image_credit: Camila Mofsovich
 image_credit_url: https://unsplash.com/@camila_mof
 image_source: https://unsplash.com/photos/7Lbw1Dxwj3Y
 ---
-Hvad er **lønnen for en pædagog** i 2026? Offentligt ansatte pædagoger havde en **medianløn på ca. 44.860 kr. om måneden** inkl. pension, og som **nyuddannet pædagog** i en kommunal daginstitution starter du på en grundløn på ca. **32.510–33.930 kr.** om måneden før skat og uden pension, afhængigt af hvor i landet du arbejder.
+Hvad er **lønnen for en pædagog** i 2027? Offentligt ansatte pædagoger havde en **medianløn på ca. 44.860 kr. om måneden** inkl. pension, og som **nyuddannet pædagog** i en kommunal daginstitution starter du på en grundløn på ca. **32.510–33.930 kr.** om måneden før skat og uden pension, afhængigt af hvor i landet du arbejder.
 
-Med **lønberegneren for pædagoger** ovenfor kan du se, hvad du får udbetalt efter skat. Den er udfyldt med **38.600 kr. om måneden** – omtrent medianlønnen uden pension. Skriv din egen løn, dine timer og din kommune, så får du dit eget tal med satserne for 2026. Herunder finder du startløn, løntrin, timeløn og pædagog løn efter skat.
+Med **lønberegneren for pædagoger** ovenfor kan du se, hvad du får udbetalt efter skat. Den er udfyldt med **38.600 kr. om måneden** – omtrent medianlønnen uden pension. Skriv din egen løn, dine timer og din kommune, så får du dit eget tal med satserne for 2027. Herunder finder du startløn, løntrin, timeløn og pædagog løn efter skat.
 
 ## Hvad tjener en pædagog?
 
@@ -70,7 +70,7 @@ En **ressourcepædagog** er efter OK26 typisk ansat som **pædagogfaglig special
 
 *Kilde: Socialpædagogerne (sl.dk), "Løn til nyuddannede socialpædagoger", mindstelønninger i kommunerne pr. 1. oktober 2026 (laveste til højeste område). Pension: 14,95 % oveni.*
 
-Ifølge Danmarks Statistik var **medianlønnen for offentligt ansatte socialpædagoger 46.855 kr. om måneden inkl. pension** i 2025 – ca. 40.848 kr. uden pension, hvilket giver ca. 27.090 kr. udbetalt (2026-satser, København, ingen kirkeskat).
+Ifølge Danmarks Statistik var **medianlønnen for offentligt ansatte socialpædagoger 46.855 kr. om måneden inkl. pension** i 2025 – ca. 40.848 kr. uden pension, hvilket giver ca. 27.139 kr. udbetalt (2027-satser, København, ingen kirkeskat).
 
 *Kilde: Danmarks Statistik, [Statistikbanken tabel LONSOFFR](https://www.statistikbanken.dk/LONSOFFR) – socialpædagoger, offentlig forvaltning og service, 2025 (median, fuld tid, inkl. pension; uden pension = minus gruppens gennemsnitlige pensionsandel). Udbetalt er beregnet med [lønberegneren](/).*
 
@@ -92,15 +92,15 @@ Timelønnen er månedslønnen delt med **160,33 timer** (fuld tid, 37 timer om u
 
 | Eksempel | Løn inkl. pension | Løn uden pension | Ca. udbetalt pr. måned |
 |---|---|---|---|
-| Nyuddannet, område 0 (overenskomst) | – | 32.512 kr. | 21.887 kr. |
-| Nyuddannet, område 4 (overenskomst) | – | 33.934 kr. | 22.774 kr. |
-| Efter 10 år, område 4 (overenskomst) | – | 38.242 kr. | 25.463 kr. |
-| Nedre kvartil (25 % tjener mindre) | 40.833 kr. | 35.173 kr. | 23.548 kr. |
-| Median | 44.862 kr. | 38.644 kr. | 25.714 kr. |
-| Øvre kvartil (25 % tjener mere) | 47.552 kr. | 40.961 kr. | 27.160 kr. |
-| Ledere og koordinerende funktioner (median) | 56.311 kr. | 47.182 kr. | 30.873 kr. |
+| Nyuddannet, område 0 (overenskomst) | – | 32.512 kr. | 21.936 kr. |
+| Nyuddannet, område 4 (overenskomst) | – | 33.934 kr. | 22.823 kr. |
+| Efter 10 år, område 4 (overenskomst) | – | 38.242 kr. | 25.512 kr. |
+| Nedre kvartil (25 % tjener mindre) | 40.833 kr. | 35.173 kr. | 23.597 kr. |
+| Median | 44.862 kr. | 38.644 kr. | 25.763 kr. |
+| Øvre kvartil (25 % tjener mere) | 47.552 kr. | 40.961 kr. | 27.209 kr. |
+| Ledere og koordinerende funktioner (median) | 56.311 kr. | 47.182 kr. | 30.959 kr. |
 
-*Kilde: KL, overenskomst for pædagoger (OK26) pr. 1. oktober 2026, og Danmarks Statistik, LONSOFFR 2025 (kvartiler og median). Løn uden pension = Danmarks Statistiks tal minus gruppens gennemsnitlige pensionsandel (13,9 %, for ledere 16,2 %). Udbetalt er beregnet med [lønberegneren](/): satserne for 2026, fuld tid (37 timer), kommuneskat i København (23,39 %), ingen kirkeskat, ingen yderligere egen pension og ingen andre fradrag.*
+*Kilde: KL, overenskomst for pædagoger (OK26) pr. 1. oktober 2026, og Danmarks Statistik, LONSOFFR 2025 (kvartiler og median). Løn uden pension = Danmarks Statistiks tal minus gruppens gennemsnitlige pensionsandel (13,9 %, for ledere 16,2 %). Udbetalt er beregnet med [lønberegneren](/): satserne for 2027, fuld tid (37 timer), kommuneskat i København (23,39 %), ingen kirkeskat, ingen yderligere egen pension og ingen andre fradrag.*
 
 Med 26,30 % i kommuneskat i stedet for Københavns 23,39 % bliver udbetalingen ca. 640–970 kr. lavere om måneden ved disse lønninger.
 
@@ -130,7 +130,7 @@ Grundlønnen er løntrin 26 + 14.682 kr. om året (31.3.2000-niveau). Efter 6 å
 
 ### Hvad får en pædagog udbetalt efter skat?
 
-Med ca. 38.600 kr. om måneden uden pension får en pædagog ca. 25.714 kr. udbetalt i København uden kirkeskat. Arbejder du deltid, bliver beløbet tilsvarende mindre – skriv dine timer i lønberegneren.
+Med ca. 38.600 kr. om måneden uden pension får en pædagog ca. 25.763 kr. udbetalt i København uden kirkeskat. Arbejder du deltid, bliver beløbet tilsvarende mindre – skriv dine timer i lønberegneren.
 
 ### Hvor meget tjener en pædagog i timen?
 

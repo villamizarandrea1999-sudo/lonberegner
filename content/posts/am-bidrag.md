@@ -1,5 +1,5 @@
 ---
-title: AM-bidrag 2026 – sådan beregnes de 8 % af din løn
+title: AM-bidrag 2027 – sådan beregnes de 8 % af din løn
 description: AM-bidrag er 8 % af din løn efter ATP og egen pension. Se regneeksempel for 40.000 kr., tabel pr. månedsløn og svar på de vigtigste spørgsmål.
 date: 2026-11-24
 category: loen
@@ -11,7 +11,7 @@ image_alt: Stabler af mønter, der bliver højere fra venstre mod højre
 image_credit: Kamil
 image_credit_url: https://unsplash.com/@kamil916
 image_source: https://unsplash.com/photos/894I850Hyl0
-updated: 2026-12-29
+updated: 2026-12-31
 ---
 **AM-bidrag** (arbejdsmarkedsbidrag) er den første skat, der bliver trukket af din løn. Satsen er **8 %**, og den betales af din løn, efter at ATP-bidrag og din egen pensionsindbetaling er trukket fra. Med en løn på 40.000 kr. om måneden betaler du ca. **3.192 kr. i AM-bidrag** om måneden.
 
@@ -25,7 +25,7 @@ AM-bidraget er en skat på **8 %** af din løn og andre indtægter fra arbejde. 
 
 Grundlaget for AM-bidrag er din bruttoløn minus:
 
-- dit **ATP-bidrag** (99 kr. om måneden ved fuldtid – se [ATP-bidrag 2026](/atp-bidrag-2026/))
+- dit **ATP-bidrag** (99 kr. om måneden ved fuldtid – se [ATP-bidrag 2027](/atp-bidrag/))
 - din **egen pensionsindbetaling** via arbejdsgiveren.
 
 Det, der er tilbage efter AM-bidraget, kaldes din **personlige indkomst**. Det er den indkomst, som bundskat, mellemskat og topskat beregnes af.
@@ -50,14 +50,14 @@ Tabellen viser AM-bidraget og udbetalingen for forskellige månedslønninger. Ek
 
 | Månedsløn (brutto) | AM-bidrag pr. måned | Udbetalt pr. måned |
 |---|---|---|
-| 25.000 kr. | 1.992 kr. | 17.194 kr. |
-| 30.000 kr. | 2.392 kr. | 20.319 kr. |
-| 35.000 kr. | 2.792 kr. | 23.440 kr. |
-| 40.000 kr. | 3.192 kr. | 26.560 kr. |
-| 50.000 kr. | 3.992 kr. | 32.547 kr. |
-| 60.000 kr. | 4.792 kr. | 38.365 kr. |
+| 25.000 kr. | 1.992 kr. | 17.235 kr. |
+| 30.000 kr. | 2.392 kr. | 20.368 kr. |
+| 35.000 kr. | 2.792 kr. | 23.489 kr. |
+| 40.000 kr. | 3.192 kr. | 26.609 kr. |
+| 50.000 kr. | 3.992 kr. | 32.634 kr. |
+| 60.000 kr. | 4.792 kr. | 38.568 kr. |
 
-Udbetalingen afhænger også af din kommune. Se forskellen i [kommuneskat 2026](/kommuneskat-2026/).
+Udbetalingen afhænger også af din kommune. Se forskellen i [kommuneskat 2027](/kommuneskat/).
 
 ## Sådan regner du dit eget AM-bidrag ud
 
@@ -70,7 +70,7 @@ Eller indtast bare din løn i [lønberegneren](/), så får du AM-bidraget og al
 
 ## AM-bidrag og de andre skatter
 
-AM-bidraget er kun første skridt. Bagefter beregnes kommuneskat, eventuel kirkeskat og bundskat på 12,01 % – og ved høje lønninger mellemskat og topskat. Fordi AM-bidraget trækkes først, beregnes de andre skatter af et lidt mindre beløb. Grænserne for [mellemskat og topskat](/mellemskat-topskat-2026/) gælder således din indkomst efter AM-bidrag.
+AM-bidraget er kun første skridt. Bagefter beregnes kommuneskat, eventuel kirkeskat og bundskat på 12,01 % – og ved høje lønninger mellemskat og topskat. Fordi AM-bidraget trækkes først, beregnes de andre skatter af et lidt mindre beløb. Grænserne for [mellemskat og topskat](/mellemskat-topskat/) gælder således din indkomst efter AM-bidrag.
 
 ## Ofte stillede spørgsmål om AM-bidrag
 

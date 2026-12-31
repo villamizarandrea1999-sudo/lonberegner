@@ -2,7 +2,7 @@
 title: Lønberegner for dit fag – se løn efter skat
 description: Løn efter skat i 22 fag: medianløn fra Danmarks Statistik og udbetaling for sygeplejersker, læger, lærere, SOSU, elektrikere, tømrere, IT m.fl.
 date: 2026-12-06
-updated: 2026-12-29
+updated: 2026-12-31
 category: loen
 sponsored: false
 h1: Lønberegner for dit fag
@@ -25,30 +25,30 @@ Tabellen viser medianlønnen i 22 fag og hvad den ca. giver udbetalt. Halvdelen 
 
 | Fag | Medianløn inkl. pension | Uden pension | Ca. udbetalt pr. måned |
 |---|---|---|---|
-| [Advokat (jurist)](/loenberegner-jurist/) ² | 78.542 kr. | 69.749 kr. | 43.486 kr. |
-| Softwareudvikler (IT) ² | 66.853 kr. | 58.705 kr. | 37.685 kr. |
-| [Læge (yngre læge)](/loenberegner-laege/) ¹ | 60.181 kr. | 50.628 kr. | 32.921 kr. |
-| Lærer (folkeskole) ¹ | 53.159 kr. | 45.261 kr. | 29.731 kr. |
-| VVS-montør ² | 52.364 kr. | 46.319 kr. | 30.360 kr. |
-| [Sygeplejerske](/loenberegner-sygeplejerske/) ¹ | 50.170 kr. | 43.979 kr. | 28.969 kr. |
-| Jordemoder ¹ | 50.164 kr. | 43.458 kr. | 28.659 kr. |
-| Elektriker ² | 49.715 kr. | 43.958 kr. | 28.956 kr. |
-| Politi (polititjenestemænd) ¹ | 48.025 kr. | 40.457 kr. | 26.846 kr. |
-| Murer ² | 47.948 kr. | 42.518 kr. | 28.101 kr. |
-| Socialpædagog ¹ | 46.855 kr. | 40.848 kr. | 27.090 kr. |
-| [Ergoterapeut](/loenberegner-ergoterapeut/) ¹ | 46.802 kr. | 39.395 kr. | 26.183 kr. |
-| [Fysioterapeut](/loenberegner-fysioterapeut/) ¹ | 46.047 kr. | 38.804 kr. | 25.814 kr. |
-| Socialrådgiver ¹ | 45.651 kr. | 39.125 kr. | 26.014 kr. |
-| Tømrer ² | 45.643 kr. | 40.385 kr. | 26.801 kr. |
-| [SOSU-assistent](/loenberegner-sosu-assistent/) ¹ | 45.553 kr. | 40.245 kr. | 26.713 kr. |
-| Kontorarbejde (fx kontorassistent) ² | 44.981 kr. | 39.247 kr. | 26.090 kr. |
-| [Pædagog](/loenberegner-paedagog/) ¹ | 44.862 kr. | 38.644 kr. | 25.714 kr. |
-| Lastbilchauffør ² | 42.502 kr. | 37.573 kr. | 25.045 kr. |
-| [SOSU-hjælper](/loenberegner-sosu-hjaelper/) ¹ | 39.589 kr. | 35.416 kr. | 23.699 kr. |
-| Kok ² | 36.647 kr. | 32.989 kr. | 22.184 kr. |
-| Butiksansat (salg i butik) ² | 31.609 kr. | 28.827 kr. | 19.587 kr. |
+| [Advokat (jurist)](/loenberegner-jurist/) ² | 78.542 kr. | 69.749 kr. | 43.689 kr. |
+| Softwareudvikler (IT) ² | 66.853 kr. | 58.705 kr. | 37.807 kr. |
+| [Læge (yngre læge)](/loenberegner-laege/) ¹ | 60.181 kr. | 50.628 kr. | 33.007 kr. |
+| Lærer (folkeskole) ¹ | 53.159 kr. | 45.261 kr. | 29.817 kr. |
+| VVS-montør ² | 52.364 kr. | 46.319 kr. | 30.446 kr. |
+| [Sygeplejerske](/loenberegner-sygeplejerske/) ¹ | 50.170 kr. | 43.979 kr. | 29.055 kr. |
+| Jordemoder ¹ | 50.164 kr. | 43.458 kr. | 28.746 kr. |
+| Elektriker ² | 49.715 kr. | 43.958 kr. | 29.043 kr. |
+| Politi (polititjenestemænd) ¹ | 48.025 kr. | 40.457 kr. | 26.895 kr. |
+| Murer ² | 47.948 kr. | 42.518 kr. | 28.181 kr. |
+| Socialpædagog ¹ | 46.855 kr. | 40.848 kr. | 27.139 kr. |
+| [Ergoterapeut](/loenberegner-ergoterapeut/) ¹ | 46.802 kr. | 39.395 kr. | 26.232 kr. |
+| [Fysioterapeut](/loenberegner-fysioterapeut/) ¹ | 46.047 kr. | 38.804 kr. | 25.863 kr. |
+| Socialrådgiver ¹ | 45.651 kr. | 39.125 kr. | 26.063 kr. |
+| Tømrer ² | 45.643 kr. | 40.385 kr. | 26.850 kr. |
+| [SOSU-assistent](/loenberegner-sosu-assistent/) ¹ | 45.553 kr. | 40.245 kr. | 26.762 kr. |
+| Kontorarbejde (fx kontorassistent) ² | 44.981 kr. | 39.247 kr. | 26.139 kr. |
+| [Pædagog](/loenberegner-paedagog/) ¹ | 44.862 kr. | 38.644 kr. | 25.763 kr. |
+| Lastbilchauffør ² | 42.502 kr. | 37.573 kr. | 25.095 kr. |
+| [SOSU-hjælper](/loenberegner-sosu-hjaelper/) ¹ | 39.589 kr. | 35.416 kr. | 23.748 kr. |
+| Kok ² | 36.647 kr. | 32.989 kr. | 22.234 kr. |
+| Butiksansat (salg i butik) ² | 31.609 kr. | 28.827 kr. | 19.636 kr. |
 
-*¹ Offentligt ansatte (Danmarks Statistik, [tabel LONSOFFR](https://www.statistikbanken.dk/LONSOFFR), offentlig forvaltning og service). ² Alle sektorer, opgjort efter arbejdsfunktion (Danmarks Statistik, [tabel LONS20](https://www.statistikbanken.dk/LONS20); fx "Elektrikerarbejde", "Softwareudvikling", "Almindeligt kontorarbejde"). Alle tal er for 2025, fuld tid, median af den standardberegnede timefortjeneste × 160,33 timer. Uden pension = minus fagets gennemsnitlige pensionsandel. Udbetalt er beregnet med [lønberegneren](/): satserne for 2026, København (23,39 %), ingen kirkeskat, fuldt ATP og ingen andre fradrag.*
+*¹ Offentligt ansatte (Danmarks Statistik, [tabel LONSOFFR](https://www.statistikbanken.dk/LONSOFFR), offentlig forvaltning og service). ² Alle sektorer, opgjort efter arbejdsfunktion (Danmarks Statistik, [tabel LONS20](https://www.statistikbanken.dk/LONS20); fx "Elektrikerarbejde", "Softwareudvikling", "Almindeligt kontorarbejde"). Alle tal er for 2025, fuld tid, median af den standardberegnede timefortjeneste × 160,33 timer. Uden pension = minus fagets gennemsnitlige pensionsandel. Udbetalt er beregnet med [lønberegneren](/): satserne for 2027, København (23,39 %), ingen kirkeskat, fuldt ATP og ingen andre fradrag.*
 
 Pædagogmedhjælpere og pædagogiske assistenter er ikke med i tabellen, fordi vi ikke har Danmarks Statistiks medianløn for dem. Til gengæld har de egne sider med overenskomstlønnen pr. 1. oktober 2026: [pædagogmedhjælper løn](/loenberegner-paedagogmedhjaelper/) (grundløn ca. 25.575–26.885 kr.) og [pædagogisk assistent løn](/loenberegner-paedagogisk-assistent/) (grundløn ca. 28.230–29.798 kr.). Det samme gælder [sundhedsplejersker](/loenberegner-sundhedsplejerske/), som har en grundløn på ca. 32.866–34.172 kr. som nyuddannede i en kommune (Dansk Sygeplejeråd, pr. 1. oktober 2026), og [handicaphjælpere](/loenberegner-handicaphjaelper/) i BPA-ordninger, der har en grundløn på ca. 25.122–26.432 kr. ved fuld tid som ufaglærte (Dansk Erhverv og FOA, pr. 1. oktober 2026).
 
@@ -58,7 +58,7 @@ Pædagogmedhjælpere og pædagogiske assistenter er ikke med i tabellen, fordi v
 
 Lønnen kommer fra **Danmarks Statistik** (Statistikbanken, tabel LONSOFFR for offentligt ansatte og LONS20 for alle sektorer) og gælder fuld tid i 2025. Vi viser medianen og kvartilerne, så du kan se, hvor du ligger: Halvdelen af en faggruppe tjener mellem nedre og øvre kvartil.
 
-Danmarks Statistiks tal er **inklusive pension**. Derfor trækker vi faggruppens gennemsnitlige pensionsandel fra, før vi regner skatten ud med [lønberegneren](/) og satserne for 2026. Eksemplerne er for København uden kirkeskat – skriv din egen kommune og løn i beregneren på fagsiden for at få dit eget tal.
+Danmarks Statistiks tal er **inklusive pension**. Derfor trækker vi faggruppens gennemsnitlige pensionsandel fra, før vi regner skatten ud med [lønberegneren](/) og satserne for 2027. Eksemplerne er for København uden kirkeskat – skriv din egen kommune og løn i beregneren på fagsiden for at få dit eget tal.
 
 Fagforeningernes lønberegnere viser løn **før skat** ud fra overenskomst, løntrin og tillæg. Brug dem til at tjekke, om din løn er rigtig, og brug vores beregner til at se, hvad lønnen giver udbetalt.
 

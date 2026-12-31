@@ -23,10 +23,11 @@
       var timer = dec($("tl-timer").value) || 37;
       var perMd = timer * 52 / 12;
       var kirke = $("tl-kirke").checked;
+      var aar = $("tl-aar") ? $("tl-aar").value : L.RATES.year;
       // Timeløn -> månedsløn
       var tl = dec($("tl-timeloen").value);
       var md = tl * perMd;
-      var r = L.calc({ brutto: md, kommune: sel.value, kirke: kirke, timer: timer, pension: 0 });
+      var r = L.calc({ brutto: md, kommune: sel.value, kirke: kirke, timer: timer, pension: 0, aar: aar });
       $("tl-md").textContent = kr(md);
       $("tl-a").innerHTML = "<div><dt>Timer pr. måned</dt><dd>" + perMd.toLocaleString("da-DK", { maximumFractionDigits: 2 }) + "</dd></div>" +
         "<div><dt>Årsløn før skat</dt><dd>" + kr(md * 12) + "</dd></div>" +
@@ -35,7 +36,7 @@
       // Månedsløn -> timeløn
       var md2 = num($("tl-maanedsloen").value);
       var t2 = perMd > 0 ? md2 / perMd : 0;
-      var r2 = L.calc({ brutto: md2, kommune: sel.value, kirke: kirke, timer: timer, pension: 0 });
+      var r2 = L.calc({ brutto: md2, kommune: sel.value, kirke: kirke, timer: timer, pension: 0, aar: aar });
       $("tl-time").textContent = kr2(t2);
       $("tl-b").innerHTML = "<div><dt>Udbetalt pr. måned ca.</dt><dd>" + kr(r2.nettoMd) + "</dd></div>" +
         "<div><dt>Udbetalt pr. time ca.</dt><dd>" + kr2(perMd > 0 ? r2.nettoMd / perMd : 0) + "</dd></div>";

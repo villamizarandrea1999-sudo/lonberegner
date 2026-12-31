@@ -2,19 +2,19 @@
 """Bygger lonberegner.dk: content/*.md + static/ -> dist/ (forside med lønberegner, blog, kategorier, artikler, RSS, sitemap)."""
 import hashlib
 import html, json, re, shutil
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 import markdown
 
 SITE = {
     "name": "Lønberegner",
     "url": "https://lonberegner.dk",
-    "tagline": "Din guide til løn, skat og pension – med en gratis lønberegner opdateret med satserne for 2026.",
+    "tagline": "Din guide til løn, skat og pension – med en gratis lønberegner opdateret med satserne for 2027.",
     # Navngiven skribent: udfyld når der er en rigtig person, fx
     # {"name": "Fornavn Efternavn", "bio": "Kort bio …", "url": "/om-os/"}. Indtil da bruges redaktionen.
     "author": None,
-    "home_title": "Lønberegner 2026 – hvad får jeg udbetalt efter skat?",
-    "home_description": "Hvad får jeg udbetalt? Gratis lønberegner 2026: se din løn efter skat i alle 98 kommuner – med AM-bidrag, skat, pension og fradrag.",
+    "home_title": "Lønberegner 2027 – hvad får jeg udbetalt efter skat?",
+    "home_description": "Hvad får jeg udbetalt? Gratis lønberegner 2027: se din løn efter skat i alle 98 kommuner – med AM-bidrag, skat, pension og fradrag.",
     "lang": "da-DK",       # dansk, rettet mod Danmark
     "country": "DK",
     # Google Analytics 4: skift til jeres rigtige måle-ID. Så længe der står XXXXXXX, indlæses ingen sporing.
@@ -25,6 +25,9 @@ SITE = {
 ACTIVE_CATS = set()  # kategorier med mindst én publiceret artikel (sættes i build())
 # Værktøjssider i menuen efter "Lønberegner" (slug: menunavn) – vises kun, når siden er publiceret
 TOOLS = {"skatteberegner": "Skatteberegner"}
+# Flyttede sider (gammel slug -> ny sti). Gamle sider bliver til omdirigeringer og står ikke i sitemap.
+REDIRECTS = {"kommuneskat-2026": "/kommuneskat/", "mellemskat-topskat-2026": "/mellemskat-topskat/",
+             "atp-bidrag-2026": "/atp-bidrag/"}
 ACTIVE_TOOLS = set()
 # Fagsider: hub-siden får menupunktet "Fag" efter "Blog"; artikler med `fag:` i front matter vises som kort på hubben
 FAG_HUB = "loenberegner-fag"
@@ -180,8 +183,78 @@ def traek_table():
     return "\n".join(lines)
 
 
+# ---------- Lønningsdage: sidste bankdag i måneden, regnet ud fra danske helligdage og banklukkedage ----------
+MAANEDER = ["januar", "februar", "marts", "april", "maj", "juni", "juli", "august", "september", "oktober",
+            "november", "december"]
+UGEDAGE = ["mandag", "tirsdag", "onsdag", "torsdag", "fredag", "lørdag", "søndag"]
+
+
+def paaskedag(year):
+    """Påskedag (gregoriansk kalender, anonym algoritme)."""
+    a, b, c = year % 19, year // 100, year % 100
+    d, e = b // 4, b % 4
+    f = (b + 8) // 25
+    g = (b - f + 1) // 3
+    h = (19 * a + b - d - g + 15) % 30
+    i, k = c // 4, c % 4
+    l = (32 + 2 * e + 2 * i - h - k) % 7
+    m = (a + 11 * h + 22 * l) // 451
+    month = (h + l - 7 * m + 114) // 31
+    return date(year, month, (h + l - 7 * m + 114) % 31 + 1)
+
+
+def banklukkedage(year):
+    """Dage, hvor bankerne holder lukket (ud over weekender) – som Danmarks Nationalbanks liste over banklukkedage:
+    helligdage samt fredag efter Kristi himmelfart, grundlovsdag, juleaften og nytårsaften."""
+    e = paaskedag(year)
+    d = {date(year, 1, 1): "nytårsdag", e - timedelta(3): "skærtorsdag", e - timedelta(2): "langfredag",
+         e: "påskedag", e + timedelta(1): "2. påskedag", e + timedelta(39): "Kristi himmelfartsdag",
+         e + timedelta(40): "banklukkedag", e + timedelta(49): "pinsedag", e + timedelta(50): "2. pinsedag",
+         date(year, 6, 5): "grundlovsdag", date(year, 12, 24): "juleaftensdag", date(year, 12, 25): "juledag",
+         date(year, 12, 26): "2. juledag", date(year, 12, 31): "banklukkedag (nytårsaften)"}
+    return d
+
+
+def loenningsdage(year):
+    """[(måned, lønningsdag, grund til at den ikke er den sidste dag i måneden)] – sidste bankdag i hver måned."""
+    luk = banklukkedage(year)
+    out = []
+    for mo in range(1, 13):
+        last = (date(year, mo + 1, 1) if mo < 12 else date(year + 1, 1, 1)) - timedelta(1)
+        d, why = last, ""
+        while d.weekday() >= 5 or d in luk:
+            if d == last:
+                why = f"{d.day}. {MAANEDER[mo - 1]} er en {UGEDAGE[d.weekday()]}" if d.weekday() >= 5 and d not in luk \
+                    else f"{d.day}. {MAANEDER[mo - 1]} er {luk[d]}"
+            d -= timedelta(1)
+        out.append((mo, d, why))
+    return out
+
+
+# Statens lønudbetaling (Økonomistyrelsen, "Kørselsplan Løn og Pension 2027", dispositionsdato ved 2. lønkørsel).
+# Bruges kun som kontrol af beregningen ovenfor.
+STATENS_LOENDAGE = {2027: ["29/1", "26/2", "31/3", "30/4", "31/5", "30/6", "30/7", "31/8", "30/9", "29/10", "30/11", "30/12"]}
+
+
+def loenningsdage_table(year):
+    rows = loenningsdage(year)
+    if year in STATENS_LOENDAGE and [f"{d.day}/{d.month}" for _, d, _ in rows] != STATENS_LOENDAGE[year]:
+        WARNINGS.append(f"Lønningsdage {year} passer ikke med statens kørselsplan – tjek helligdage/banklukkedage")
+    lines = [f"| Måned {year} | Lønningsdag | Ugedag | Bemærkning |", "|---|---|---|---|"]
+    lines += [f"| {MAANEDER[mo - 1].capitalize()} | {d.day}. {MAANEDER[mo - 1]} | {UGEDAGE[d.weekday()].capitalize()} | "
+              f"{('Rykket frem: ' + why) if why else 'Sidste dag i måneden'} |" for mo, d, why in rows]
+    return "\n".join(lines)
+
+
+def banklukkedage_liste(year):
+    luk = sorted((d, n) for d, n in banklukkedage(year).items() if d.weekday() < 5)
+    return "\n".join(f"- {d.day}. {MAANEDER[d.month - 1]} ({UGEDAGE[d.weekday()]}): {n}" for d, n in luk)
+
+
 # Pladsholdere i Markdown, der udfyldes ved bygning
-PLACEHOLDERS = {"{{kommuner_tabel}}": kommuner_table, "{{traekprocent_tabel}}": traek_table}
+PLACEHOLDERS = {"{{kommuner_tabel}}": kommuner_table, "{{traekprocent_tabel}}": traek_table,
+                "{{loenningsdage_2027}}": lambda: loenningsdage_table(2027),
+                "{{banklukkedage_2027}}": lambda: banklukkedage_liste(2027)}
 
 
 # ---------- Indlæsning ----------
@@ -314,7 +387,7 @@ def page(title, description, path, content, extra_head="", og_image=None, body_c
 <header class="masthead">
   <div class="wrap mast-brand">
     {brand}
-    <p class="mast-tag">Din guide til løn, skat og pension · Opdateret med satserne for 2026</p>
+    <p class="mast-tag">Din guide til løn, skat og pension · Opdateret med satserne for 2027</p>
   </div>
 </header>
 <nav class="nav" aria-label="Menu"><div class="wrap nav-inner">{nav}</div></nav>
@@ -327,7 +400,7 @@ def page(title, description, path, content, extra_head="", og_image=None, body_c
     <p>{SITE['tagline']}</p></div>
     <nav class="foot-links" aria-label="Sidefod">
       <a href="/blog/">Blog</a><a href="/om-os/">Om os</a><a href="/kontakt/">Kontakt</a>
-      <a href="/privatlivspolitik/">Privatlivspolitik</a><a href="/rss.xml">RSS</a>
+      <a href="/privatlivspolitik/">Privatlivspolitik</a><a href="/om-os/#link-til-os">Link til os</a><a href="/rss.xml">RSS</a>
     </nav>
   </div>
   <p class="wrap disclaimer">Beregningerne er vejledende. Din præcise skat finder du på <a href="https://skat.dk/" rel="noopener">skat.dk</a>.</p>
@@ -413,7 +486,7 @@ def section_head(title, href=None, tag="h2"):
 
 
 def calc_box():
-    return """<div class="widget calc-cta"><p class="cta-kicker">Lønberegner 2026</p><p class="cta-title">Beregn din løn</p>
+    return """<div class="widget calc-cta"><p class="cta-kicker">Lønberegner 2027</p><p class="cta-title">Beregn din løn</p>
   <p>Se hvad du får udbetalt efter AM-bidrag, skat og pension – i din egen kommune.</p>
   <a class="cta-btn" href="/#lonberegner">Til lønberegneren →</a></div>"""
 
@@ -509,6 +582,13 @@ def toc_html(p):
     return f'<details class="toc" open><summary>Indhold</summary><ol>{items}</ol></details>'
 
 
+def aar_select(prefix):
+    """Lille valg af skatteår (standard = nyeste år i lonberegner.js; 2026 til årsopgørelsen)."""
+    cur = int(RATES["year"])
+    return (f'<div class="f"><label for="{prefix}-aar">Skatteår</label><select id="{prefix}-aar">'
+            f'<option value="{cur}" selected>{cur}</option><option value="{cur - 1}">{cur - 1} (årsopgørelsen)</option></select></div>')
+
+
 def calculator_html(brutto=None):
     """Formular og resultatboks; static/tools/lonberegner.js regner og udfylder resultatet.
     brutto: forudfyldt månedsløn (fx på fagsiderne); standard 40.000 kr."""
@@ -526,6 +606,7 @@ def calculator_html(brutto=None):
   <div class="f"><label for="lb-kommune">Kommune</label><select id="lb-kommune">{opts}</select></div>
   <div class="f"><label for="lb-fradrag">Andre fradrag (kr./år)</label><input id="lb-fradrag" inputmode="decimal" value="0" autocomplete="off">
     <small>Kørsel, fagforening, a-kasse</small></div>
+  {aar_select('lb')}
   <label class="chk f-wide"><input type="checkbox" id="lb-kirke" checked> Medlem af folkekirken</label>
 </form>
 <div class="calc-result" aria-live="polite">
@@ -533,7 +614,7 @@ def calculator_html(brutto=None):
     <p class="res-per">pr. måned</p><p class="res-sub" id="lb-sub"></p></div>
   <p class="res-deltid" id="lb-deltid" hidden></p>
   <noscript><p class="res-note">Slå JavaScript til i din browser for at bruge lønberegneren.</p></noscript>
-  <div class="table-wrap"><table class="res-table"><thead><tr><th scope="col">2026</th><th scope="col">Pr. måned</th><th scope="col">Pr. år</th></tr></thead>
+  <div class="table-wrap"><table class="res-table"><thead><tr><th scope="col" id="lb-aar-th">Skatteår 2027</th><th scope="col">Pr. måned</th><th scope="col">Pr. år</th></tr></thead>
     <tbody id="lb-rows"></tbody><tfoot id="lb-total"></tfoot></table></div>
   <p class="res-note" id="lb-note">Beregningen er vejledende – din præcise skat står i din forskudsopgørelse på skat.dk.</p>
 </div>
@@ -549,6 +630,7 @@ def timeloen_html():
   <div class="f"><label for="tl-maanedsloen">Eller: månedsløn (kr.)</label><input id="tl-maanedsloen" inputmode="decimal" value="40.000" autocomplete="off"></div>
   <div class="f"><label for="tl-timer">Timer pr. uge</label><input id="tl-timer" inputmode="decimal" value="37" autocomplete="off"><small>37 timer = 160,33 timer pr. måned</small></div>
   <div class="f"><label for="tl-kommune">Kommune</label><select id="tl-kommune">{opts}</select></div>
+  {aar_select('tl')}
   <label class="chk f-wide"><input type="checkbox" id="tl-kirke"> Medlem af folkekirken</label>
 </form>
 <div class="tl-tool calc-result" aria-live="polite">
@@ -558,7 +640,7 @@ def timeloen_html():
     <dl class="tl-list" id="tl-b"></dl></div>
 </div>
 <noscript><p class="res-note">Slå JavaScript til i din browser for at bruge beregneren.</p></noscript>
-<p class="res-note">Udbetalt er beregnet med lønberegnerens motor: satserne for 2026, ATP efter dit timetal og uden pension. Beregningen er vejledende.</p>
+<p class="res-note">Udbetalt er beregnet med lønberegnerens motor: satserne for det valgte skatteår (standard 2027), ATP efter dit timetal og uden pension. Beregningen er vejledende.</p>
 </section>"""
 
 
@@ -571,6 +653,7 @@ def loentjek_html():
   <div class="f"><label for="lt-lon">Din månedsløn før skat (kr.)</label><input id="lt-lon" inputmode="decimal" value="40.000" autocomplete="off">
     <small>Fuld tid, uden pension</small></div>
   <div class="f"><label for="lt-kommune">Kommune</label><select id="lt-kommune">{opts}</select></div>
+  {aar_select('lt')}
   <label class="chk f-wide"><input type="checkbox" id="lt-kirke"> Medlem af folkekirken</label>
 </form>
 <div class="calc-result" aria-live="polite">
@@ -579,7 +662,7 @@ def loentjek_html():
   <p class="res-note" id="lt-src"></p>
 </div>
 <noscript><p class="res-note">Slå JavaScript til i din browser for at bruge løntjekket.</p></noscript>
-<p class="res-note">Løn efter skat er beregnet med lønberegnerens motor: satserne for 2026, fuld tid og uden pension. Løntjekket er vejledende.</p>
+<p class="res-note">Løn efter skat er beregnet med lønberegnerens motor: satserne for det valgte skatteår (standard 2027), fuld tid og uden pension. Løntjekket er vejledende.</p>
 </section>"""
 
 
@@ -594,6 +677,7 @@ def traekprocent_html():
   <div class="f"><label for="tp-kommune">Kommune</label><select id="tp-kommune">{opts}</select></div>
   <div class="f"><label for="tp-fradrag">Andre fradrag (kr./år)</label><input id="tp-fradrag" inputmode="decimal" value="0" autocomplete="off">
     <small>Kørsel, fagforening, renter</small></div>
+  {aar_select('tp')}
   <label class="chk f-wide"><input type="checkbox" id="tp-kirke"> Medlem af folkekirken</label>
 </form>
 <div class="calc-result" aria-live="polite">
@@ -601,7 +685,7 @@ def traekprocent_html():
   <dl class="tl-list" id="tp-list"></dl>
 </div>
 <noscript><p class="res-note">Slå JavaScript til i din browser for at bruge beregneren.</p></noscript>
-<p class="res-note">Skøn beregnet med lønberegnerens motor og satserne for 2026 (fuld tid, uden pension). Din præcise trækprocent og dit månedsfradrag står i din forskudsopgørelse på skat.dk.</p>
+<p class="res-note">Skøn beregnet med lønberegnerens motor og satserne for det valgte skatteår (standard 2027, fuld tid, uden pension). Din præcise trækprocent og dit månedsfradrag står i din forskudsopgørelse på skat.dk.</p>
 </section>"""
 
 
@@ -617,6 +701,7 @@ def dagpenge_html():
   <div class="f"><label for="dp-forsikring">Forsikring</label><select id="dp-forsikring"><option value="fuld">Fuldtidsforsikret</option><option value="deltid">Deltidsforsikret</option></select></div>
   <div class="f"><label for="dp-kommune">Kommune</label><select id="dp-kommune">{opts}</select></div>
   <label class="chk f-wide"><input type="checkbox" id="dp-besk"> Med beskæftigelsestillæg (i starten af ledigheden, hvis du har ret til det)</label>
+  {aar_select('dp')}
   <label class="chk f-wide"><input type="checkbox" id="dp-kirke"> Medlem af folkekirken</label>
 </form>
 <div class="calc-result" aria-live="polite">
@@ -624,7 +709,7 @@ def dagpenge_html():
   <dl class="tl-list" id="dp-list"></dl>
 </div>
 <noscript><p class="res-note">Slå JavaScript til i din browser for at bruge beregneren.</p></noscript>
-<p class="res-note">Skøn med satserne for 2026 for en hel måned med dagpenge. Ingen andre fradrag (fx a-kassekontingent). Din a-kasse beregner din præcise sats.</p>
+<p class="res-note">Skøn med satserne for det valgte år (standard 2027) for en hel måned med dagpenge. Ingen andre fradrag (fx a-kassekontingent). Din a-kasse beregner din præcise sats.</p>
 </section>"""
 
 
@@ -759,16 +844,16 @@ def build():
     fag_row = (f'<section class="paper-sec">{section_head("Lønberegner for dit fag", f"/{FAG_HUB}/" if FAG_HUB in slugs else None)}'
                '<div class="fag-row">' + "".join('<a href="/' + q["slug"] + '/">' + esc(q["fag"]) + '</a>' for q in fag)
                + '</div></section>') if fag else ""
-    lead = "Se hvad du får udbetalt efter AM-bidrag, skat og pension – med satserne for 2026 i alle 98 kommuner."
+    lead = "Se hvad du får udbetalt efter AM-bidrag, skat og pension – med satserne for 2027 i alle 98 kommuner. Skatteår 2026 kan også vælges."
     home = f"""<section class="front">
   <div class="front-main">
-    <p class="kicker">Gratis lønberegner 2026</p>
+    <p class="kicker">Gratis lønberegner 2027</p>
     <h2 class="front-title">Beregn din løn efter skat</h2>
     <p class="front-lead">{lead}</p>
     {calculator_html()}
   </div>
   <div class="front-left"><div class="col-list">{left}</div>{rates_box()}</div>
-  <div class="front-right"><div class="col-list">{right}</div>{kommune_box("/kommuneskat-2026/" if "kommuneskat-2026" in slugs else "")}</div>
+  <div class="front-right"><div class="col-list">{right}</div>{kommune_box("/kommuneskat/#ranking" if "kommuneskat" in slugs else "")}</div>
 </section>
 {table}
 {'<section class="paper-sec">' + section_head("Blog", "/blog/") + '<div class="grid4">' + "".join(card(p) for p in posts[:8]) + '</div></section>' if posts else ''}
@@ -785,7 +870,7 @@ def build():
              "logo": f"{base}/icon-192.png",
              "areaServed": {"@type": "Country", "name": "Danmark", "identifier": SITE["country"]},
              "knowsLanguage": SITE["lang"]},
-            {"@type": "WebApplication", "@id": f"{base}/#lonberegner", "name": "Lønberegner 2026",
+            {"@type": "WebApplication", "@id": f"{base}/#lonberegner", "name": "Lønberegner 2027",
              "url": f"{base}/", "applicationCategory": "FinanceApplication", "operatingSystem": "Alle",
              "browserRequirements": "Kræver JavaScript", "inLanguage": SITE["lang"],
              "description": SITE["home_description"],
@@ -797,7 +882,7 @@ def build():
                     f"{site_schema}\n{how_faq}\n{calc_tag}", body_class="home"))
 
     # Blog: alle artikler, nyeste først
-    blog_intro = "Artikler om løn, skat, pension og privatøkonomi – skrevet ud fra de officielle satser for 2026."
+    blog_intro = "Artikler om løn, skat, pension og privatøkonomi – skrevet ud fra de officielle satser for 2027."
     write("/blog/", page(page_title("Blog om løn, skat og pension"), "Alle artikler fra Lønberegner om løn efter skat, AM-bidrag, kommuneskat, mellemskat, topskat, ATP og pension.",
                          "/blog/", f'{crumbs([("Forside", "/"), ("Blog", "/blog/")])}'
                          f'<header class="page-head"><h1>Blog</h1><p class="front-lead">{blog_intro}</p></header>'
@@ -810,7 +895,7 @@ def build():
         body = "".join(card(p) for p in items) or '<p class="empty">Ingen artikler endnu – snart her!</p>'
         noindex = "" if items else '<meta name="robots" content="noindex">'  # tom kategori: findes, men indekseres ikke
         cat_md = ROOT / "content" / "categories" / f"{k}.md"
-        h1, desc, intro_html = v, f"Artikler om {v.lower()} – forklaret med satserne for 2026.", ""
+        h1, desc, intro_html = v, f"Artikler om {v.lower()} – forklaret med satserne for 2027.", ""
         seo_title = ""
         if cat_md.exists():
             c = parse(cat_md)
@@ -854,6 +939,14 @@ def build():
     write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
           + "".join(f"<url><loc>{SITE['url']}{u}</loc><lastmod>{d:%Y-%m-%d}</lastmod></url>" for u, d in entries) + "</urlset>")
     write("/robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE['url']}/sitemap.xml\n")
+
+    # Gamle URL'er med årstal -> nye URL'er uden årstal (GitHub Pages har ingen 301: meta refresh + canonical)
+    for old, new in REDIRECTS.items():
+        url = SITE["url"] + new
+        write(f"/{old}/", f'''<!DOCTYPE html><html lang="da"><head><meta charset="utf-8"><title>Flyttet til {esc(url)}</title>
+<link rel="canonical" href="{url}"><meta http-equiv="refresh" content="0; url={new}">
+<script>location.replace("{new}" + location.hash)</script></head>
+<body><p>Siden er flyttet: <a href="{new}">{esc(url)}</a></p></body></html>''')
 
     print(f"Bygget: {len(posts)} artikler, {len(pages)} sider, {len(KOMMUNER)} kommuner -> {DIST}")
     for w in WARNINGS:

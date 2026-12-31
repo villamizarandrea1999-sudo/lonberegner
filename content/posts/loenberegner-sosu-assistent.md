@@ -1,28 +1,28 @@
 ---
-title: SOSU-assistent løn 2026 – hvad tjener en SOSU-assistent?
-description: SOSU-assistent løn 2026: medianløn ca. 45.550 kr. inkl. pension, grundløn og løntrin i kommunen, løn ved 30, 32 og 37 timer, tillæg og løn efter skat.
+title: SOSU-assistent løn 2027 – hvad tjener en SOSU-assistent?
+description: SOSU-assistent løn 2027: medianløn ca. 45.550 kr. inkl. pension, grundløn og løntrin i kommunen, løn ved 30, 32 og 37 timer, tillæg og løn efter skat.
 date: 2026-12-27
 category: loen
 sponsored: false
 calculator: true
 brutto: 40200
 fag: SOSU-assistent
-h1: SOSU-assistent løn 2026 – lønberegner
+h1: SOSU-assistent løn 2027 – lønberegner
 crumb: SOSU-assistent
 image: /img/loenberegner-sosu-assistent.webp
 image_alt: Plejer strikker sammen med to ældre beboere ved et bord
 image_credit: Age Cymru
 image_credit_url: https://unsplash.com/@agecymru
 image_source: https://unsplash.com/photos/D394dKgOjec
-updated: 2026-12-29
+updated: 2026-12-31
 ---
-Hvad er **lønnen for en SOSU-assistent** (social- og sundhedsassistent, SSA) i 2026? Offentligt ansatte SOSU-assistenter havde en **medianløn på ca. 45.550 kr. om måneden** inkl. pension og tillæg ved fuld tid. Som nyuddannet i en kommune starter du på en **grundløn på ca. 29.580–31.100 kr.** om måneden før skat og uden pension, afhængigt af hvor i landet du arbejder.
+Hvad er **lønnen for en SOSU-assistent** (social- og sundhedsassistent, SSA) i 2027? Offentligt ansatte SOSU-assistenter havde en **medianløn på ca. 45.550 kr. om måneden** inkl. pension og tillæg ved fuld tid. Som nyuddannet i en kommune starter du på en **grundløn på ca. 29.580–31.100 kr.** om måneden før skat og uden pension, afhængigt af hvor i landet du arbejder.
 
-Med **lønberegneren** ovenfor kan du se, hvad du får udbetalt efter skat. Den er udfyldt med **40.200 kr. om måneden** – omtrent medianlønnen uden pension. Skriv din egen løn, dine timer og din kommune, så får du dit eget tal med satserne for 2026.
+Med **lønberegneren** ovenfor kan du se, hvad du får udbetalt efter skat. Den er udfyldt med **40.200 kr. om måneden** – omtrent medianlønnen uden pension. Skriv din egen løn, dine timer og din kommune, så får du dit eget tal med satserne for 2027.
 
 ## Hvad tjener en SOSU-assistent?
 
-Ifølge Danmarks Statistik var **medianlønnen for offentligt ansatte social- og sundhedsassistenter ca. 45.553 kr. om måneden** i 2025 ved fuld tid. Tallet er inklusive pension, tillæg og genetillæg for aften-, nat- og weekendarbejde, men uden overtid. Uden pension svarer det til ca. **40.245 kr.**, og det giver ca. **26.713 kr. udbetalt** om måneden i København uden kirkeskat.
+Ifølge Danmarks Statistik var **medianlønnen for offentligt ansatte social- og sundhedsassistenter ca. 45.553 kr. om måneden** i 2025 ved fuld tid. Tallet er inklusive pension, tillæg og genetillæg for aften-, nat- og weekendarbejde, men uden overtid. Uden pension svarer det til ca. **40.245 kr.**, og det giver ca. **26.762 kr. udbetalt** om måneden i København uden kirkeskat.
 
 Medianen ligger et godt stykke over grundlønnen, fordi mange SOSU-assistenter har lokale tillæg og arbejder aften, nat og weekend.
 
@@ -49,11 +49,11 @@ Mange SOSU-assistenter arbejder på deltid. Lønnen på deltid er fuldtidslønne
 
 | Timer pr. uge | Grundløn, område 0 | Grundløn, område 4 | Efter 10 år, område 4 | Udbetalt (grundløn, område 4) |
 |---|---|---|---|---|
-| 30 timer | 23.983 kr. | 25.216 kr. | 29.003 kr. | ca. 17.330 kr. |
-| 32 timer | 25.582 kr. | 26.897 kr. | 30.937 kr. | ca. 18.382 kr. |
-| 37 timer (fuld tid) | 29.580 kr. | 31.099 kr. | 35.771 kr. | ca. 21.005 kr. |
+| 30 timer | 23.983 kr. | 25.216 kr. | 29.003 kr. | ca. 17.372 kr. |
+| 32 timer | 25.582 kr. | 26.897 kr. | 30.937 kr. | ca. 18.431 kr. |
+| 37 timer (fuld tid) | 29.580 kr. | 31.099 kr. | 35.771 kr. | ca. 21.054 kr. |
 
-*Kilde: FOA, Lønmagasin for kommunalt ansatte pr. 1. oktober 2026 (deltid: fuldtidsløn ÷ 37 × timetal). Løn før skat og uden pension. Udbetalt er beregnet med [lønberegneren](/): satserne for 2026, København (23,39 %), ingen kirkeskat, ATP efter timetal og ingen andre fradrag.*
+*Kilde: FOA, Lønmagasin for kommunalt ansatte pr. 1. oktober 2026 (deltid: fuldtidsløn ÷ 37 × timetal). Løn før skat og uden pension. Udbetalt er beregnet med [lønberegneren](/): satserne for 2027, København (23,39 %), ingen kirkeskat, ATP efter timetal og ingen andre fradrag.*
 
 Skriv dit eget timetal i feltet "Timer pr. uge" i beregneren øverst, så regner den ATP efter dine timer og viser, hvad lønnen svarer til ved fuld tid.
 
@@ -86,12 +86,12 @@ Eksempel: Med grundlønnen i område 4 er timelønnen ca. 193,97 kr. (31.099,35 
 
 | Eksempel | Løn før skat | Ca. udbetalt pr. måned |
 |---|---|---|
-| Nyuddannet, område 0 | 29.580 kr. | 20.056 kr. |
-| Nyuddannet, område 4 | 31.099 kr. | 21.005 kr. |
-| Efter 10 år, område 4 | 35.771 kr. | 23.921 kr. |
-| Median, offentligt ansatte (uden pension) | 40.245 kr. | 26.713 kr. |
+| Nyuddannet, område 0 | 29.580 kr. | 20.106 kr. |
+| Nyuddannet, område 4 | 31.099 kr. | 21.054 kr. |
+| Efter 10 år, område 4 | 35.771 kr. | 23.970 kr. |
+| Median, offentligt ansatte (uden pension) | 40.245 kr. | 26.762 kr. |
 
-*Kilde: FOA, Lønmagasin pr. 1. oktober 2026, og Danmarks Statistik, LONSOFFR 2025 (median). Udbetalt er beregnet med lønberegneren: satserne for 2026, fuld tid (37 timer), kommuneskat i København (23,39 %), ingen kirkeskat, ingen egen pension og ingen andre fradrag.*
+*Kilde: FOA, Lønmagasin pr. 1. oktober 2026, og Danmarks Statistik, LONSOFFR 2025 (median). Udbetalt er beregnet med lønberegneren: satserne for 2027, fuld tid (37 timer), kommuneskat i København (23,39 %), ingen kirkeskat, ingen egen pension og ingen andre fradrag.*
 
 Med 26,30 % i kommuneskat bliver udbetalingen ca. 580–790 kr. lavere om måneden ved disse lønninger. Er du SOSU-hjælper, kan du se dit lønforløb under [SOSU-hjælper løn](/loenberegner-sosu-hjaelper/). Overvejer du at læse videre, kan du sammenligne med [sygeplejerske løn](/loenberegner-sygeplejerske/).
 
@@ -111,7 +111,7 @@ En nyuddannet SOSU-assistent i en kommune starter på løntrin 24 plus tillæg: 
 
 ### Hvad får en SOSU-assistent udbetalt på 32 timer?
 
-Med grundlønnen i område 4 er lønnen på 32 timer ca. 26.897 kr. før skat, og det giver ca. 18.382 kr. udbetalt i København uden kirkeskat. Genetillæg for aften, nat og weekend kommer oveni.
+Med grundlønnen i område 4 er lønnen på 32 timer ca. 26.897 kr. før skat, og det giver ca. 18.431 kr. udbetalt i København uden kirkeskat. Genetillæg for aften, nat og weekend kommer oveni.
 
 ### Hvad er tillægget for aften og nat som SOSU-assistent?
 

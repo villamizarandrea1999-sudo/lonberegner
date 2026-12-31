@@ -1,5 +1,5 @@
 ---
-title: Timeløn til månedsløn 2026 – beregner og tabel
+title: Timeløn til månedsløn 2027 – beregner og tabel
 description: Omregn timeløn til månedsløn – og omvendt. Ved 37 timer om ugen ganger du timelønnen med 160,33. Se tabel fra 150 til 400 kr. i timen og løn efter skat.
 date: 2026-12-06
 category: loen
@@ -12,9 +12,9 @@ image_alt: Vægur på en blå væg i skrå sollys
 image_credit: Renel Wackett
 image_credit_url: https://unsplash.com/@renelwackett
 image_source: https://unsplash.com/photos/_BK4gpog-G4
-updated: 2026-12-29
+updated: 2026-12-31
 ---
-Vil du regne **timeløn til månedsløn**, ganger du timelønnen med dine timer pr. uge, med 52 uger og dividerer med 12 måneder. Arbejder du fuld tid (37 timer om ugen), svarer det til at gange timelønnen med **160,33 timer**. En timeløn på 200 kr. giver altså ca. **32.067 kr. om måneden** før skat – og ca. 21.609 kr. udbetalt i København uden kirkeskat og pension.
+Vil du regne **timeløn til månedsløn**, ganger du timelønnen med dine timer pr. uge, med 52 uger og dividerer med 12 måneder. Arbejder du fuld tid (37 timer om ugen), svarer det til at gange timelønnen med **160,33 timer**. En timeløn på 200 kr. giver altså ca. **32.067 kr. om måneden** før skat – og ca. 21.658 kr. udbetalt i København uden kirkeskat og pension.
 
 Brug beregneren ovenfor til at omregne begge veje: fra timeløn til månedsløn og fra månedsløn til timeløn. Den viser også, hvad du ca. får udbetalt efter skat, fordi den bruger samme motor som vores [lønberegner](/).
 
@@ -38,19 +38,19 @@ Tabellen viser månedslønnen før skat ved 37 timer om ugen og det beløb, du c
 
 | Timeløn | Månedsløn før skat | Ca. udbetalt pr. måned |
 |---|---|---|
-| 150 kr. | 24.050 kr. | 16.591 kr. |
-| 175 kr. | 28.058 kr. | 19.107 kr. |
-| 200 kr. | 32.067 kr. | 21.609 kr. |
-| 225 kr. | 36.075 kr. | 24.111 kr. |
-| 250 kr. | 40.083 kr. | 26.612 kr. |
-| 275 kr. | 44.092 kr. | 29.036 kr. |
-| 300 kr. | 48.100 kr. | 31.418 kr. |
-| 325 kr. | 52.108 kr. | 33.800 kr. |
-| 350 kr. | 56.117 kr. | 36.183 kr. |
-| 375 kr. | 60.125 kr. | 38.431 kr. |
-| 400 kr. | 64.133 kr. | 40.536 kr. |
+| 150 kr. | 24.050 kr. | 16.632 kr. |
+| 175 kr. | 28.058 kr. | 19.156 kr. |
+| 200 kr. | 32.067 kr. | 21.658 kr. |
+| 225 kr. | 36.075 kr. | 24.160 kr. |
+| 250 kr. | 40.083 kr. | 26.661 kr. |
+| 275 kr. | 44.092 kr. | 29.122 kr. |
+| 300 kr. | 48.100 kr. | 31.504 kr. |
+| 325 kr. | 52.108 kr. | 33.886 kr. |
+| 350 kr. | 56.117 kr. | 36.269 kr. |
+| 375 kr. | 60.125 kr. | 38.634 kr. |
+| 400 kr. | 64.133 kr. | 40.739 kr. |
 
-*Forudsætninger: 37 timer om ugen (160,33 timer om måneden), satserne for 2026, kommuneskat i København (23,39 %), ingen kirkeskat, ingen egen pension og fuldt ATP-bidrag (99 kr. om måneden). Har du pension, kirkeskat eller bor du i en anden kommune, bliver udbetalingen en anden – skriv dine egne tal i beregneren.*
+*Forudsætninger: 37 timer om ugen (160,33 timer om måneden), satserne for 2027, kommuneskat i København (23,39 %), ingen kirkeskat, ingen egen pension og fuldt ATP-bidrag (99 kr. om måneden). Har du pension, kirkeskat eller bor du i en anden kommune, bliver udbetalingen en anden – skriv dine egne tal i beregneren.*
 
 ## Deltid: eksempel med 30 timer om ugen
 
@@ -59,10 +59,12 @@ Arbejder du deltid, ganger du med dine egne timer i stedet for 37. Med 30 timer 
 Eksempel: En timeløn på 200 kr. ved 30 timer om ugen giver:
 
 - **26.000 kr. om måneden** før skat (200 × 130),
-- ca. **17.822 kr. udbetalt** om måneden (København, uden kirkeskat og pension),
+- ca. **17.869 kr. udbetalt** om måneden (København, uden kirkeskat og pension),
 - omregnet til fuld tid svarer det til 32.067 kr. om måneden.
 
-ATP-bidraget følger også dit timetal. Med 30 timer om ugen er du over 117 timer om måneden og betaler derfor stadig det fulde bidrag på 99 kr. Arbejder du under 27 timer om ugen, bliver ATP-bidraget mindre – se satserne i [ATP-bidrag 2026](/atp-bidrag-2026/). Både beregneren her og [lønberegneren](/) regner ATP ud fra dine timer.
+ATP-bidraget følger også dit timetal. Med 30 timer om ugen er du over 117 timer om måneden og betaler derfor stadig det fulde bidrag på 99 kr. Arbejder du under 27 timer om ugen, bliver ATP-bidraget mindre – se satserne i [ATP-bidrag 2027](/atp-bidrag/). Både beregneren her og [lønberegneren](/) regner ATP ud fra dine timer.
+
+Får du månedsløn, kommer den typisk den sidste bankdag i måneden – se alle datoer i [lønningsdag 2027](/loenningsdag-2027/).
 
 ## Hvad tæller med i timelønnen?
 
@@ -82,11 +84,11 @@ En månedsløn ved fuld tid svarer til 160,33 timer. Det kommer af 37 timer om u
 
 ### Hvad er 200 kr. i timen om måneden?
 
-200 kr. i timen giver ca. 32.067 kr. om måneden før skat ved 37 timer om ugen. Efter skat er det ca. 21.609 kr. om måneden i København uden kirkeskat og pension.
+200 kr. i timen giver ca. 32.067 kr. om måneden før skat ved 37 timer om ugen. Efter skat er det ca. 21.658 kr. om måneden i København uden kirkeskat og pension.
 
 ### Hvad er månedslønnen for en timeløn på 190 kr.?
 
-190 kr. i timen svarer til ca. 30.463 kr. om måneden før skat ved fuld tid (190 × 160,33). Efter skat får du ca. 20.608 kr. udbetalt i København uden kirkeskat og pension.
+190 kr. i timen svarer til ca. 30.463 kr. om måneden før skat ved fuld tid (190 × 160,33). Efter skat får du ca. 20.657 kr. udbetalt i København uden kirkeskat og pension.
 
 ### Hvordan regner jeg månedsløn om til timeløn?
 
