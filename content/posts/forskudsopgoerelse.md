@@ -1,7 +1,7 @@
 ---
 title: Skat forskudsopgørelse 2027 – sådan tjekker og retter du den
 description: Skat forskudsopgørelse 2027: åben fra 24. november 2026. Se hvad du skal tjekke i januar, fristerne og hvordan du retter løn og fradrag.
-updated: 2026-12-29
+updated: 2027-01-02
 date: 2026-12-02
 category: guider
 sponsored: false
@@ -104,7 +104,7 @@ Er du i tvivl om, hvad din løn giver efter skat, kan du regne den ud i [lønber
 
 **Lønindkomst:** Din løn står i **felt 201** som din forventede løn for hele året **før AM-bidrag**. Har du fået ny løn, nyt job eller lønstigning, skal du rette beløbet til det, du samlet forventer at tjene i 2027 – ikke din månedsløn. Er du i tvivl om tallet, så [tjek din lønindkomst med lønberegneren](/): skriv din månedsløn, og se løn før og efter skat pr. måned og pr. år.
 
-**Fradrag:** Personfradraget, beskæftigelsesfradraget og jobfradraget beregner Skattestyrelsen automatisk ud fra din indkomst – dem skal du ikke skrive ind. Fradrag som **kørselsfradrag**, **renteudgifter** og **fagforening** skal du derimod selv tjekke, fordi de bygger på sidste års tal. Ændrer de sig, så ret beløbet for hele året. De nye fradrag for motion og undervisning i musik, seniorbeskæftigelse og dagplejere er også med i forskudsopgørelsen for 2027 (se ovenfor). Sådan påvirker fradragene dit [månedsfradrag og din trækprocent](/traekprocent-og-maanedsfradrag/).
+**Fradrag:** Personfradraget, beskæftigelsesfradraget og jobfradraget beregner Skattestyrelsen automatisk ud fra din indkomst – dem skal du ikke skrive ind. Fradrag som **kørselsfradrag**, **renteudgifter** og **fagforening** skal du derimod selv tjekke, fordi de bygger på sidste års tal. Ændrer de sig, så ret beløbet for hele året. Se satserne for 2027, og beregn hvad dine fradrag er værd, på siden om [fradrag](/fradrag/). De nye fradrag for motion og undervisning i musik, seniorbeskæftigelse og dagplejere er også med i forskudsopgørelsen for 2027 (se ovenfor). Sådan påvirker fradragene dit [månedsfradrag og din trækprocent](/traekprocent-og-maanedsfradrag/).
 
 ## Pas på med at skrive en for høj løn
 

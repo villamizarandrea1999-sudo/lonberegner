@@ -1,7 +1,7 @@
 ---
 title: Skatteberegner 2027 – beregn din skat gratis
 description: Skatteberegner 2027: beregn din skat gratis – AM-bidrag, kommuneskat, bundskat, mellemskat og topskat – og se din løn efter skat og skattekort.
-updated: 2026-12-31
+updated: 2027-01-02
 date: 2026-12-02
 category: skat
 sponsored: false
@@ -74,5 +74,6 @@ Beregningen er vejledende og bygger på de officielle satser for 2027. Din præc
 
 ## Se også
 
+- [Fradrag 2027](/fradrag/) – beregn hvad kørselsfradrag, fagforening og renteudgifter er værd
 - [Timeløn til månedsløn](/timeloen-til-maanedsloen/) – omregn timeløn og se løn efter skat
 - [Lønberegner for dit fag](/loenberegner-fag/) – typisk løn for sygeplejersker, læger, pædagoger m.fl.

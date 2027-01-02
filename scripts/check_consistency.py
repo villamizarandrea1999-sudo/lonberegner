@@ -333,6 +333,30 @@ def check_kommuner():
                         fejl(f"Kommune {path}: {r[ki]} kirkeskat {v}, KOMMUNER {kr}")
 
 
+# Officielle dagpengesatser (STAR/Beskæftigelsesministeriet, VEJ nr. 10348 af 1.12.2026, tabel 1 og 4.2).
+# Opdater hvert år fra den nye "Vejledning om satser … arbejdsløshedsforsikringens område".
+DAGPENGE_OFFICIEL = {2027: {"fuld": 22515, "fuldBesk": 26761, "deltid": 15010, "deltidBesk": 17841, "atpTime": 1.42}}
+
+
+def check_dagpenge():
+    S = node_json("const d=require('./static/tools/dagpenge.js');console.log(JSON.stringify(d.SATS))")
+    for aar, o in DAGPENGE_OFFICIEL.items():
+        s = S.get(str(aar))
+        if not s:
+            fejl(f"Dagpenge: dagpenge.js mangler satser for {aar}"); continue
+        got = {"fuld": s["fuld"]["max"], "fuldBesk": s["fuld"]["maxBesk"], "deltid": s["deltid"]["max"],
+               "deltidBesk": s["deltid"]["maxBesk"], "atpTime": s["atpTime"]}
+        for k, v in o.items():
+            if got[k] != v:
+                fejl(f"Dagpenge {aar}: {k} er {got[k]} i dagpenge.js, officielt {v}")
+    cur = max(DAGPENGE_OFFICIEL)
+    hits = [path for path, s2 in PAGES.items() if "dagpenge" in strip(main_html(s2)).lower()
+            and fmt(DAGPENGE_OFFICIEL[cur]["fuld"] - 0) not in strip(main_html(s2))
+            and fmt(S.get(str(cur - 1), {}).get("fuld", {}).get("max", 0)) in strip(main_html(s2))]
+    for path in hits:
+        fejl(f"Dagpenge {path}: nævner {cur - 1}-satsen, men ikke højeste sats {cur} ({fmt(DAGPENGE_OFFICIEL[cur]['fuld'])} kr.)")
+
+
 if __name__ == "__main__":
     if not DIST.exists():
         sys.exit("Kør først: python build.py")
@@ -342,6 +366,7 @@ if __name__ == "__main__":
     check_text()
     check_rates()
     check_kommuner()
+    check_dagpenge()
     for e in dict.fromkeys(errors):
         print("FEJL ", e)
     for r in reviews:

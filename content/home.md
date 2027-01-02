@@ -175,6 +175,10 @@ Med den højeste sats på 22.515 kr. om måneden (2027) får en fuldtidsforsikre
 
 Får du løn den sidste bankdag i måneden, er den første lønningsdag i 2027 fredag den 29. januar. Se alle 12 datoer i vores guide til [lønningsdag 2027](/loenningsdag-2027/).
 
+### Hvordan beregner jeg mine fradrag?
+
+Personfradrag, beskæftigelsesfradrag og jobfradrag er med i lønberegneren. Andre fradrag – fx kørselsfradrag, fagforening, a-kasse og renteudgifter – kan du beregne værdien af i vores [fradragsberegner](/fradrag/).
+
 ### Kan jeg beregne min løn med satserne for 2026?
 
 Ja. Vælg skatteår **2026** i feltet "Skatteår" i lønberegneren, så regner den med satserne og kommuneskatten for 2026 – fx hvis du vil tjekke din årsopgørelse for 2026. Som standard regner beregneren med 2027.

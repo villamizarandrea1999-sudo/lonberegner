@@ -1,7 +1,7 @@
 ---
 title: Trækprocent og månedsfradrag – derfor er din 39 eller 40 %
 description: Hvad er trækprocent og månedsfradrag? Se hvorfor din trækprocent er 39 eller 40 %, hvordan A-skatten beregnes, og hvordan du retter den.
-updated: 2026-12-31
+updated: 2027-01-02
 tool: traekprocent
 date: 2026-12-02
 category: skat
@@ -140,7 +140,7 @@ Nej. AM-bidraget på 8 % trækkes for sig, før A-skatten beregnes. Trækprocent
 
 ### Hvorfor er mit månedsfradrag steget?
 
-Månedsfradraget stiger, når din forventede løn stiger, fordi du får et højere beskæftigelsesfradrag. Det stiger også, hvis du får flere fradrag, fx kørselsfradrag.
+Månedsfradraget stiger, når din forventede løn stiger, fordi du får et højere beskæftigelsesfradrag. Det stiger også, hvis du får flere fradrag, fx kørselsfradrag. Se, hvad dine fradrag er værd, i vores [fradragsberegner](/fradrag/).
 
 ### Hvor finder jeg min trækprocent?
 

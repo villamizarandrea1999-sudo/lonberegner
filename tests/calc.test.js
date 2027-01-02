@@ -53,4 +53,18 @@ for (const b of [30000, 40000, 50000]) for (const kirke of [false, true]) {
   // Barselsdagpenge 2027: 5.195 kr./uge
   assert.ok(Math.abs(calcYdelse({ ydelseMd: 5195 * 52 / 12, atpMd: 1.42 * 160.33 }).nettoMd - 15958) <= 1);
 }
+// Fradrag 2027 (static/tools/fradrag.js): kørsel 2,44/1,22/2,70 kr. pr. km, fagforening højst 7.000, renter +8 % op til 50.000
+{
+  const F = require("../static/tools/fradrag.js");
+  const kbh = (o) => F.beregn(Object.assign({ kommunePct: 23.39, kirkePct: 0 }, o));
+  assert.strictEqual(Math.round(F.koersel(50, 200, false)), 12688);   // (50-24) × 2,44 × 200
+  assert.strictEqual(Math.round(F.koersel(150, 200, false)), 54168);  // 96 × 2,44 + 30 × 1,22
+  assert.strictEqual(Math.round(F.koersel(50, 200, true)), 14040);    // yderkommune 2,70
+  assert.strictEqual(Math.round(F.koersel(20, 200, false)), 0);
+  assert.strictEqual(kbh({ fagforening: 9000 }).fagforening, 7000);
+  assert.strictEqual(Math.round(kbh({ kmDag: 50, dage: 200 }).vaerdiAar), 2968);
+  assert.strictEqual(Math.round(kbh({ renter: 30000 }).vaerdiAar), 9417);
+  assert.strictEqual(Math.round(kbh({ renter: 80000 }).vaerdiAar), 22712);
+  assert.strictEqual(Math.round(kbh({ renter: 80000, gift: true }).vaerdiAar), 25112);
+}
 console.log("OK");

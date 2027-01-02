@@ -64,7 +64,13 @@ def dk_now():
         from zoneinfo import ZoneInfo
         return datetime.now(ZoneInfo("Europe/Copenhagen")).replace(tzinfo=None)
     except Exception:
-        return datetime.now()
+        # Dansk tid ud fra UTC: CET (+1), sommertid (+2) fra sidste søndag i marts til sidste søndag i oktober kl. 01 UTC
+        u = datetime.now(timezone.utc).replace(tzinfo=None)
+
+        def last_sunday(month):
+            d = datetime(u.year, month + 1, 1) - timedelta(days=1)
+            return (d - timedelta(days=(d.weekday() + 1) % 7)).replace(hour=1)
+        return u + timedelta(hours=2 if last_sunday(3) <= u < last_sunday(10) else 1)
 
 
 def da_date(d):
@@ -713,6 +719,33 @@ def dagpenge_html():
 </section>"""
 
 
+def fradrag_html():
+    """Fradragsberegner (indsættes med {{fradrag_beregner}}); static/tools/fradrag.js regner (satser for 2027)."""
+    opts = "".join(f'<option{" selected" if n == "København" else ""}>{esc(n)}</option>' for n, _, _ in KOMMUNER)
+    return f"""<section id="fradrag-beregner" class="calc" aria-label="Beregn dit fradrag">
+<form id="fr-form" class="calc-form" novalidate>
+  <div class="f"><label for="fr-km">Km til og fra arbejde pr. dag</label>
+    <input id="fr-km" inputmode="decimal" value="50" autocomplete="off"><small>Hele turen frem og tilbage</small></div>
+  <div class="f"><label for="fr-dage">Arbejdsdage med kørsel pr. år</label>
+    <input id="fr-dage" inputmode="numeric" value="200" autocomplete="off"><small>Kun dage, hvor du faktisk kører</small></div>
+  <label class="chk f-wide"><input type="checkbox" id="fr-yder"> Jeg bor i en yderkommune eller på en af de småøer, der giver højere sats</label>
+  <div class="f"><label for="fr-fag">Fagforening pr. år (kr.)</label><input id="fr-fag" inputmode="decimal" value="0" autocomplete="off"></div>
+  <div class="f"><label for="fr-akasse">A-kasse pr. år (kr.)</label><input id="fr-akasse" inputmode="decimal" value="0" autocomplete="off"></div>
+  <div class="f"><label for="fr-renter">Renteudgifter pr. år (kr.)</label><input id="fr-renter" inputmode="decimal" value="0" autocomplete="off">
+    <small>Fx renter af boliglån og banklån, minus dine renteindtægter</small></div>
+  <label class="chk f-wide"><input type="checkbox" id="fr-gift"> Gift (grænsen for ekstra rentefradrag er 100.000 kr.)</label>
+  <div class="f"><label for="fr-kommune">Kommune</label><select id="fr-kommune">{opts}</select></div>
+  <label class="chk f-wide"><input type="checkbox" id="fr-kirke"> Medlem af folkekirken</label>
+</form>
+<div class="calc-result" aria-live="polite">
+  <div class="res-head"><p class="res-label">Dine fradrag giver pr. måned ca.</p><p class="res-num" id="fr-md">–</p><p class="res-sub" id="fr-sub"></p></div>
+  <dl class="tl-list" id="fr-list"></dl>
+</div>
+<noscript><p class="res-note">Slå JavaScript til i din browser for at bruge beregneren.</p></noscript>
+<p class="res-note">Skøn med satserne for 2027. Fradragene har kun værdi, hvis du betaler skat – og det ekstra kørselsfradrag for lavere indkomster er ikke med. Din præcise skat står i din forskudsopgørelse på skat.dk.</p>
+</section>"""
+
+
 def fag_cards(posts):
     """Kort til hub-siden /loenberegner-fag/: alle artikler med `fag:` i front matter."""
     items = sorted((q for q in posts if q.get("fag")), key=lambda q: q["fag"])
@@ -744,7 +777,7 @@ def build():
 
     posts = sorted((parse(p) for p in (ROOT / "content/posts").glob("*.md")),
                    key=lambda p: p["date"], reverse=True)
-    today = datetime.now()
+    today = dk_now()
     posts = [p for p in posts if p["date"] <= today]  # fremtidige datoer publiceres automatisk senere
     ACTIVE_CATS.clear()
     ACTIVE_CATS.update(p["category"] for p in posts)  # tomme kategorier skjules i menu, sidebar og sitemap
@@ -791,6 +824,8 @@ def build():
             p["html"] = p["html"].replace("<p>{{traekprocent_beregner}}</p>", traekprocent_html()).replace("{{traekprocent_beregner}}", traekprocent_html())
         if "{{dagpenge_beregner}}" in p["html"]:
             p["html"] = p["html"].replace("<p>{{dagpenge_beregner}}</p>", dagpenge_html()).replace("{{dagpenge_beregner}}", dagpenge_html())
+        if "{{fradrag_beregner}}" in p["html"]:
+            p["html"] = p["html"].replace("<p>{{fradrag_beregner}}</p>", fradrag_html()).replace("{{fradrag_beregner}}", fradrag_html())
         if "{{fag_kort}}" in p["html"]:
             p["html"] = p["html"].replace("<p>{{fag_kort}}</p>", fag_cards(posts)).replace("{{fag_kort}}", fag_cards(posts))
         tool_head = ""
@@ -933,7 +968,13 @@ def build():
     entries = [("/", newest(posts) if posts else today)]
     if posts:
         entries.append(("/blog/", newest(posts)))
-    entries += [(f"/kategori/{k}/", newest([p for p in posts if p["category"] == k])) for k in CATEGORIES if k in ACTIVE_CATS]
+    def cat_updated(k):
+        """Nyeste artikel i kategorien – eller `updated:` i content/categories/<k>.md, hvis introen er nyere."""
+        d = newest([p for p in posts if p["category"] == k])
+        f = ROOT / "content" / "categories" / f"{k}.md"
+        m = re.search(r"^updated:\s*(\d{4}-\d{2}-\d{2})", f.read_text(encoding="utf-8"), re.M) if f.exists() else None
+        return max(d, datetime.strptime(m.group(1), "%Y-%m-%d")) if m else d
+    entries += [(f"/kategori/{k}/", cat_updated(k)) for k in CATEGORIES if k in ACTIVE_CATS]
     entries += [(f"/{p['slug']}/", p["updated"]) for p in posts]
     entries += [(f"/{p['slug']}/", p["updated"]) for p in pages]
     write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'

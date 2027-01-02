@@ -149,7 +149,13 @@ Dec 31: whole site moved to 2027 rates (skat.dk/hjaelp/satser, svmn.dk 2027, bor
 VEJ 10379 barselsdagpenge) with a 2027/2026 year select, year-less slugs + redirects, homepage H2 "Hvad er nyt i 2027?",
 /loenningsdag-2027/ (computed paydays), "Yngre læger løn" moved up, ergoterapeut direct answer, udbetaling FAQ 2027,
 "Link til os" on /om-os/#link-til-os + footer link. Skipped: økonom (DST API down), ressourcepædagog (no central
-official figure), 14-dages løn (no source).
+official figure), 14-dages løn (no source). ·
+Jan 2 2027: /fradrag/ (tool static/tools/fradrag.js, {{fradrag_beregner}}; kørselsfradrag 2027 from skat.dk "Beregn dit
+kørselsfradrag", fagforening max 7.000 from skat.dk, rentefradrag +8 % up to 50.000/100.000 from JV C.A.11.2.5 – update the
+FR rates in fradrag.js every January, tested in tests/calc.test.js), real intros on /kategori/loen/ and /kategori/pension/
+(`updated:` in content/categories/*.md now sets the category's sitemap lastmod), dagpenge check in check_consistency.py
+(DAGPENGE_OFFICIEL – add each year's VEJ figures). build.py publishes by Danish time (dk_now(), with a UTC-based fallback on
+Windows). Økonom still skipped: api.statbank.dk/statistikbanken.dk time out, Djøf lønstatistik is members-only (login).
 
 Next, in priority order:
 1. "X kr. efter skat" pages, e.g. /loen/30000-efter-skat/ for 20.000, 23.000–28.000, 30.000, 32.000,
